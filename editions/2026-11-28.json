@@ -1,0 +1,411 @@
+{
+ "date": "2026-11-28",
+ "generatedAt": "2026-11-28T12:22-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-11-28T12:15",
+  "current": {
+   "temp": 49,
+   "feels": 41,
+   "code": 1,
+   "wind": 13
+  },
+  "today": {
+   "hi": 49,
+   "lo": 40,
+   "code": 3,
+   "rain": 2,
+   "sunrise": "2026-11-28T06:57",
+   "sunset": "2026-11-28T16:30"
+  },
+  "tomorrow": {
+   "hi": 50,
+   "lo": 38,
+   "code": 3,
+   "rain": 4
+  },
+  "hourly": [
+   {
+    "t": "2026-11-28T00:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T01:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-28T02:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T03:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T04:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T05:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T06:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T07:00",
+    "temp": 42,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T08:00",
+    "temp": 43,
+    "code": 1,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T09:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T10:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T11:00",
+    "temp": 47,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T12:00",
+    "temp": 49,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "temp": 49,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T14:00",
+    "temp": 48,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T15:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-11-28T16:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T17:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T18:00",
+    "temp": 44,
+    "code": 1,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T19:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T20:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T21:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T22:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-28T23:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T00:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T01:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T02:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T03:00",
+    "temp": 40,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T04:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T05:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T06:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T07:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T08:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T09:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T10:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T11:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-29T12:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-29T13:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-29T14:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-11-29T15:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-11-29T16:00",
+    "temp": 49,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-11-29T17:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-11-29T18:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-11-29T19:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-29T20:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-29T21:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-11-29T22:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-11-29T23:00",
+    "temp": 49,
+    "code": 3,
+    "rain": 4
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Gone Fishin': Silksong's Free Sea of Sorrow DLC Lands December 11",
+   "blurb": "Team Cherry used its Cherry Time! presentation to finally date Hollow Knight: Silksong's first expansion. Sea of Sorrow arrives December 11, and it's free for everyone who owns the game. Hornet dives into a brand new corner of Pharloom with new bosses, tools and enemies. And, apparently, fishing.",
+   "quip": "Eleven months of waiting, and the reward is a fishing rod. We've never been happier.",
+   "source": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2026/11/hollow-knight-silksong-sea-of-sorrow-dlc-finally-has-a-release-date"
+  },
+  {
+   "slot": "top",
+   "category": "music",
+   "headline": "One More Time: A Lost 1997 Daft Punk Mix Has Been Rescued",
+   "blurb": "In February 1997, right after Homework came out, Daft Punk sent Leeds DJ Ralph Lawson an hour-long mix for his Kiss 105 FM radio show. The tape sat in storage until 2024, by which point it was moldy and tore when he tried to play it. Bristol preservation team Greatbear spent weeks repairing it, and it's a totally different mix from their famous Essential Mix. It's up on SoundCloud now.",
+   "quip": "Harder, better, faster, slightly moldier.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/lost-daft-punk-mix-1997-discovered-restored-and-released-3977192"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Get in the Bucket, Shinji: McDonald's Food Turns Into EVA Units",
+   "blurb": "McDonald's is teaming up with Neon Genesis Evangelion again, this time in China starting December 2. A fried chicken bucket transforms into Unit-01, a fries carton becomes Unit-02, and a Coke cup turns into Unit-00, each with tiny Angels to fight. The figures cost an extra 66 yuan (about $9) with a meal, and there are 500,000 of them.",
+   "quip": "Finally, a Happy Meal that can enter its own existential crisis.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/food/mcdonalds-announces-neon-genesis-evangelion-collab-with-food-that-transforms-into-mechas-3431748/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Mastodon Is Crossing the Atlantic for Its First Euro Tour in 8 Years",
+   "blurb": "Mastodon just announced its first UK and European tour in eight years. The 28-date Poisonous Weapons tour kicks off March 14, 2027 at L'Olympia in Paris, hits London's Brixton Academy on March 30, and rolls on through Berlin, Stockholm, Oslo and more. Monolord supports every night, and tickets went on sale Friday.",
+   "quip": "Europe, please stretch your necks. Headbanging season is coming.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/mastodon-announce-first-uk-and-european-tour-in-eight-years-buy-tickets-3977154"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "KPop Demon Hunters' Ejae Sang Us Into the Holidays at the Parade",
+   "blurb": "The 100th Macy's Thanksgiving Day Parade finally stepped off Saturday morning after Thursday's storm pushed it back. Ejae, one of the singing voices of Huntr/X from Netflix's KPop Demon Hunters, performed \"Christmas in New York\" along the route. Fans online said she crushed it.",
+   "quip": "Thanksgiving on a Saturday, Golden energy all weekend.",
+   "source": "Bleeding Cool",
+   "url": "https://bleedingcool.com/tv/kpop-demon-hunters-ejae-lights-up-macys-thanksgiving-day-parade/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Ateez Assembles With Marvel Rivals for a Song Called Doomsday",
+   "blurb": "Marvel Rivals is teaming up with K-pop group Ateez for its Avengers: Doomsday season. The collab brings a new song called \"Doomsday\" on December 4, co-written by the game's executive producer Danny Koo. It lands just ahead of Avengers: Doomsday hitting theaters December 18.",
+   "quip": "Doctor Doom has never had a better hype squad.",
+   "source": "GamesRadar",
+   "url": "https://www.gamesradar.com/games/third-person-shooter/marvel-rivals-takes-another-page-from-overwatchs-playbook-this-time-with-a-k-pop-collab-promoting-its-avengers-doomsday-season/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Squishable Starters: Pokemon Winds & Waves Gets Its First Plushies",
+   "blurb": "The Pokemon Company revealed plush versions of the three new Winds & Waves starters: Browt the Grass type, Pombon the Fire type and Gecqua the Water type. They hit Pokemon Centers in Japan on December 5 for 2,200 yen each (about $13.80). The game itself launches worldwide sometime in 2027.",
+   "quip": "Can't pick a starter yet? Just hug all three.",
+   "source": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2026/11/pokemon-winds-and-waves-starter-pokemon-plush-revealed"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Prospect Park's Burned Ravine Is Green and Singing Again",
+   "blurb": "Two years after a November 2024 brush fire scorched nearly 2 acres of the Ravine in Prospect Park, you can barely tell it happened. Crews and volunteers planted nearly 3,000 native plants and shrubs, and the plan is 500 trees and 500 shrubs by the end of next year. Birdsong is officially louder than Flatbush Avenue again.",
+   "quip": "Brooklyn's very own phoenix, and it's free to visit.",
+   "source": "Gothamist",
+   "url": "https://gothamist.com/news/prospect-park-forest-makes-miraculous-recovery-2-years-after-fire"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "An AirTag Found a Kitten Stuck Between Two Concrete Walls",
+   "blurb": "On November 24, firefighters in Indian Wells, California, got a call about a kitten wedged in a four-to-five-inch gap between two eight-foot retaining walls. The owner found it thanks to an AirTag on its collar. Firefighters and Riverside County Animal Services broke through one wall and pulled the dusty little orange and white escape artist to safety.",
+   "quip": "Find My Cat is the only app we'll ever need.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/apple-airtag-helps-family-rescue-missing-cat-trapped-between-concrete-walls-3431873/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Stollen Needed a Letter From the Pope Before It Could Have Butter",
+   "blurb": "The German Christmas bread stollen started out as a plain Advent fasting loaf of flour, yeast and water, since the church banned butter during the season. Saxon rulers asked the pope to lift the rule. Around 1490, Pope Innocent VIII issued the Butterbrief, or \"Butter Letter,\" letting Saxony's bakers butter up their stollen.",
+   "quip": "The most important document in history is, obviously, the Butter Letter.",
+   "source": "Upworthy",
+   "url": "https://www.upworthy.com/people-once-needed-the-popes-permission-to-put-butter-in-this-beloved-christmas-bread/"
+  }
+ ]
+}
