@@ -1,0 +1,411 @@
+{
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-11-29T06:00",
+  "current": {
+   "temp": 40,
+   "feels": 34,
+   "code": 0,
+   "wind": 5
+  },
+  "today": {
+   "hi": 53,
+   "lo": 39,
+   "code": 3,
+   "rain": 4,
+   "sunrise": "2026-11-29T06:58",
+   "sunset": "2026-11-29T16:29"
+  },
+  "tomorrow": {
+   "hi": 58,
+   "lo": 35,
+   "code": 65,
+   "rain": 100
+  },
+  "hourly": [
+   {
+    "t": "2026-11-29T00:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T01:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T02:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T03:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T04:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T05:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T06:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T07:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T08:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T09:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T10:00",
+    "temp": 49,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T11:00",
+    "temp": 51,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T12:00",
+    "temp": 53,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T13:00",
+    "temp": 53,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-29T14:00",
+    "temp": 52,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-29T15:00",
+    "temp": 52,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-29T16:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-29T17:00",
+    "temp": 48,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-29T18:00",
+    "temp": 47,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-29T19:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-29T20:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-29T21:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-29T22:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-11-29T23:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-11-30T00:00",
+    "temp": 48,
+    "code": 3,
+    "rain": 6
+   },
+   {
+    "t": "2026-11-30T01:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 9
+   },
+   {
+    "t": "2026-11-30T02:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 26
+   },
+   {
+    "t": "2026-11-30T03:00",
+    "temp": 52,
+    "code": 61,
+    "rain": 94
+   },
+   {
+    "t": "2026-11-30T04:00",
+    "temp": 53,
+    "code": 61,
+    "rain": 100
+   },
+   {
+    "t": "2026-11-30T05:00",
+    "temp": 53,
+    "code": 61,
+    "rain": 100
+   },
+   {
+    "t": "2026-11-30T06:00",
+    "temp": 52,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-11-30T07:00",
+    "temp": 53,
+    "code": 65,
+    "rain": 100
+   },
+   {
+    "t": "2026-11-30T08:00",
+    "temp": 53,
+    "code": 65,
+    "rain": 99
+   },
+   {
+    "t": "2026-11-30T09:00",
+    "temp": 53,
+    "code": 3,
+    "rain": 65
+   },
+   {
+    "t": "2026-11-30T10:00",
+    "temp": 56,
+    "code": 2,
+    "rain": 25
+   },
+   {
+    "t": "2026-11-30T11:00",
+    "temp": 56,
+    "code": 1,
+    "rain": 3
+   },
+   {
+    "t": "2026-11-30T12:00",
+    "temp": 58,
+    "code": 0,
+    "rain": 3
+   },
+   {
+    "t": "2026-11-30T13:00",
+    "temp": 58,
+    "code": 2,
+    "rain": 2
+   },
+   {
+    "t": "2026-11-30T14:00",
+    "temp": 58,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-30T15:00",
+    "temp": 54,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T16:00",
+    "temp": 49,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T17:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T18:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T19:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T20:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T21:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T22:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T23:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Ezra's Missing Chapter: Filoni Fills the Ahsoka Gap in January",
+   "blurb": "Ahsoka Season 2 premieres on Disney+ January 20, 2027, and that same day Marvel launches Star Wars: Ahsoka \u2013 Escape From Thrawn #1. The five-issue comic is based on a story by Dave Filoni and finally shows how Ezra Bridger snuck off Thrawn's flagship, dodging Captain Enoch, the Nightsisters and Thrawn himself. Rebels fans, your homework has arrived.",
+   "quip": "Stolen stormtrooper armor: still the galaxy's most reliable disguise.",
+   "source": "Collider",
+   "url": "https://collider.com/star-wars-ahsoka-escape-from-thrawn-dave-filoni-ezra-bridger/"
+  },
+  {
+   "slot": "top",
+   "category": "music",
+   "headline": "Metallica Says It's Almost Time to Write New Music",
+   "blurb": "Bassist Robert Trujillo says Metallica should start working on its next album \"pretty soon,\" because \"it feels right.\" He and Kirk Hammett jam constantly, even in the car on the way to gigs, and James Hetfield has been cooking up ideas too. Their last album, 72 Seasons, came out in April 2023.",
+   "quip": "Kirk has 767 riffs saved up. That's at least three albums and a ringtone.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/metallica-writing-new-music-soon-robert-trujillo-it-feels-right-3977213"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Sillybandz Faked Its Own Goodbye and Everybody Fell for It",
+   "blurb": "On November 27, Sillybandz posted on Instagram that this was its last Black Friday before shutting down. Millennials flooded the internet with bracelet memories and news outlets ran the story. About eight hours later the brand admitted it was joining a viral Black Friday trend, posting \"WE ARE NOT GOING ANYWHERE!!\" with new packs and collabs on the way.",
+   "quip": "Somewhere a 2010 lunchroom just breathed a giant sigh of relief.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/sillybandz-admits-black-friday-shutdown-was-fake-as-part-of-viral-trend-3431943/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "You Can't Stop the Signal: Animated Firefly Is Still Flying",
+   "blurb": "Nathan Fillion says the animated Firefly reboot is \"still moving forward\" and he's getting \"more yeses than I am nos.\" The series is set between the 2002 show and the 2005 movie Serenity, and the original cast is expected to return. Joss Whedon isn't involved but gave his blessing.",
+   "quip": "Shiny. Let's be bad guys, but in 2D.",
+   "source": "Deadline",
+   "url": "https://deadline.com/2026/11/nathan-fillion-firefly-animated-reboot-update-1237234731/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Hasbro's Heroes of Hyrule Puts Link, Zelda and Ganondorf on Your Shelf",
+   "blurb": "Hasbro and Nintendo are launching The Legend of Zelda: Heroes of Hyrule, a line of six-inch posable figures based on Tears of the Kingdom, arriving June 2027. Link comes with his Zonai arm and Hylian shield, Zelda holds the decayed Master Sword, and a very ripped Ganondorf brings his Gloom Sword. Link and Zelda are $27.99 each and Ganondorf is $42.99.",
+   "quip": "Ganondorf costs more because those muscles take extra plastic.",
+   "source": "Screen Rant",
+   "url": "https://screenrant.com/legend-zelda-heroes-hyrule-collection-june-2027/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Gotta Go Fast for Real: SEGA Is Building IRL Sonic Karting",
+   "blurb": "SEGA is teaming up with Little Lion Entertainment, the folks behind Pac-Man Live, on a real-life Sonic the Hedgehog karting attraction. It mixes physical karts with projections and real-time tracking so you race through digital worlds and against Sonic characters. Don't rev up yet though, it likely won't open until late 2027 at the earliest.",
+   "quip": "Finally, a legal place to yell at Eggman while doing 20 miles an hour.",
+   "source": "Bleeding Cool",
+   "url": "https://bleedingcool.com/pop-culture/sega-partners-with-little-lion-on-irl-sonic-the-hedgehog-karting/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Peter Hook Will Play Both Joy Division Albums Front to Back",
+   "blurb": "Peter Hook & The Light are taking Joy Division's Unknown Pleasures and Closer on a 15-date UK and Ireland tour, playing both albums in full. It kicks off at Cork's Savoy on November 10, 2027 and wraps with two homecoming shows at Manchester's Albert Hall on December 10 and 11. It comes right after Joy Division and New Order went into the Rock and Roll Hall of Fame this month.",
+   "quip": "Love will tear us apart, but a full-album tour will bring us back together.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/peter-hook-the-light-announce-2027-uk-tour-playing-joy-divisions-unknown-pleasures-and-closer-in-full-3977208"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Rockefeller's 76-Foot Tree Lights Up This Wednesday",
+   "blurb": "The Rockefeller Center tree lighting is Wednesday, December 2, from 7 to 10 p.m. This year's tree is a 76-foot, roughly 75-year-old Norway spruce from West Edmeston, New York, wrapped in more than 50,000 LED lights. Cynthia Erivo hosts, with Kelly Clarkson, EJAE, Alanis Morissette and the Rockettes performing. There are no public tickets, so get there by early afternoon.",
+   "quip": "Bring hand warmers and the patience of a 75-year-old spruce.",
+   "source": "amNY",
+   "url": "https://www.amny.com/lifestyle/holidays/what-to-know-rockefeller-center-tree-lighting-2026/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Linton, Indiana Has a Brand New Superhero: Banana Man",
+   "blurb": "A few months ago a kid in a banana suit started biking all over Linton, Indiana, flashing thumbs-ups with his big yellow hand. Now everybody in town knows Banana Man, people honk and pull over for pictures, and there are Banana Man T-shirts for sale. He even hands out homemade cards with a smiling banana, signed BM.",
+   "quip": "Batman has a cave. Banana Man has a bunch.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "This Rapper Won 197 Rap Battles in One Day. One Day!",
+   "blurb": "Spanish freestyle champ Gazir set a Guinness World Record for most rap battles in 12 hours, finishing 200 battles against 250 opponents in 11 hours, 23 minutes and 14 seconds in his hometown of Gijon. He won 197 of them and went undefeated for 116 straight before his first loss. He got just 20 seconds of rest between rounds.",
+   "quip": "We can't even think of a comeback in the shower.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/rapper-breaks-world-record-after-taking-on-250-rap-battle-opponents-in-12-hours-3431933/"
+  }
+ ]
+}
