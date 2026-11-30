@@ -1,0 +1,411 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T06:11-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-11-30T06:00",
+  "current": {
+   "temp": 51,
+   "feels": 48,
+   "code": 63,
+   "wind": 8
+  },
+  "today": {
+   "hi": 57,
+   "lo": 38,
+   "code": 65,
+   "rain": 100,
+   "sunrise": "2026-11-30T06:59",
+   "sunset": "2026-11-30T16:29"
+  },
+  "tomorrow": {
+   "hi": 45,
+   "lo": 34,
+   "code": 3,
+   "rain": 0
+  },
+  "hourly": [
+   {
+    "t": "2026-11-30T00:00",
+    "temp": 52,
+    "code": 3,
+    "rain": 7
+   },
+   {
+    "t": "2026-11-30T01:00",
+    "temp": 54,
+    "code": 3,
+    "rain": 6
+   },
+   {
+    "t": "2026-11-30T02:00",
+    "temp": 56,
+    "code": 51,
+    "rain": 29
+   },
+   {
+    "t": "2026-11-30T03:00",
+    "temp": 54,
+    "code": 61,
+    "rain": 99
+   },
+   {
+    "t": "2026-11-30T04:00",
+    "temp": 52,
+    "code": 53,
+    "rain": 100
+   },
+   {
+    "t": "2026-11-30T05:00",
+    "temp": 52,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-11-30T06:00",
+    "temp": 51,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-11-30T07:00",
+    "temp": 52,
+    "code": 65,
+    "rain": 97
+   },
+   {
+    "t": "2026-11-30T08:00",
+    "temp": 52,
+    "code": 63,
+    "rain": 89
+   },
+   {
+    "t": "2026-11-30T09:00",
+    "temp": 53,
+    "code": 3,
+    "rain": 42
+   },
+   {
+    "t": "2026-11-30T10:00",
+    "temp": 55,
+    "code": 2,
+    "rain": 12
+   },
+   {
+    "t": "2026-11-30T11:00",
+    "temp": 56,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-30T12:00",
+    "temp": 57,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-30T13:00",
+    "temp": 57,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-11-30T14:00",
+    "temp": 54,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-11-30T15:00",
+    "temp": 51,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T16:00",
+    "temp": 47,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T17:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T18:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T19:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T20:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T21:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T22:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-11-30T23:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T00:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T01:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T02:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T03:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T04:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T05:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T06:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T07:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T08:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T09:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T10:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T11:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T12:00",
+    "temp": 44,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T13:00",
+    "temp": 44,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T14:00",
+    "temp": 45,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T15:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T16:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T17:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T18:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T19:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T20:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T21:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T22:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T23:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Ubisoft Buried $500,000 of Real Pirate Treasure in the Caribbean",
+   "blurb": "Ubisoft and Unsolved Hunts have hidden an actual treasure chest somewhere in the Caribbean for Gold & Crystal, a real-life hunt inspired by Assassin's Creed Black Flag Resynced. Inside: $350,000 in gold coins plus a hand-carved crystal skull worth $150,000. Entry starts at \u00a334.99, and you have to solve a chain of puzzles to pinpoint the exact spot.",
+   "quip": "Edward Kenway would want you to quit your job and buy a boat. We are not saying do that. We are not saying don't.",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "HBO's Harry Potter Finally Shows Us the Whole of Hogwarts",
+   "blurb": "A new teaser for HBO's Harry Potter season 1 is here with never-before-seen footage, including an aerial look at the redesigned Hogwarts, inside and out. The series, based on The Philosopher's Stone, lands on HBO Max on December 25 at 12 AM PT, 3 AM ET, all at once worldwide. There's already a countdown in the app.",
+   "quip": "Christmas morning plan: presents, cocoa, and getting sorted on the couch.",
+   "source": "Screen Rant",
+   "url": "https://screenrant.com/hbo-harry-potter-season-1-teaser-hogwarts/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "GTA 6 Gave Carly Rae Jepsen Her Running Up That Hill Moment",
+   "blurb": "Thanks to a scenic jet ski race in Grand Theft Auto 6, Carly Rae Jepsen's 2015 deep cut \"Run Away With Me\" is having a huge second life. It has picked up millions of new streams, climbed back up the charts and been re-released as a single. Now Jepsen says she's reworking her setlist and plans to become a \"late in life gamer.\"",
+   "quip": "That sax intro was always meant to be heard at 80 mph across Vice City water.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/singer-carly-rae-jepsen-says-grand-theft-auto-6-will-make-her-a-late-in-life-gamer-2001001693"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "The Two Towers Turns 25 With a Full Orchestra at The O2",
+   "blurb": "To celebrate 25 years of The Lord of the Rings: The Two Towers, the film is getting two concert screenings at London's The O2 in 2027. A full orchestra and choir will play Howard Shore's score live under a huge HD screen. It follows two sold-out Fellowship of the Ring shows there on Sunday.",
+   "quip": "Pack a second breakfast. And a tissue for when the Ents march.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/film/lord-of-the-rings-two-towers-25th-anniversary-concert-screening-tickets-3977270"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Hold Tight London: The Chemical Brothers Return to Victoria Park",
+   "blurb": "The Chemical Brothers will headline All Points East 2027 on Friday, August 20, with The Streets, The Avalanches and Kelly Lee Owens on the bill. It's a homecoming of sorts after they first headlined the Victoria Park festival in 2019. Tickets go on sale Thursday, December 3.",
+   "quip": "Block rockin' beats, now with a summer 2027 save-the-date.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/the-chemical-brothers-all-points-east-2027-line-up-tickets-3977224"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Subnautica 2's Tiny Sub Can Now Turn Into a Climbing Mech",
+   "blurb": "Subnautica 2's first big update, Tar Trek, arrives December 1 with a whole new region called the Tar Delta, a dark, rocky biome full of glowing jellies. Your little Tadpole sub can now convert into the Frog, a stompy mech that climbs cliffs. Fair warning: the Tar Delta is home turf for the game's scariest beast, the Collector Leviathan.",
+   "quip": "Nothing says relaxing ocean vacation like a kraken's living room.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Shrek 5 Pulls Up the Whole Swamp in a New Teaser",
+   "blurb": "A quick new Shrek 5 teaser shows off the redesigned Dragon, the Big Bad Wolf, the Three Blind Mice and the Three Little Pigs for the first time. It's the first new Shrek movie in nearly 20 years, and it's set for June 30 next year.",
+   "quip": "Donkey's wife got a glow-up. Donkey remains, gloriously, Donkey.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/movies/news/new-shrek-5-teaser-reveals-first-look-at-more-major-redesigns/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Dawn the Turkey Traded Places With a Vegan Roast in Queens",
+   "blurb": "Volunteers from Humane Long Island visited a Queens live animal market the day before Thanksgiving and swapped a bean and lentil vegan roast for a four-month-old turkey named Dawn. She's now headed to an animal sanctuary. Volunteers describe turkeys as affectionate, smart birds with big personalities.",
+   "quip": "Best Thanksgiving trade since someone gave up the last dinner roll.",
+   "source": "amNY",
+   "url": "https://www.amny.com/news/nyc-turkey-queens-live-animal-market/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Scientists Found a Real Dragon Ball Inside the Divine Dragon Glistenworm",
+   "blurb": "Researchers at HKUST found a brand-new organelle inside Chaetoderma shenloong, a deep-sea mollusk nicknamed the Divine Dragon Glistenworm. The structure, nicknamed the \"dragon ball,\" houses bacteria that feed the animal so it can live in almost oxygen-free mud. The findings were published in Nature Communications.",
+   "quip": "Collect all seven and the glistenworm grants one wish. Probably for more methane.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "She Booked the Last King Room and Got a Never-Ending Hilton Palace",
+   "blurb": "A California TikToker booked the last king room at a Hilton for her family of four and walked into something huge. Her room tour found a conference room, three bathrooms, two bedrooms, a six-seat dining room, a bar with a fireplace and a full kitchen. \"I don't think I'm supposed to be here,\" she said.",
+   "quip": "Don't ask questions. Order room service for the conference room.",
+   "source": "The Mary Sue",
+   "url": "https://www.themarysue.com/penthouse-suite-hilton-hotel-california-woman/"
+  }
+ ]
+}
