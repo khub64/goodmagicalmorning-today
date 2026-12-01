@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T06:11-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-01T06:00",
+  "current": {
+   "temp": 38,
+   "feels": 31,
+   "code": 0,
+   "wind": 6
+  },
+  "today": {
+   "hi": 48,
+   "lo": 36,
+   "code": 3,
+   "rain": 0,
+   "sunrise": "2026-12-01T07:00",
+   "sunset": "2026-12-01T16:29"
+  },
+  "tomorrow": {
+   "hi": 46,
+   "lo": 33,
+   "code": 3,
+   "rain": 2
+  },
+  "hourly": [
+   {
+    "t": "2026-12-01T00:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T01:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T02:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T03:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T04:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T05:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T06:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T07:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T08:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T09:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T10:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T11:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T12:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T13:00",
+    "temp": 47,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T14:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T15:00",
+    "temp": 47,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T16:00",
+    "temp": 45,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T17:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T18:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T19:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T20:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T21:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T22:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-01T23:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T00:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T01:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T02:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T03:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T04:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T05:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T06:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T07:00",
+    "temp": 33,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T08:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T09:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-02T10:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-02T11:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-02T12:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-02T13:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-02T14:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-02T15:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-02T16:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-02T17:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-02T18:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T19:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T20:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T21:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T22:00",
+    "temp": 38,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T23:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Punch It! Ryan Gosling Flies Into the First Star Wars: Starfighter Teaser",
+   "blurb": "The first teaser for Shawn Levy's standalone Star Wars: Starfighter is here, and Ryan Gosling's Kade Auberon is giving serious Han Solo energy. He's got a price on his head, a pal named Derk the alien bartender, and a kid sent by his mom (Amy Adams) to find him. He also boxes a yeti-looking creature and maybe, just maybe, hides a lightsaber hilt.",
+   "quip": "May 28, 2027. Start stretching your pew-pew fingers now.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/star-wars-starfighter-trailer-teaser-2000846935"
+  },
+  {
+   "slot": "top",
+   "category": "music",
+   "headline": "GTA 6's Soundtrack Just Hit No. 1 on the Billboard 200",
+   "blurb": "The Grand Theft Auto VI album is the first video game soundtrack ever to top the Billboard 200. It moved 165,000 units in its first week, including about 85,000 actual album sales and over 80 million streams. Before this, only three game soundtracks had ever cracked the top 50.",
+   "quip": "Vice City radio is officially the most popular station in America.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/grand-theft-auto-vi-gta6-billboard-top-200-album-soundtrack-2001001730"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "A Wife Put a WoW Bounty on Her Husband. Azeroth Answered.",
+   "blurb": "A woman in China's Guangdong province posted a video asking World of Warcraft players to hunt down her husband's character so he'd stop playing until 4 a.m. He said nobody could find him. They found him, over and over. By night two he was in bed before midnight, and the official WoW account turned the bounty into a meme.",
+   "quip": "Corpse runs: the world's most effective sleep aid.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/wife-begs-world-of-warcraft-players-to-kill-her-husband-so-hell-go-to-bed-2001001980"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "LCD Soundsystem's 100th NYC Show Brought Out Grohl, Byrne and Norah Jones",
+   "blurb": "LCD Soundsystem celebrated their 100th New York residency show Monday night at Brooklyn Steel with a stacked guest list. Dave Grohl drummed on 'Movement,' Norah Jones sang 'American Dream,' and David Byrne and Oscar Isaac joined for 'Home' and Talking Heads' 'Once in a Lifetime.' The show was professionally filmed, so footage should land later.",
+   "quip": "Daft Punk was not playing at their house. Everybody else was.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/watch-lcd-soundsystem-bring-out-dave-grohl-david-byrne-norah-jones-and-more-for-100th-nyc-residency-show-3977359"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Get in the Robot, Netflix: All Four Rebuild of Evangelion Films Arrive Dec. 18",
+   "blurb": "Netflix will stream all four Rebuild of Evangelion films worldwide starting December 18, from 1.11 You Are (Not) Alone through 3.0+1.01 Thrice Upon a Time. The original TV series and The End of Evangelion are already on the service. That makes the whole Eva saga streamable in one place.",
+   "quip": "Perfect timing for a cozy holiday existential crisis.",
+   "source": "Anime News Network",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-30/netflix-to-stream-4-evangelion-anime-films-worldwide-from-december-18/.244331"
+  },
+  {
+   "slot": "main",
+   "category": "popculture",
+   "headline": "The Spice Must Flow: KFC Adds a 12th Spice for Dune: Part Three",
+   "blurb": "KFC is teaming up with Dune: Part Three for the franchise's first US fast food partnership, and the star is a new '12th Spice' inspired by Arrakis. It mixes cinnamon, aromatic chilis and earthy spices with a touch of sweetness. The meal comes with tenders, fries, cinnamon 'Treats of Arrakis' and a blue raspberry Fremen Blue Lemonade, plus a collectible Cryspork.",
+   "quip": "Eat enough and your eyes turn Fremen blue. Probably not. Maybe.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/food/kfc-reveals-dune-menu-with-a-secret-12th-spice-inspired-by-arrakis-3432183/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Arc Raiders Makes Peace Permanent With a New PvE Ceasefire Mode",
+   "blurb": "Embark Studios is bringing PvE back to Arc Raiders for good on December 8 as a map condition called Ceasefire, always live on at least one map. After a week-long test, 86% of surveyed players asked for it to stay. Ceasefire has tougher Arcs, fewer raiders and new anti-griefing tweaks.",
+   "quip": "Finally, a raid where the scariest thing isn't another player.",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Wreaths Made of Trash Return to Central Park's Arsenal Gallery",
+   "blurb": "NYC Parks' 44th annual wreath interpretation exhibit opens December 3 with 31 handmade wreaths. This year's are built from things like old winter gloves, used spray paint cans and discarded electrical wiring, plus one from a 2-K class inspired by 'Brown Bear, Brown Bear.' It's free on weekdays, 9 a.m. to 5 p.m., through January 7 at 64th Street and Fifth Avenue.",
+   "quip": "Peak New York: even the holiday decor is reclaimed street art.",
+   "source": "Gothamist",
+   "url": "https://gothamist.com/news/new-york-city-parks-44th-annual-wreath-interpretation-exhibit-opens"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Who You Gonna Call? The Guy With 2,368 Pieces of Ghostbusters Gear",
+   "blurb": "Robert O'Connor of Elyria, Ohio, has reclaimed the Guinness World Record for the largest Ghostbusters memorabilia collection, now at 2,368 pieces. He first set the record in 2020, then lost it in 2024 to a British collector with 2,012 items. The best part: 2368 matches the last four digits of the movie's phone number, 555-2368.",
+   "quip": "Next goal: a real Ecto-1. Somebody check his garage size.",
+   "source": "UPI Odd News",
+   "url": "https://www.upi.com/Odd_News/2026/11/30/guinness-world-records-ghostbusters-collection/8661796054739/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "A Scottish Beach Walker Gave a Stranded Octopus a Bucket Ride Home",
+   "blurb": "An octopus got stranded by the outgoing tide on the beach at Limekilns, Scotland. Pete from the Fife Coast & Countryside Trust kept it wet with seawater, scooped it into a bucket with some seaweed, and carried it to a deep rock pool to wait for the tide. It's now back living its best life in the Firth of Forth.",
+   "quip": "Eight arms, zero thank-you hugs. Rude, but we'll allow it.",
+   "source": "UPI Odd News",
+   "url": "https://www.upi.com/Odd_News/2026/11/30/scotland-limekilns-stranded-octotpus-rescue/6141796053631/"
+  }
+ ]
+}
