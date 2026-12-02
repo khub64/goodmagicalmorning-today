@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-02T06:00",
+  "current": {
+   "temp": 35,
+   "feels": 29,
+   "code": 3,
+   "wind": 5
+  },
+  "today": {
+   "hi": 48,
+   "lo": 34,
+   "code": 3,
+   "rain": 1,
+   "sunrise": "2026-12-02T07:01",
+   "sunset": "2026-12-02T16:28"
+  },
+  "tomorrow": {
+   "hi": 51,
+   "lo": 34,
+   "code": 3,
+   "rain": 1
+  },
+  "hourly": [
+   {
+    "t": "2026-12-02T00:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T01:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T02:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T03:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T04:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T05:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T06:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T07:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T08:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T09:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T10:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T11:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T12:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T13:00",
+    "temp": 47,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T14:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-02T15:00",
+    "temp": 47,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-02T16:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-02T17:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-02T18:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T19:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T20:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T21:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T22:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-02T23:00",
+    "temp": 37,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T00:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T01:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T02:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-03T03:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-03T04:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-03T05:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T06:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T07:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T08:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T09:00",
+    "temp": 42,
+    "code": 1,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-03T10:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-03T11:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-03T12:00",
+    "temp": 49,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-03T13:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-03T14:00",
+    "temp": 51,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T15:00",
+    "temp": 51,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T16:00",
+    "temp": 48,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T17:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T18:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T19:00",
+    "temp": 45,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T20:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T21:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T22:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T23:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Poyo! Kirby and the World Beyond Lands March 4, With Pink Joy-Con",
+   "blurb": "Nintendo dropped a new trailer for Kirby and the World Beyond and locked in a March 4, 2027 launch on Switch 2. We got new power-ups like Wheel Kirby, a new companion named Thelecia and a giant boss fight. Pink Kirby Edition Joy-Con with star designs arrive the same day.",
+   "quip": "Our controllers have never been this round or this pink, and we support it.",
+   "source": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-release-date-revealed-in-stunning-new-trailer"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Form Blazing Sword! Live-Action Voltron Gets Its First Trailer",
+   "blurb": "Amazon just dropped the first trailer for the live-action Voltron, and it is packed with robot lions. Henry Cavill plays King Alrin, Sterling K. Brown is the evil Zarkon, and Dodgeball director Rawson Marshall Thurber is behind the camera. It streams on Prime Video May 5, 2027.",
+   "quip": "Five lions, one giant robot, zero excuses not to rewatch the 1984 cartoon first.",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2332495/heres-the-first-trailer-for-the-live-action-voltron-movie-coming-to-prime-video-may-5/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Never Forget the Jupiter Incident of 2011",
+   "blurb": "Know Your Meme crowned the Jupiter Incident 2011 its November Meme of the Month with 21 percent of the vote. It started as a TikTok that stitched old streamer clips into a fake black box tape of IShowSpeed, CaseOh and KreekCraft on a doomed trip to Jupiter. TikTokers kept expanding the lore until CaseOh himself reacted.",
+   "quip": "Is this real? No. Are we taking it very seriously anyway? Absolutely.",
+   "source": "Know Your Meme",
+   "url": "https://knowyourmeme.com/editorials/poll/see-the-winner-of-november-2026s-meme-of-the-month"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Lana Del Rey's Albums Are Done, and She's Celebrating With Calico Christmas",
+   "blurb": "Lana Del Rey says both of her long-awaited new albums are officially finished. To celebrate, she's releasing a festive single called Calico Christmas this Friday, December 4. She promised more good news by the end of the week.",
+   "quip": "Summertime sadness, meet wintertime gladness.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/lana-del-rey-confirms-new-albums-are-finished-by-announcing-new-festive-single-calico-christmas-3977501"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Professor Layton Is Solving Puzzles in Japan for the First Time",
+   "blurb": "Level-5 announced another new Professor Layton game, the second in a planned trilogy. Its Japanese title translates roughly to Professor Layton and Moon Princess Kaguya, and the artwork shows it's the first Layton game set in Japan. Meanwhile, Professor Layton and the New World of Steam arrives next week.",
+   "quip": "Every puzzle reminds him of another puzzle, and now there's a whole trilogy of them.",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "The Bricks Must Flow: LEGO Builds a 1,827-Piece Shai-Hulud",
+   "blurb": "LEGO revealed Shai-Hulud, Sandworm of Arrakis, a 1,827-piece Dune set with the worm bursting out of the sand. A Paul Atreides minifigure rides the base, along with tiny ornithopters and a spring-loaded thumper that actually moves. Hidden inside the worm: a brick water of life and the Atreides crest.",
+   "quip": "Walk without rhythm past the shelf or it will notice you.",
+   "source": "/Film",
+   "url": "https://www.slashfilm.com/2332228/dune-sandworm-lego-set-paul-atreides-minifigure/"
+  },
+  {
+   "slot": "main",
+   "category": "popculture",
+   "headline": "Hatsune Miku Now Has Her Own Cinnamon Crunch Cereal",
+   "blurb": "FYE is selling an exclusive Hatsune Miku Cinnamon Crunch Cereal in the U.S. for $14.99 on its online shop. It's cinnamon cereal squares in collectible packaging, with a Miku word search on the back of the box.",
+   "quip": "Breakfast of champions, if the champions are virtual pop idols with teal pigtails.",
+   "source": "Anime News Network",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-01/hatsune-miku-gets-cinnamon-crunch-cereal-in-u.s/.244367"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Tartine's Co-Founder Opened a Giant Bakery in Williamsburg",
+   "blurb": "ALTBAU, from James Beard Award winner and Tartine co-founder Chad Robertson, just celebrated its first month at 184 N. 8th St. The two-level, 7,500-square-foot space lets you watch the bread and pastry being made downstairs, then eat it under big skylights upstairs. The menu leans on regional grains and hot bread all day.",
+   "quip": "Hot bread all day is the kind of urban planning we can get behind.",
+   "source": "Brooklyn Paper",
+   "url": "https://www.brooklynpaper.com/altbau-bakery-opening-williamsburg/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Poutine Has Officially Reached the International Space Station",
+   "blurb": "Montreal Canadiens executive chef Yves Lowe worked with the Canadian Space Agency to make a space-proof poutine for astronaut Joshua Kutryk. It launched on a SpaceX Falcon 9 on November 29, and the cargo ship docked with the ISS on December 1. Lowe pictured Kutryk eating it while watching hockey.",
+   "quip": "Gravy in zero gravity is a sentence we never expected to type.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/food/canadian-astronaut-gets-space-proof-poutine-deivered-to-international-space-station-3433171/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "The 'Dire Wolf' Pack Just Got Two New Puppies, Baer and Ghost",
+   "blurb": "Colossal Biosciences announced two new pups, Baer and Ghost, born September 18 and October 30. They're gray wolves gene-edited to have dire wolf traits like big size and thick white coats, and they join Romulus, Remus and Khaleesi. One photo shows William Shatner holding Ghost.",
+   "quip": "Winter is coming, and so are the fluffiest Ice Age throwbacks around.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/de-extinction-startup-adds-2-new-puppies-to-its-dire-wolf-pack-2000847487"
+  }
+ ]
+}
