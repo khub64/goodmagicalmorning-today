@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-03T06:00",
+  "current": {
+   "temp": 36,
+   "feels": 30,
+   "code": 0,
+   "wind": 4
+  },
+  "today": {
+   "hi": 52,
+   "lo": 36,
+   "code": 3,
+   "rain": 0,
+   "sunrise": "2026-12-03T07:02",
+   "sunset": "2026-12-03T16:28"
+  },
+  "tomorrow": {
+   "hi": 56,
+   "lo": 43,
+   "code": 3,
+   "rain": 64
+  },
+  "hourly": [
+   {
+    "t": "2026-12-03T00:00",
+    "temp": 40,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T01:00",
+    "temp": 39,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T02:00",
+    "temp": 39,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T03:00",
+    "temp": 39,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T04:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T05:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T06:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T07:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T08:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T09:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T10:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T11:00",
+    "temp": 48,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T12:00",
+    "temp": 50,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T13:00",
+    "temp": 51,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T14:00",
+    "temp": 51,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T15:00",
+    "temp": 52,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T16:00",
+    "temp": 49,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T17:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T18:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T19:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T20:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T21:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T22:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-03T23:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T00:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T01:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T02:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-04T03:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-04T04:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-04T05:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-04T06:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T07:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T08:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-04T09:00",
+    "temp": 49,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-04T10:00",
+    "temp": 53,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-04T11:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-04T12:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-04T13:00",
+    "temp": 56,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-04T14:00",
+    "temp": 56,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-04T15:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-04T16:00",
+    "temp": 52,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-04T17:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-04T18:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-04T19:00",
+    "temp": 52,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-04T20:00",
+    "temp": 53,
+    "code": 3,
+    "rain": 64
+   },
+   {
+    "t": "2026-12-04T21:00",
+    "temp": 53,
+    "code": 3,
+    "rain": 64
+   },
+   {
+    "t": "2026-12-04T22:00",
+    "temp": 54,
+    "code": 3,
+    "rain": 64
+   },
+   {
+    "t": "2026-12-04T23:00",
+    "temp": 53,
+    "code": 3,
+    "rain": 64
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "The Spice Is Right: Dune: Part Three's First Reactions Are Glowing",
+   "blurb": "The social media embargo on Denis Villeneuve's Dune: Part Three just lifted, and critics are calling it a masterpiece and a perfect end to the trilogy. Some are even comparing it to The Godfather Part II and The Lord of the Rings. The story jumps 19 years ahead with Paul as emperor, and Anya Taylor-Joy and Robert Pattinson's shapeshifting Scytale are getting big praise. It hits theaters December 18.",
+   "quip": "Fifteen days to go. Start walking without rhythm now so the worm doesn't notice.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/the-first-reactions-to-dune-part-three-are-here-2000848195"
+  },
+  {
+   "slot": "top",
+   "category": "music",
+   "headline": "Foo Fighters Are Taking Cover in Stadiums All Over North America",
+   "blurb": "Foo Fighters announced the North American leg of their 2027 Take Cover tour, kicking off May 11 at Milwaukee's American Family Field and wrapping August 27 in Portland. The guest list is stacked: Garbage, Public Enemy, St. Vincent, Cage The Elephant, The Black Crowes and Viagra Boys all join for select shows. New York gets them at Citi Field on July 16 with Public Enemy. General sale starts December 10 at 10am local time.",
+   "quip": "Dave Grohl and Chuck D in Queens on one summer night? Clear the calendar.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/foo-fighters-announce-2027-north-american-take-cover-stadium-tour-3977610"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Pantone Picked a Teal, and the Internet Picked Hatsune Miku",
+   "blurb": "Pantone named Aqua Splash its Color of the Year for 2027, and fans instantly spotted Hatsune Miku's famous twin tails in the swatch. Redditors called it \"Miku teal\" and posts declaring 2027 the year of Miku spread across Reddit and X. The timing works: August 31, 2027 is Miku's 20th anniversary.",
+   "quip": "Pantone says it evokes open water. We say it evokes Leek Spin.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/pantones-color-of-the-year-has-fans-declaring-2027-the-year-of-hatsune-miku-3433520/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Set Sail Again: The One Piece Anime Remake Docks on Netflix February 4",
+   "blurb": "Netflix dropped the trailer for The One Piece, WIT Studio's fresh remake of the classic anime, and it arrives February 4, 2027. The seven episodes run about 300 minutes total and cover roughly the first 50 chapters of the manga, right up to Luffy meeting Sanji. The animation is bright, smooth and very stretchy.",
+   "quip": "Perfect jumping-on point for everyone scared off by 1,100 episodes.",
+   "source": "GamesRadar",
+   "url": "https://www.gamesradar.com/entertainment/marvel-movies/the-one-piece-trailer-netflix-remake/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Bad Bunny Is Spotify's Most-Streamed Artist on the Planet. Again.",
+   "blurb": "Spotify Wrapped is here, and Bad Bunny is the most-streamed artist in the world for a record fifth time, with more than 19.5 billion streams this year. His album DeB\u00cd TiRAR M\u00e1S FOToS was also the top album globally for the second year in a row. Drake, Taylor Swift, The Weeknd and BTS round out the top five.",
+   "quip": "Go check your Wrapped. We'll wait while you pretend that one song isn't on it.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/bad-bunny-tops-spotify-global-fifth-time/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Panzer Dragoon Zwei's Remake Finally Takes Flight January 21",
+   "blurb": "The Panzer Dragoon Zwei remake was first announced back in 2018, and it finally has a date: January 21, 2027. Publisher Forever Entertainment also moved it over to Switch 2. Expect evolving dragons, branching routes, and remastered arrangements of the soundtrack by Saori Kobayashi.",
+   "quip": "Sega Saturn kids, your dragon has been waiting eight years. Don't leave it hanging.",
+   "source": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Fallout 76 Now Lets You Adopt a Deathclaw. Good Boy?",
+   "blurb": "Fallout 76's free World Pets update turns the animals hanging around your C.A.M.P. into companions you can take into the wasteland. Dogs, cats, radhogs and even deathclaws can stay, attack, protect and search, and they level up with you. Dogs can find you Diluted Stimpaks, and new players can grab a free Black German Shepherd from the Atomic Shop.",
+   "quip": "Who's a good apex predator? You are!",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/fallout-76-even-has-pets-now-part-of-new-ps5-update"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Carroll Gardens' 121-Year-Old Carnegie Library Is Open Again",
+   "blurb": "After more than three years of renovations, the Carroll Gardens Library reopened December 1 with a ribbon cutting, treats and giveaways. The 121-year-old Carnegie branch kept its gorgeous barrel-vaulted ceiling and gained a new teen space, new lighting and upgraded elevators. Coming soon: kids' story times, teen gaming nights and drawing classes for grown-ups.",
+   "quip": "One neighbor brought his library ID from 1968. Now that's a long renewal.",
+   "source": "Brooklyn Paper",
+   "url": "https://www.brooklynpaper.com/historic-carroll-gardens-library-reopens/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "A Giant Human Face Will Float Over Tokyo This Weekend",
+   "blurb": "A huge hot air balloon shaped like a real person's face will rise over Tokyo's Yoyogi Park on December 5 and 6. The art project grew out of a dream artist Haruka Kojin had at 14, and the face was chosen from photos sent in by people around the world. It already surprised crowds in Tokyo in 2021, Portugal in 2023 and Spain in 2024.",
+   "quip": "Imagine looking up and it's your face. Hope you blinked for the photo.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/a-giant-face-will-float-over-tokyo-this-weekend-its-just-as-bizarre-as-it-sounds-3433286/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Mister Mmmmm Won the Race. The Announcer Won the Internet.",
+   "blurb": "At Churchill Downs on November 27, longshot horse Mister Mmmmm pulled away to win by 4\u00bc lengths, and Kentucky Derby announcer Travis Stone stretched every last M of his name into one long, delicious moan. The call went viral on X. A $2 bet on the eight-year-old gelding paid $35.50.",
+   "quip": "Five M's, zero chill. Give this man an Emmy.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/horse-racing-announcer-goes-viral-for-moaning-mister-mmmmm-during-upset-win-3433451/"
+  }
+ ]
+}
