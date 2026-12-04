@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-04T06:00",
+  "current": {
+   "temp": 45,
+   "feels": 40,
+   "code": 3,
+   "wind": 5
+  },
+  "today": {
+   "hi": 59,
+   "lo": 44,
+   "code": 51,
+   "rain": 63,
+   "sunrise": "2026-12-04T07:03",
+   "sunset": "2026-12-04T16:28"
+  },
+  "tomorrow": {
+   "hi": 63,
+   "lo": 44,
+   "code": 61,
+   "rain": 98
+  },
+  "hourly": [
+   {
+    "t": "2026-12-04T00:00",
+    "temp": 48,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T01:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T02:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T03:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T04:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T05:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T06:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T07:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T08:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T09:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T10:00",
+    "temp": 54,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-04T11:00",
+    "temp": 56,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-04T12:00",
+    "temp": 57,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-04T13:00",
+    "temp": 58,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-04T14:00",
+    "temp": 59,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-04T15:00",
+    "temp": 57,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-04T16:00",
+    "temp": 53,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-04T17:00",
+    "temp": 51,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-04T18:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-04T19:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-04T20:00",
+    "temp": 51,
+    "code": 3,
+    "rain": 9
+   },
+   {
+    "t": "2026-12-04T21:00",
+    "temp": 52,
+    "code": 3,
+    "rain": 20
+   },
+   {
+    "t": "2026-12-04T22:00",
+    "temp": 53,
+    "code": 51,
+    "rain": 38
+   },
+   {
+    "t": "2026-12-04T23:00",
+    "temp": 54,
+    "code": 3,
+    "rain": 63
+   },
+   {
+    "t": "2026-12-05T00:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 73
+   },
+   {
+    "t": "2026-12-05T01:00",
+    "temp": 55,
+    "code": 61,
+    "rain": 87
+   },
+   {
+    "t": "2026-12-05T02:00",
+    "temp": 54,
+    "code": 3,
+    "rain": 98
+   },
+   {
+    "t": "2026-12-05T03:00",
+    "temp": 54,
+    "code": 61,
+    "rain": 86
+   },
+   {
+    "t": "2026-12-05T04:00",
+    "temp": 53,
+    "code": 53,
+    "rain": 62
+   },
+   {
+    "t": "2026-12-05T05:00",
+    "temp": 53,
+    "code": 3,
+    "rain": 28
+   },
+   {
+    "t": "2026-12-05T06:00",
+    "temp": 53,
+    "code": 55,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-05T07:00",
+    "temp": 53,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-05T08:00",
+    "temp": 54,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-05T09:00",
+    "temp": 56,
+    "code": 2,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-05T10:00",
+    "temp": 58,
+    "code": 1,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-05T11:00",
+    "temp": 60,
+    "code": 0,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-05T12:00",
+    "temp": 62,
+    "code": 0,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-05T13:00",
+    "temp": 63,
+    "code": 2,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-05T14:00",
+    "temp": 63,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-05T15:00",
+    "temp": 61,
+    "code": 2,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-05T16:00",
+    "temp": 58,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-05T17:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-05T18:00",
+    "temp": 52,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-05T19:00",
+    "temp": 49,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-05T20:00",
+    "temp": 48,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-05T21:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-05T22:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-05T23:00",
+    "temp": 45,
+    "code": 1,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Suit Up: EA's Marvel's Iron Man Flies Into 2027",
+   "blurb": "EA officially revealed Marvel's Iron Man, a single-player action-adventure from Motive Studio, the Montreal team behind the Dead Space remake. It's an origin story about Tony Stark becoming Iron Man, with armor building, combat in the skies and a world-hopping \"Global Avenger\" angle. It hits PS5, Xbox Series X|S and PC in 2027, with an Iron Man Direct coming January 20.",
+   "quip": "Finally, a game where the crafting menu IS the main character.",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
+  },
+  {
+   "slot": "top",
+   "category": "music",
+   "headline": "The Distillers Are Back With Their First Album in 24 Years",
+   "blurb": "Brody Dalle's punk band The Distillers announced Prey, their first album since 2003's Coral Fang, out February 12, 2027. Lead single \"Black Daffodils\" is out today. The 10 songs span three decades, including one Dalle wrote when she was 15 and a riff from the Coral Fang era.",
+   "quip": "Dust off the studded belt. It still fits. Probably.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/the-distillers-announce-first-album-in-24-years-prey-new-single-black-daffodils-3977728"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Spotify Wrapped Gave Everyone an Audio Twin. Now They're Hunting Them Down.",
+   "blurb": "This year's Spotify Wrapped pairs you with an \"audio twin\" who shares your taste, but only drops vague clues like their star sign and city. So a student named Benjamin Taito built meetmyaudiotwin.com, where you upload your card and get matched when your twin does too. Over 200,000 people visited, more than 43,000 cards went up, and 2,592 twins have already found each other.",
+   "quip": "Somewhere out there is a stranger who also played the same emo song 400 times in March.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/this-website-will-find-your-spotify-wrapped-audio-twin-with-the-same-music-taste-3433739/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Aaron Paul Says the Magic Words: Dispatch Season 2 Is Happening",
+   "blurb": "AdHoc confirmed Dispatch Season 2 at the end of a Dispatch anniversary concert in Hollywood, where Aaron Paul paused, asked for some music, and announced it on stage. He returns as Robert Robertson, and your choices from Season 1 carry over. No date or platforms yet, but a mobile version of Season 1 launches December 9.",
+   "quip": "Best possible way to end a concert: one more announcement.",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Roll for Initiative: Critical Role Is Making a Live-Action Movie",
+   "blurb": "Critical Role is developing its first live-action feature film, set in its Dungeons & Dragons world of Exandria. Fox Creator Studios is paying for it, and the Critical Role team will shape the story and executive produce. CEO Travis Willingham said a feature film \"has been a longtime ambition\" for the group. No plot details yet.",
+   "quip": "Please let at least one scene be Sam Riegel doing something unhinged.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/critical-role-is-making-a-live-action-movie-2000848705"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Don't Feed Them After Midnight: Gremlins 3 Keeps the Puppets",
+   "blurb": "Gremlins 3 director Chris Columbus told Variety the mogwai will be real puppets from the Jim Henson Company, not CGI. \"It's all tangible puppets,\" he said, promising the tests will \"knock your socks off.\" The threequel hits theaters October 6, 2028.",
+   "quip": "Gizmo has never once needed a render farm and he's not starting now.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/gremlins-3-will-thankfully-bring-back-the-puppets-2000848691"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Pink Floyd's Pig Flew 50 Years Ago, and Now We Get a Lost Dogs",
+   "blurb": "Fifty years ago, the 40-foot pig balloon from Pink Floyd's Animals cover broke loose over Battersea Power Station and drifted toward Heathrow until a farmer in Kent found it in his field. To mark the day, the band shared an early, unreleased version of \"Dogs.\" It's from the Animals 50 box set, out January 22.",
+   "quip": "When pigs fly, apparently flights get canceled.",
+   "source": "Stereogum",
+   "url": "https://stereogum.com/2525276/pink-floyd-share-previously-unheard-version-of-dogs-on-50th-anniversary-of-animals-cover-shoot/news/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "The Port Authority Bus Terminal Is Secretly a Holiday Gift Shop",
+   "blurb": "Gothamist's Looped In crew took $40 each to the Port Authority Bus Terminal for their Stocking Stuffer Challenge. Finds included a $13 rubber chicken dressed as the Statue of Liberty, plus a watch repair desk, an indie tech kiosk and Blue Greenie, a shop that makes new clothes out of old ones. They are hoping the challenge goes viral.",
+   "quip": "Nothing says I love you like a patriotic rubber chicken from a bus terminal.",
+   "source": "Gothamist",
+   "url": "https://gothamist.com/arts-entertainment/we-got-our-families-gifts-for-under-40-at-the-port-authority-bus-terminal"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Blueberry the Cat Mailed Himself 600 Miles in an Amazon Return",
+   "blurb": "A South Dakota cat named Blueberry snuck into an Amazon return box before his owner taped it shut and dropped it off. Nearly 24 hours later, UPS called from Omaha, Nebraska asking if she was missing \"any four-legged critters.\" A cat rescue's Facebook post blew up, and an Omaha vet heading that way for Thanksgiving drove him home.",
+   "quip": "Return reason: item was a cat.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/cat-accidentally-shipped-600-miles-from-home-after-sneaking-into-amazon-return-box-3433619/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Two Gorilla Sisters Built a Living Ladder to Snack Smarter",
+   "blurb": "Half-sisters Amelia and Lisha at Israel's Ramat Gan Safari team up to reach food: Lisha plants herself on all fours and Amelia climbs onto her back. Security cameras caught Amelia grabbing a branch about 15 feet up, past an electric fence around the tree. Tel Aviv University researchers say nobody trained them to do it.",
+   "quip": "Sibling teamwork, but only when there's snacks. Relatable.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
+  }
+ ]
+}
