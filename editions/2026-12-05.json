@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-05T06:00",
+  "current": {
+   "temp": 54,
+   "feels": 52,
+   "code": 3,
+   "wind": 7
+  },
+  "today": {
+   "hi": 65,
+   "lo": 46,
+   "code": 61,
+   "rain": 88,
+   "sunrise": "2026-12-05T07:04",
+   "sunset": "2026-12-05T16:28"
+  },
+  "tomorrow": {
+   "hi": 52,
+   "lo": 39,
+   "code": 3,
+   "rain": 84
+  },
+  "hourly": [
+   {
+    "t": "2026-12-05T00:00",
+    "temp": 55,
+    "code": 53,
+    "rain": 43
+   },
+   {
+    "t": "2026-12-05T01:00",
+    "temp": 55,
+    "code": 61,
+    "rain": 84
+   },
+   {
+    "t": "2026-12-05T02:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 55
+   },
+   {
+    "t": "2026-12-05T03:00",
+    "temp": 55,
+    "code": 53,
+    "rain": 69
+   },
+   {
+    "t": "2026-12-05T04:00",
+    "temp": 55,
+    "code": 51,
+    "rain": 88
+   },
+   {
+    "t": "2026-12-05T05:00",
+    "temp": 54,
+    "code": 53,
+    "rain": 56
+   },
+   {
+    "t": "2026-12-05T06:00",
+    "temp": 54,
+    "code": 51,
+    "rain": 24
+   },
+   {
+    "t": "2026-12-05T07:00",
+    "temp": 54,
+    "code": 2,
+    "rain": 11
+   },
+   {
+    "t": "2026-12-05T08:00",
+    "temp": 54,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-05T09:00",
+    "temp": 57,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-05T10:00",
+    "temp": 59,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-05T11:00",
+    "temp": 62,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-05T12:00",
+    "temp": 64,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-05T13:00",
+    "temp": 65,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-05T14:00",
+    "temp": 65,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-05T15:00",
+    "temp": 64,
+    "code": 1,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-05T16:00",
+    "temp": 62,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-05T17:00",
+    "temp": 59,
+    "code": 1,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-05T18:00",
+    "temp": 57,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-05T19:00",
+    "temp": 57,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-05T20:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-05T21:00",
+    "temp": 53,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-05T22:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-05T23:00",
+    "temp": 48,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T00:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T01:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T02:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T03:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T04:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T05:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T06:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T07:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T08:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-06T09:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-06T10:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-06T11:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-06T12:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-06T13:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-06T14:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-06T15:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-06T16:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-06T17:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-06T18:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-06T19:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-06T20:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 84
+   },
+   {
+    "t": "2026-12-06T21:00",
+    "temp": 48,
+    "code": 3,
+    "rain": 84
+   },
+   {
+    "t": "2026-12-06T22:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 84
+   },
+   {
+    "t": "2026-12-06T23:00",
+    "temp": 51,
+    "code": 3,
+    "rain": 84
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Miles Is Back: Beyond the Spider-Verse Swings Out Its First Trailer",
+   "blurb": "Phil Lord and Chris Miller showed off the first trailer for Spider-Man: Beyond the Spider-Verse at IMAX headquarters in LA on Friday. It picks up right where Across the Spider-Verse left off, with Miles stuck in the wrong universe facing his villainous twin the Prowler and a scheming Miguel O'Hara. The trailer is playing in theaters ahead of the Spider-Man: Brand New Day re-release, and Miller hinted Spider-Punk and Spider-Ham are coming back too.",
+   "quip": "We have been hanging off that cliffhanger long enough to grow web-shooters of our own.",
+   "source": "Deadline",
+   "url": "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/"
+  },
+  {
+   "slot": "top",
+   "category": "music",
+   "headline": "Swan Swan Hooray: Stipe and Buck Dust Off an R.E.M. Deep Cut",
+   "blurb": "R.E.M.'s Michael Stipe and Peter Buck surprised the crowd at Athens, Georgia's 40 Watt Club on Friday night by playing \"Swan Swan H\" together. It's their first time performing the Lifes Rich Pageant track in 21 years. The night celebrated the 40th anniversary restoration of the scene documentary Athens, GA: Inside/Out.",
+   "quip": "Not a full reunion, but we will take any excuse to say the band is back in town.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/watch-r-e-m-s-michael-stipe-and-peter-buck-reunite-to-perform-swan-swan-h-for-first-time-in-21-years-3977854"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Bandit the Magpie, Wales' Tiniest Shoplifter, Heads to Bird Retirement",
+   "blurb": "A magpie named Bandit built a massive Facebook following in a town in Bridgend, Wales, by chasing pets, pecking people and swiping stuff from local shops. Some shoppers were amazed, others terrified. Now the creator of his fan page says Bandit, who was spotted with an injured wing, has been handed to a wildlife sanctuary for his own safety.",
+   "quip": "Every heist crew needs a getaway driver. Bandit just needed a getaway nurse.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/viral-bird-moved-to-wildlife-sanctuary-after-it-keeps-stealing-from-stores-3433918/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Breaking Benjamin Breaks the Silence With Endless, Their First Album Since 2018",
+   "blurb": "Breaking Benjamin's seventh album Endless arrives March 19, 2027, their first full-length since Ember in 2018. They shared a new single, \"Through the White,\" to go with the news. The band also hits the road across North America in February with Starset, P.O.D. and Filter.",
+   "quip": "Eight years is a long wait, but the name did warn us it would be Endless.",
+   "source": "Loudwire",
+   "url": "https://loudwire.com/breaking-benjamin-endless-album-new-song-through-the-white/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "BrickStation Makes Your LEGO PlayStation Actually Play Games",
+   "blurb": "The LEGO PlayStation set looks the part but can't play anything. A Kickstarter gadget called BrickStation fixes that by swapping a small side tray for a tiny computer that runs PlayStation games, hooks up to a screen and takes a controller. It blew past its funding goal with 11 days to go, and it comes from the same team behind the playable BrickBoy.",
+   "quip": "Next up: a LEGO memory card that also forgets your save file.",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Cameras Are Rolling on Avengers: Secret Wars",
+   "blurb": "Avengers: Secret Wars is now filming at Pinewood Studios in the UK, according to The Times, which visited the set with directors Anthony and Joe Russo. The Avengers: Doomsday sequel is holding firm to its December 17, 2027 release date. Doomsday itself is just weeks away.",
+   "quip": "Marvel is filming the sequel before we've seen the first one. Peak multiverse energy.",
+   "source": "GamesRadar",
+   "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-has-started-filming-ahead-of-its-december-2027-release-date/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Jak & Daxter Turns 25 With Free PS5 Goodies",
+   "blurb": "Naughty Dog's PS2 classic Jak & Daxter: The Precursor Legacy is 25 years old. To celebrate, the PS5 Welcome Hub has a new animated Sandover Village wallpaper, and there are four free PSN avatars to claim. Naughty Dog also dropped free wallpapers built from never-before-seen concept art.",
+   "quip": "Daxter has been an ottsel for 25 years and he is still not over it.",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Lundy Brothers Turns 100 With 25-Cent Martinis in Red Hook",
+   "blurb": "Lundy Brothers, born in Sheepshead Bay in 1926 and revived at 44 Beard St. in Red Hook, is celebrating its centennial with century-old prices. Through Dec. 23 you can get 25-cent martinis on Mondays, Wednesdays and Thursdays, 20-cent clam bisque on Saturdays and 25-cent oysters on Sundays, limit six. There's live music on Dec. 13 from 5 to 8 p.m. too.",
+   "quip": "Finally, a Brooklyn happy hour priced in actual quarters.",
+   "source": "Patch",
+   "url": "https://patch.com/new-york/gowanus/brooklyns-lundy-brothers-celebrates-100-years-25-cent-martinis-oysters"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Run, Run, As Fast As You Can: A Kindergarten's Gingerbread Man Is Touring the World",
+   "blurb": "A kindergarten class in Pilot Grove, Missouri baked a paper gingerbread man named Jerry, and one morning he was gone. Since then about 50 letters have arrived showing where he's been, from the NY Mets and the Washington Commanders to a ship off the coast of Norway and a reindeer ranch in Alaska. The kids track every stop on a classroom map.",
+   "quip": "Jerry has seen more of the world in a month than we have in a decade.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "William Shatner, Almost 96, Is Taking His Metal Band on Tour",
+   "blurb": "Yes, that William Shatner. His band William Shatner & The *uckers will play East Coast shows in February and March 2027, including Rochester and Tarrytown, New York. The group debuted at Riot Fest earlier this year with metal covers like \"Crazy Train\" and \"Enter Sandman,\" which Shatner mostly talk-sang.",
+   "quip": "Exit... light. Enter... night. Dramatic pause. Take... my... hand.",
+   "source": "Loudwire",
+   "url": "https://loudwire.com/william-shatner-tour-dates-2027/"
+  }
+ ]
+}
