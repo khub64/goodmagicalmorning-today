@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T06:09-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-06T06:00",
+  "current": {
+   "temp": 41,
+   "feels": 35,
+   "code": 0,
+   "wind": 6
+  },
+  "today": {
+   "hi": 53,
+   "lo": 40,
+   "code": 55,
+   "rain": 32,
+   "sunrise": "2026-12-06T07:05",
+   "sunset": "2026-12-06T16:28"
+  },
+  "tomorrow": {
+   "hi": 66,
+   "lo": 36,
+   "code": 63,
+   "rain": 100
+  },
+  "hourly": [
+   {
+    "t": "2026-12-06T00:00",
+    "temp": 51,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T01:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T02:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T03:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T04:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T05:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T06:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T07:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T08:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T09:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-06T10:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-06T11:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-06T12:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-06T13:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-06T14:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-06T15:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-06T16:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-06T17:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-06T18:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-06T19:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-06T20:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 6
+   },
+   {
+    "t": "2026-12-06T21:00",
+    "temp": 49,
+    "code": 3,
+    "rain": 10
+   },
+   {
+    "t": "2026-12-06T22:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 14
+   },
+   {
+    "t": "2026-12-06T23:00",
+    "temp": 52,
+    "code": 55,
+    "rain": 32
+   },
+   {
+    "t": "2026-12-07T00:00",
+    "temp": 53,
+    "code": 63,
+    "rain": 85
+   },
+   {
+    "t": "2026-12-07T01:00",
+    "temp": 54,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-07T02:00",
+    "temp": 55,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-07T03:00",
+    "temp": 58,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-07T04:00",
+    "temp": 58,
+    "code": 55,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-07T05:00",
+    "temp": 60,
+    "code": 63,
+    "rain": 78
+   },
+   {
+    "t": "2026-12-07T06:00",
+    "temp": 60,
+    "code": 3,
+    "rain": 70
+   },
+   {
+    "t": "2026-12-07T07:00",
+    "temp": 61,
+    "code": 3,
+    "rain": 36
+   },
+   {
+    "t": "2026-12-07T08:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 17
+   },
+   {
+    "t": "2026-12-07T09:00",
+    "temp": 64,
+    "code": 3,
+    "rain": 15
+   },
+   {
+    "t": "2026-12-07T10:00",
+    "temp": 65,
+    "code": 1,
+    "rain": 15
+   },
+   {
+    "t": "2026-12-07T11:00",
+    "temp": 66,
+    "code": 2,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-07T12:00",
+    "temp": 65,
+    "code": 0,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-07T13:00",
+    "temp": 63,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-07T14:00",
+    "temp": 58,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-07T15:00",
+    "temp": 52,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T16:00",
+    "temp": 47,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T17:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T18:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-07T19:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-07T20:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T21:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T22:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T23:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Drake's Fortnite Show Pulled 19 Million Players, a New Record",
+   "blurb": "Fortnite's one-time Out of Time event starring Drake drew more than 19 million players on Saturday. That's the biggest live event in the game's history and the largest digital concert ever. He ran through hits like \"God's Plan,\" \"Hotline Bling\" and \"One Dance,\" then the show handed off to Fortnite Infinite, which adds a first-person Battle Royale mode.",
+   "quip": "19 million people started from the bottom of the battle bus and now they're here.",
+   "source": "Variety",
+   "url": "https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Soldier Boy Is Back: The Boys Prequel Vought Rising Drops Its Trailer",
+   "blurb": "Prime Video showed off the first trailer for Vought Rising at CCXP Brazil, and the series premieres March 3, 2027. It heads back to the 1950s for a twisted murder mystery starring Jensen Ackles as Soldier Boy and Aya Cash as Stormfront, back when she went by Clara Vought. A scrappy, very outgunned team of humans is on their trail.",
+   "quip": "Same terrible supes, now with better hats.",
+   "source": "Deadline",
+   "url": "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Jujutsu Kaisen Takes TikTok's Anime of the Year Crown",
+   "blurb": "Jujutsu Kaisen won Anime of the Year at the TikTok Awards Japan 2026 this weekend. Season 3's Culling Game episodes took over the feeds earlier this year, with fans talking about every new episode for weeks. Season 4 is already in the works, so the edits aren't stopping anytime soon.",
+   "quip": "Domain Expansion: your entire For You page.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/anime/news/jujutsu-kaisen-just-won-tiktoks-anime-of-the-year-ahead-of-season-4/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Pack Your Bags for Rockfort Island: Resident Evil Veronica Hits The Game Awards",
+   "blurb": "Geoff Keighley confirmed Capcom's Resident Evil: Code Veronica remake will show up at The Game Awards this Thursday, December 10. It's the first look at the game since it was announced six months ago, and it's headed to PS5 in 2027. The Witcher 4 is also confirmed for the show.",
+   "quip": "Somebody please check on Steve. Emotionally.",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Cardi B Confirms Album Number Three and a 2027 Tour",
+   "blurb": "At Variety's Hitmakers event in Los Angeles, Cardi B said a third album is coming, answering \"Absolutely, yes\" when asked about a follow-up to \"Am I the Drama?\" She also confirmed she's plotting a tour for 2027 and writes down every idea she has for it. Acting, though? Not her lane.",
+   "quip": "No teasers, only bangers. We respect the honesty.",
+   "source": "Variety",
+   "url": "https://variety.com/2026/music/news/cardi-b-confirms-third-album-tour-no-plans-to-act-hitmakers-1236966782/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "The Amazing Digital Circus Opens a New Sideshow December 11",
+   "blurb": "The Amazing Digital Circus is coming back with Digital Circus: SIDESHOW, a seven-episode miniseries set in the original's canon. Episodes run 7 to 10 minutes, and the first one premieres December 11. It's written and directed by Sel, with creator Gooseworx supervising.",
+   "quip": "Pomni thought she was out. Pomni was very, very wrong.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/tv-shows/news/the-amazing-digital-circus-confirms-return-with-new-series-watch-first-look-trailer/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Toss a Coin: Warsaw Is Naming a Street After Geralt of Rivia",
+   "blurb": "Councilors in Warsaw's Praga-P\u00f3\u0142noc district backed naming a street Geralt of Rivia, with 10 in favor and two abstaining. The road also honors a protected oak tree named Geralt that stands near CD Projekt Red's headquarters. The Witcher games have sold well over 80 million copies.",
+   "quip": "Finally, a street where you can meditate until morning.",
+   "source": "GamesRadar",
+   "url": "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "A Kathmandu Rocker Found His NYC Family in Washington Square Park",
+   "blurb": "Shaswot, a 26-year-old guitarist from Nepal, moved here about three years ago and studied at St. Francis College in Brooklyn. Now he plays Washington Square Park, gigs every Saturday at the Dugout in Woodside, and jams Wednesdays with older rockers at a Greenwich Village senior center. The park's classic rock crew, playing there since the '70s, took him in like family.",
+   "quip": "Welcome to the jungle, Shas. The jungle loves you.",
+   "source": "amNY",
+   "url": "https://www.amny.com/entertainment/music/shaswot-nepalese-musician-nycs-rock-scene/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "A 400-Year-Old Shipwreck Lock Finally Spilled Its Code: ANCE",
+   "blurb": "A brass combination padlock from the Ann Francis, which wrecked off Wales in 1583, has stayed locked for over four centuries. Museum Wales and Cardiff University CT-scanned it and worked out the four-letter combination without opening it up: ANCE. The scanner is normally used to study bones.",
+   "quip": "Still better than the password on our router.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "A Car Crashed Into This Pub, So It Got a Christmas Banner",
+   "blurb": "The Anchor Inn in Benfleet, Essex, got a car stuck in its wall after a two-car crash in July. Nobody was seriously hurt, and the pub was pouring pints again the next day. With the wall still boarded up, landlord Hayley Sewell turned it into a cheeky festive banner showing the crash.",
+   "quip": "Drive-thru service not included.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/"
+  }
+ ]
+}
