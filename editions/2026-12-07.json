@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-07T06:00",
+  "current": {
+   "temp": 62,
+   "feels": 59,
+   "code": 3,
+   "wind": 14
+  },
+  "today": {
+   "hi": 65,
+   "lo": 37,
+   "code": 63,
+   "rain": 100,
+   "sunrise": "2026-12-07T07:06",
+   "sunset": "2026-12-07T16:28"
+  },
+  "tomorrow": {
+   "hi": 44,
+   "lo": 34,
+   "code": 3,
+   "rain": 0
+  },
+  "hourly": [
+   {
+    "t": "2026-12-07T00:00",
+    "temp": 55,
+    "code": 63,
+    "rain": 99
+   },
+   {
+    "t": "2026-12-07T01:00",
+    "temp": 56,
+    "code": 61,
+    "rain": 92
+   },
+   {
+    "t": "2026-12-07T02:00",
+    "temp": 58,
+    "code": 61,
+    "rain": 94
+   },
+   {
+    "t": "2026-12-07T03:00",
+    "temp": 60,
+    "code": 61,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-07T04:00",
+    "temp": 60,
+    "code": 63,
+    "rain": 95
+   },
+   {
+    "t": "2026-12-07T05:00",
+    "temp": 61,
+    "code": 51,
+    "rain": 79
+   },
+   {
+    "t": "2026-12-07T06:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 13
+   },
+   {
+    "t": "2026-12-07T07:00",
+    "temp": 63,
+    "code": 3,
+    "rain": 13
+   },
+   {
+    "t": "2026-12-07T08:00",
+    "temp": 64,
+    "code": 1,
+    "rain": 28
+   },
+   {
+    "t": "2026-12-07T09:00",
+    "temp": 65,
+    "code": 2,
+    "rain": 18
+   },
+   {
+    "t": "2026-12-07T10:00",
+    "temp": 64,
+    "code": 0,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-07T11:00",
+    "temp": 63,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-07T12:00",
+    "temp": 59,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-07T13:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T14:00",
+    "temp": 52,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T15:00",
+    "temp": 49,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T16:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T17:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T18:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T19:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T20:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T21:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T22:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-07T23:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T00:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T01:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T02:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T03:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T04:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T05:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T06:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T07:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T08:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T09:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T10:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T11:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T12:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T13:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T14:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T15:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T16:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T17:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T18:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T19:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T20:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T21:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T22:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T23:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Waku Waku! Spy x Family Season 4 Drops Its First Teaser",
+   "blurb": "Crunchyroll streamed a teaser for Spy x Family Season 4 on Sunday, and the Forger family returns in 2027. That's not all: the franchise is also getting a new movie in Japanese theaters next year. Season 3 wrapped with 13 episodes, so Anya has had plenty of time to plan her next scheme.",
+   "quip": "Twilight has infiltrated governments, but he still can't infiltrate a peanut shortage.",
+   "source": "Anime News Network",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-06/spy-family-anime-season-4-streams-teaser/.244530"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "The Bob's Burgers Guy Is Making a Hulu Show About Giant Monster Crabs",
+   "blurb": "Loren Bouchard, creator of Bob's Burgers, has a new animated series ordered at Hulu. Ebon Moss-Bachrach leads as Atlas Beacon, a widowed dad whose Cape Cod summer gets wrecked by a chemical spill and giant monster crabs. The voice cast includes Glenn Close, Abbi Jacobson, Maisy Stella, Matilda Lawler and Kristen Schaal. No title or release date yet.",
+   "quip": "Finally, a show where the crabs are the ones doing the pinching. Bob would be furious about the seafood prices.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/tv-shows/news/bobs-burgers-creator-is-launching-a-new-hulu-animated-series-with-marvel-stars-more/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "A Japanese Ski Slope Let You In Free If You Showed Up in Full Cosplay",
+   "blurb": "Rokkosan Snow Park in Kobe opened its season December 5 with free admission and lift passes for anyone in full-body cosplay before 10am. About 300 people showed up dressed as Chiikawa, Gundam robots, Christmas trees and ketchup and mustard bottles. Videos of the costumed chaos took off on social media, and one regular makes it a yearly tradition to ski as a banana.",
+   "quip": "Shred the gnar, Gundam style. Somebody please get the banana a sponsorship.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/japanese-ski-resort-gives-free-entry-to-anyone-dressed-in-full-body-cosplay-3434371/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Timoth\u00e9e Chalamet Superkicked an Interviewer on the Dune Press Tour",
+   "blurb": "With Dune: Part Three less than two weeks out, Timoth\u00e9e Chalamet showed off his WWE side in a ComicBook interview. He revealed he pitched and filmed a superkick on Jason Momoa's character that didn't make the final cut, then demonstrated a stage-fighting superkick on interviewer Chris Killian. Florence Pugh was cracking up on the sidelines.",
+   "quip": "The spice must flow, and so must the sweet chin music.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/movies/news/timothee-chalamet-goes-full-wwe-superkicks-interviewer-during-dune-3-junket-watch/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Don Toliver Rolled His New Album Straight Onto SNL",
+   "blurb": "Don Toliver made his Saturday Night Live debut as musical guest alongside host Amanda Seyfried, one day after his new album Nitrous dropped. He played a medley of \"VOGUE\" and \"Are You In Love?\" and came back for \"E85\" from Octane. He even opened with a translucent purple Orchid synth, a limited edition coming Tuesday from Kevin Parker's company.",
+   "quip": "Two albums in one year with car-part names. Next one is called Cupholder.",
+   "source": "Stereogum",
+   "url": "https://stereogum.com/2527818/don-toliver-makes-snl-debut/news/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Arkham Horror: The Card Game Is Going Digital, Card for Card",
+   "blurb": "Tree Fort Games and Fantasy Flight Games announced a digital edition of the beloved co-op card game, promising it plays card for card and ruling for ruling. One to four players pick from 15 investigators, and launch includes the Revised Core Set and The Dunwich Legacy. It's due in 2027, with a Steam wishlist page and a playtest waitlist open now.",
+   "quip": "All the cosmic dread, none of the 45 minutes of setup.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Ohana Means Family: Lilo Is Coming to Disney Dreamlight Valley",
+   "blurb": "Disney Dreamlight Valley's free Ohana Holidays update lands December 9, with Stitch and Merlin teaming up to bring Lilo to the Valley through a mysterious portal. There's a new Holiday Vacay Star Path with a dragon companion, a beachside hot chocolate cafe, and a Home Alone house style in the shop. The Winter Floating Festival also returns through December 31.",
+   "quip": "Nobody gets left behind. Or forgotten. Especially Pudge the fish.",
+   "source": "Bleeding Cool",
+   "url": "https://bleedingcool.com/games/disney-dreamlight-valley-brings-ohana-holidays-on-december-9/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "St. John's Takes Down No. 6 Arizona in a Garden Classic",
+   "blurb": "No. 15 St. John's beat No. 6 Arizona 64-62 on Saturday at Madison Square Garden, moving to 9-1 on the season. The Red Storm held a Wildcats team averaging 88.3 points to just 62. Hall poured in 19 second-half points and sank the game-winning free throws with 3.7 seconds left.",
+   "quip": "Queens just put the whole country on notice. Coach Pitino, take a bow.",
+   "source": "amNY",
+   "url": "https://www.amny.com/sports/st-johns-arizona-takeaways-12-6-26/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "The World's Smallest Tiny House Is 19.46 Square Feet. It Has a Sink.",
+   "blurb": "Builder Levi Kelly made what he calls the world's smallest tiny house by square footage: 19.46 square feet on a two-wheeled trailer. It's totally off-grid with solar panels, and somehow squeezes in seating, AC and heat, a battery bank and running water. His tour video is making the rounds again, and people are calling it the coziest house ever.",
+   "quip": "Studio apartments in Brooklyn are now taking notes.",
+   "source": "Upworthy",
+   "url": "https://www.upworthy.com/man-builds-worlds-smallest-tiny-house-and-somehow-makes-it-work-in-19-square-feet-ex1/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "It's Turbo Time! Arnold's Real Turbo Man Suit Sold at Auction",
+   "blurb": "The actual Turbo Man costume Arnold Schwarzenegger wore in 1996's Jingle All the Way sold for a $7,500 hammer price at Heritage Auctions. The lot includes the red spandex suit, foam armor, a fiberglass helmet with his name written inside, a jetpack, and a life-size mannequin with Arnold's face. It's missing the visor and one gauntlet, but still.",
+   "quip": "Thirty years later, someone finally got the Turbo Man doll of their dreams.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/collectibles/news/this-christmas-will-have-arnold-schwarzenegger-fans-jingling-all-the-way-with-a-heroic-costume-auction/"
+  }
+ ]
+}
