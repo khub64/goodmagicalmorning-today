@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-08T06:00",
+  "current": {
+   "temp": 37,
+   "feels": 29,
+   "code": 0,
+   "wind": 6
+  },
+  "today": {
+   "hi": 47,
+   "lo": 36,
+   "code": 3,
+   "rain": 0,
+   "sunrise": "2026-12-08T07:06",
+   "sunset": "2026-12-08T16:28"
+  },
+  "tomorrow": {
+   "hi": 48,
+   "lo": 34,
+   "code": 3,
+   "rain": 0
+  },
+  "hourly": [
+   {
+    "t": "2026-12-08T00:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T01:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T02:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T03:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T04:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T05:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T06:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T07:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T08:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T09:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T10:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T11:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T12:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T13:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T14:00",
+    "temp": 47,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T15:00",
+    "temp": 47,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T16:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T17:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T18:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T19:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T20:00",
+    "temp": 38,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T21:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T22:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-08T23:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T00:00",
+    "temp": 37,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T01:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T02:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T03:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T04:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T05:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T06:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T07:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T08:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T09:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T10:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T11:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T12:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T13:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T14:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T15:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T16:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T17:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T18:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T19:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T20:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T21:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T22:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T23:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Ay Caramba, Assemble! The Simpsons Movie Sequel Spoofs Avengers",
+   "blurb": "The second Simpsons movie finally has a name: The Simpsons vs. the Future: The Movie. Its first teaser is a straight-up Avengers: Doomsday parody, and the plot has the family taking on their future selves. It hits theaters and IMAX on September 3, 2027, a few weeks later than first planned.",
+   "quip": "Future Homer is either a genius or still at Moe's. No in-between.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/the-new-simpsons-movie-has-an-avengers-inspired-teaser-trailer-2000849780"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "SpaceGodzilla Is Crashing Into the MonsterVerse",
+   "blurb": "The first teaser for Godzilla x Kong: Supernova shows crystals falling from space, which confirms SpaceGodzilla as the big villain. It's the cosmic kaiju's first big-screen appearance since 1994's Godzilla vs. SpaceGodzilla, 32 years ago. The movie stomps into theaters March 26, 2027.",
+   "quip": "Godzilla's evil space twin has crystals on his back. Kong is going to need a bigger axe.",
+   "source": "/Film",
+   "url": "https://www.slashfilm.com/2338397/godzilla-x-kong-supernova-teaser-spacegodzilla-confirmation/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Good Grief! Burger King's Snoopy Beanies Are Selling Out Everywhere",
+   "blurb": "Burger King's Peanuts holiday menu launched December 1 with two Snoopy beanies, eight Peanuts toys, themed crowns and meal boxes shaped like Snoopy's red doghouse. Less than a week in, fans are hunting from location to location, and Burger King confirmed restaurants nationwide are running out of the beanies. Full collections are going for up to $180 on eBay.",
+   "quip": "Charlie Brown finally got something everybody wants, and it's a hat.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/food/burger-king-peanuts-collab-is-selling-out-as-scalpers-resell-snoopy-beanies-toys-for-nearly-200-3434624/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Please Stand By: Overwatch Is Getting a Fallout Crossover",
+   "blurb": "Overwatch's Season 6 trailer brings a new 6v6 competitive queue, a holiday event and Hudson, the game's 55th hero: a hardboiled robot detective whose umbrella is also a shield and a grappling hook. Then it ends with a Pip-Boy thumbs-up and a tease for a Fallout collab. Blizzard hasn't said what's in it yet.",
+   "quip": "Reinhardt in Brotherhood of Steel armor is the only correct answer.",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Now This Is Podracing: Galactic Racer's Biggest Free Update Yet",
+   "blurb": "Fuse Games dropped a big free update for Star Wars: Galactic Racer on December 7. It adds Phantom Menace podracers Clegg Holdfast and Mawhonic, single-player Arcade Scenarios for all eight podracers, six-player private lobbies and full button remapping. There are also 15 new parts and 25 new multiplayer ranks to chase.",
+   "quip": "Finally, a private lobby where Sebulba can't cheat. Probably.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/free-update-for-star-wars-galactic-racer-adds-a-ton-of-new-podracing-content-2001005552"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Shudder To Think Are Back With Their First Album in 30 Years",
+   "blurb": "The DC art-punks behind 1994's Pony Express Record will release Yes Machine in February on Dischord Records, their old home label. Original members Craig Wedren, Nathan Larson and Adam Wade are joined by Clint Walsh and Jherek Bischoff. Lead single \"The Whole\" is out now with a video directed by Wedren.",
+   "quip": "Thirty years between albums is a long time, but the '90s kids are ready.",
+   "source": "Stereogum",
+   "url": "https://stereogum.com/2529561/shudder-to-think-announce-first-new-album-in-30-years-yes-machine/music/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Check In, Check Out: Motel Transylvania Opens on Netflix April 20",
+   "blurb": "Netflix set a premiere date for Motel Transylvania, the long-delayed Hotel Transylvania spin-off series: April 20, 2027. A streak of bad luck sends Dracula and Mavis from their castle to a roadside motel in Sunny Springs, California, serving both humans and monsters. It comes from showrunners Brandon Sawyer and Brian Morante.",
+   "quip": "Free continental breakfast. Do not ask what's in the juice.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/tv-shows/news/hotel-transylvania-spin-off-series-finally-gets-release-date-at-netflix-a-new-first-look/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Thar She Blows (Again)! A Second Humpback Visits New York Harbor",
+   "blurb": "Tugboat captain Ryan Behr filmed a humpback whale swimming half a mile south of the St. George Ferry Terminal on Staten Island. Gotham Whale says it looks like a different whale from the one seen in the Hudson last month, which makes 2026 the first year on record with more than one humpback in the Upper Bay. Boaters are being asked to slow down and keep watch.",
+   "quip": "Two whales in one year. NYC rent must finally be getting reasonable for cetaceans.",
+   "source": "Gothamist",
+   "url": "https://gothamist.com/news/another-humpback-whale-appears-in-new-york-harbor-making-2026-a-record-breaker"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Ryuk Will Now Hold Your Apple For You",
+   "blurb": "Taito is releasing a Death Note apple stand shaped like Ryuk's hand, long nails, rings and bracelet included. The roughly 6.5-inch holder fits any standard apple and comes with an illustration of the shinigami himself. It shows up as a prize in Japanese arcades in mid-December 2026.",
+   "quip": "The healthiest snack setup in the Shinigami Realm.",
+   "source": "Siliconera",
+   "url": "https://www.siliconera.com/death-note-apple-stand-looks-like-ryuks-hand/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "You Can Now Get Married Inside Stonehenge, Four Dates a Year",
+   "blurb": "English Heritage will let couples legally marry inside the Stonehenge stone circle starting in 2027. There are only four dates a year: May 22, July 3, August 14 and September 11. Bookings open January 1, and the venue costs \u00a314,994 with tax, about $20,000. No chairs or decorations allowed, just you, your guests and the stones.",
+   "quip": "Something old, something new, something 5,000 years old.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/stonehenge-to-start-allowing-weddings-but-itll-cost-20000-3434432/"
+  }
+ ]
+}
