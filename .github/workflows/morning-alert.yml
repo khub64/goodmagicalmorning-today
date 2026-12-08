@@ -1,17 +1,14 @@
 name: Morning alert
 on:
-  schedule:
-    # 7:30 New York in daylight time (UTC-4) and in standard time (UTC-5); the script waits until 9:00.
-    # Starting early leaves room for GitHub's scheduled-run delays (often 40+ minutes).
-    - cron: "30 11 * * *"
-    - cron: "30 12 * * *"
+  # No GitHub schedule: it ran hours late (alerts at 9:30 PM). The always-on Mac mini starts this at
+  # 9:00 AM New York with `gh workflow run` (LaunchAgent com.goodmagicalmorning.alert), and it sends right away.
   workflow_dispatch: {}
 permissions:
   contents: read
 jobs:
   send:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
