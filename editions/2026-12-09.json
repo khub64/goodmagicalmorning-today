@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-09T06:00",
+  "current": {
+   "temp": 33,
+   "feels": 27,
+   "code": 0,
+   "wind": 6
+  },
+  "today": {
+   "hi": 50,
+   "lo": 33,
+   "code": 3,
+   "rain": 0,
+   "sunrise": "2026-12-09T07:07",
+   "sunset": "2026-12-09T16:28"
+  },
+  "tomorrow": {
+   "hi": 50,
+   "lo": 36,
+   "code": 3,
+   "rain": 43
+  },
+  "hourly": [
+   {
+    "t": "2026-12-09T00:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T01:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T02:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T03:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T04:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T05:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T06:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T07:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T08:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T09:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T10:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T11:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T12:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T13:00",
+    "temp": 50,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T14:00",
+    "temp": 50,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T15:00",
+    "temp": 50,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T16:00",
+    "temp": 48,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T17:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T18:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T19:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T20:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T21:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T22:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-09T23:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-10T00:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-10T01:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-10T02:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-10T03:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-10T04:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-10T05:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-10T06:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-10T07:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-10T08:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-10T09:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-10T10:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-10T11:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-10T12:00",
+    "temp": 48,
+    "code": 2,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-10T13:00",
+    "temp": 50,
+    "code": 2,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-10T14:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-10T15:00",
+    "temp": 49,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-10T16:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-10T17:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-10T18:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-10T19:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-10T20:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 43
+   },
+   {
+    "t": "2026-12-10T21:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 43
+   },
+   {
+    "t": "2026-12-10T22:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 43
+   },
+   {
+    "t": "2026-12-10T23:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 43
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Yer a Wizard, HBO: The Harry Potter Series Drops a New Trailer",
+   "blurb": "HBO released a fresh trailer for Harry Potter and the Philosopher's Stone, the first season of its book-by-book series. Dominic McLaughlin, Alastair Stout and Arabella Stanton are the new trio, with John Lithgow as Dumbledore and Nick Frost as Hagrid. The first two episodes hit HBO Max on Christmas Day. Best present under the tree: a Hogwarts letter.",
+   "quip": "Clear your Christmas Day schedule. And your Christmas night. And Boxing Day.",
+   "source": "/Film",
+   "url": "https://www.slashfilm.com/2339363/harry-potter-hbo-tv-series-full-trailer/"
+  },
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Tap Two Lightsabers: Magic: The Gathering Goes to a Galaxy Far, Far Away",
+   "blurb": "Wizards of the Coast just teased the crossover Magic fans have wanted for years: Magic: The Gathering x Star Wars, arriving in 2027. No cards have been shown yet, but next year's Universes Beyond sets land April 9, August 6 and November 19, so Star Wars slots into one of those. Start saving your binder space now.",
+   "quip": "Somewhere a Jedi is very quietly counting their mana.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/magic-the-gathering-is-finally-going-to-a-galaxy-far-far-away-2001006213"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "GTA 6's Jet Ski Scene Just Made Carly Rae Jepsen a Hot 100 Hit Again",
+   "blurb": "Carly Rae Jepsen's 2015 bop \"Run Away With Me\" debuted at No. 89 on the Billboard Hot 100 this week, her seventh Hot 100 hit. The boost comes from Grand Theft Auto VI, where the song plays on Flash FM and soundtracks a joyous jet ski sequence. It's the game's very own \"Running Up That Hill\" moment.",
+   "quip": "That saxophone intro was always meant to be heard at full throttle.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/carly-rae-jepsen-run-away-with-me-hot-100-gta-6/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Go Your Own Way, Back Together: Fleetwood Mac Reunite for The Chain",
+   "blurb": "Apple shared a 30-second teaser for Fleetwood Mac: The Chain, showing Stevie Nicks, Lindsey Buckingham and Mick Fleetwood back in their old studio together. It's the first public footage of Nicks and Buckingham together since 2018. The Frank Marshall documentary premieres on Apple TV January 29, just days before Rumours turns 50.",
+   "quip": "The chain? Officially unbroken.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/watch-fleetwood-mac-reunite-studio-teaser-documentary-the-chain-3978301"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Avengers Assemble... in the Library of Congress",
+   "blurb": "Marvel's The Avengers is one of 25 films just added to the National Film Registry for preservation. It joins Finding Nemo, 9 to 5, Stand By Me, Coming to America and Tim Burton's Batman with Michael Keaton. The oldest pick is a minute-long 1906 film called Three American Beauties.",
+   "quip": "Shawarma for the archivists, on us.",
+   "source": "Variety",
+   "url": "https://variety.com/2026/film/news/national-film-registry-avengers-finding-nemo-1236969039/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Ghost of Tsushima's Anime Shows Off Its First Trailer",
+   "blurb": "PlayStation and Crunchyroll released a 91-second first trailer for Ghost of Tsushima: Legends, an anime based on the game's co-op mode. It's directed by Takanobu Mizuno, who made the Star Wars: Visions short \"The Duel,\" at studio Kamikaze Douga. One Piece's Usopp voice actor Kappei Yamaguchi joins the cast, and the series lands on Crunchyroll in 2028.",
+   "quip": "Plenty of time to finally finish Ghost of Yotei first.",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2340207/the-ghost-of-tsushima-animes-first-trailer-delivers-brief-brutality/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Dark Side of the Moon Hits 1,000 Weeks on the Billboard 200",
+   "blurb": "Pink Floyd's The Dark Side of the Moon is the first album ever to spend 1,000 weeks on the Billboard 200. Released in 1973, it climbs from No. 147 to No. 123 on this week's chart. Bob Marley and the Wailers' Legend is next in line at 968 weeks.",
+   "quip": "Fifty-three years and still nobody can find the dark side's exit.",
+   "source": "Loudwire",
+   "url": "https://loudwire.com/pink-floyd-the-dark-side-of-the-moon-1000-weeks-chart/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Man or Muppet? Sunset Park Shadowcasts The Muppet Christmas Carol",
+   "blurb": "bkONE in Sunset Park is bringing back its \"Muppet Christmas Carol\" shadowcast for a second year: a cast of humans and puppets performing live alongside the film, Rocky Horror style. The audience shouts \"Bah-humbug!\" every time someone says Scrooge. It's one night only, Saturday, Dec. 12 at 7 p.m., and tickets are free to reserve online.",
+   "quip": "Last year's Tiny Tim was 6-foot-2. Peak Muppet energy.",
+   "source": "Brooklyn Paper",
+   "url": "https://www.brooklynpaper.com/the-muppet-christmas-carol-shadowcast-dec-12/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Meet 'The Sugar Guy' and His 24,776 Sugar Packets",
+   "blurb": "Stefano Clerici, 26, of Italy now holds the Guinness World Record for the largest collection of sugar packets, with 24,776 different ones. He started at 15 after bringing a few home from a family trip to the Dolomites. His next goal: 100,000, and a packet from every country.",
+   "quip": "Sweetest world record ever. We'll see ourselves out.",
+   "source": "UPI Odd News",
+   "url": "https://www.upi.com/Odd_News/2026/12/08/italy-guinness-world-records-sugar-packets/5941796749756/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Scientists Found Porcupines That Glow Like They're From Pandora",
+   "blurb": "Researchers in Mexico found that Mexican hairy dwarf porcupines glow under UV light. Their quills turn green and blue while their hands and feet light up bright yellow, and all 22 animals they tested glowed. The lead author said they looked plucked straight out of Avatar.",
+   "quip": "Sonic who? This is the real neon hedgehog energy.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/scientists-discover-porcupines-that-glow-blue-green-yellow-under-uv-light-3435001/"
+  }
+ ]
+}
