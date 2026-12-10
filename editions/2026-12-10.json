@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-10T06:00",
+  "current": {
+   "temp": 37,
+   "feels": 31,
+   "code": 3,
+   "wind": 3
+  },
+  "today": {
+   "hi": 52,
+   "lo": 36,
+   "code": 3,
+   "rain": 5,
+   "sunrise": "2026-12-10T07:08",
+   "sunset": "2026-12-10T16:28"
+  },
+  "tomorrow": {
+   "hi": 47,
+   "lo": 36,
+   "code": 3,
+   "rain": 15
+  },
+  "hourly": [
+   {
+    "t": "2026-12-10T00:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-10T01:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-10T02:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-10T03:00",
+    "temp": 38,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-10T04:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-10T05:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-10T06:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-10T07:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-10T08:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-10T09:00",
+    "temp": 41,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-10T10:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-10T11:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-10T12:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-10T13:00",
+    "temp": 51,
+    "code": 1,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-10T14:00",
+    "temp": 51,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-10T15:00",
+    "temp": 51,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-10T16:00",
+    "temp": 49,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-10T17:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-10T18:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-10T19:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-10T20:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-10T21:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-10T22:00",
+    "temp": 42,
+    "code": 1,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-10T23:00",
+    "temp": 40,
+    "code": 2,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-11T00:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-11T01:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-11T02:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-11T03:00",
+    "temp": 39,
+    "code": 2,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-11T04:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 8
+   },
+   {
+    "t": "2026-12-11T05:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-11T06:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-11T07:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-11T08:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-11T09:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 10
+   },
+   {
+    "t": "2026-12-11T10:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 14
+   },
+   {
+    "t": "2026-12-11T11:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 15
+   },
+   {
+    "t": "2026-12-11T12:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 12
+   },
+   {
+    "t": "2026-12-11T13:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 12
+   },
+   {
+    "t": "2026-12-11T14:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 11
+   },
+   {
+    "t": "2026-12-11T15:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 12
+   },
+   {
+    "t": "2026-12-11T16:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 12
+   },
+   {
+    "t": "2026-12-11T17:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 11
+   },
+   {
+    "t": "2026-12-11T18:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 6
+   },
+   {
+    "t": "2026-12-11T19:00",
+    "temp": 42,
+    "code": 2,
+    "rain": 6
+   },
+   {
+    "t": "2026-12-11T20:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-11T21:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-11T22:00",
+    "temp": 38,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-11T23:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "May the Schwartz Be With Us: Spaceballs 2 Has a Real Trailer",
+   "blurb": "It took 40 years, but Spaceballs: The New One just dropped its first trailer. Rick Moranis is back as Dark Helmet, in his first movie since 1997, alongside Bill Pullman, Daphne Zuniga and Mel Brooks himself. Keke Palmer, Josh Gad and Lewis Pullman (Bill's real-life son) join the crew, and the jokes take aim at Dune and Avatar too. It hits theaters April 23.",
+   "quip": "They skipped the title The Search for More Money. We will be supplying the money anyway.",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2341365/we-finally-have-a-trailer-for-spaceballs-2-and-its-got-plenty-of-rick-moranis/"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Amy Rose Brings the Hammer in the First Sonic 4 Trailer",
+   "blurb": "The first official Sonic the Hedgehog 4 trailer is here, and it's a time travel movie. Kristen Bell voices Amy Rose, who shows up in Green Hills to warn everyone that Dr. Robotnik is alive and planning to rewrite history. Shadow teams up with the gang, and Metal Sonic is the new problem. It opens March 19, 2027, and it's the first Sonic movie to play in IMAX.",
+   "quip": "Sonic with a time machine. Somehow he'll still be early.",
+   "source": "Video Games Chronicle",
+   "url": "https://www.videogameschronicle.com/news/the-official-sonic-the-hedgehog-4-movie-trailer-shows-sonic-tails-amy-knuckles-and-shadow-travelling-through-time/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "No-Face Can Absolutely Shred, and the Internet Can't Stop Watching",
+   "blurb": "Remember the Japanese ski park that let you in free in full costume? It has a breakout star. Clips of someone dressed as No-Face from Spirited Away bursting out of the snow with no ski poles are all over social media. The skier appears to be an X user called Kaonashi Telemark, who says they've been doing this event for years and worried people were getting tired of them.",
+   "quip": "Nobody is tired of you, No-Face. Please accept this gold.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/spirited-aways-no-face-is-having-the-time-of-his-life-shredding-down-some-freshly-powdered-slopes-2001006641"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "The KOTOR Remake Is Alive, and It Snuck Out Early",
+   "blurb": "The Star Wars: Knights of the Old Republic remake was announced in 2021 and then went very quiet. Now a Microsoft Store page has popped up early with a trailer and screenshots, showing the game on Xbox, PC and Game Pass. Saber Interactive is rebuilding the 2003 classic from the ground up. Expect the proper reveal at The Game Awards tonight at 7:30 PM Eastern.",
+   "quip": "Five years of silence, then spoiled by a store page. HK-47 would call that a very meatbag mistake.",
+   "source": "Video Games Chronicle",
+   "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Twin Peaks Is Becoming a Spooky PS1-Style Video Game",
+   "blurb": "Twin Peaks: The Game is official, made by UK studio Observer Interactive with the David Lynch estate. It's set between seasons 2 and 3, while Dale Cooper is trapped in the Black Lodge. You'll explore the town, hunt for clues and solve puzzles in strange Red Rooms, all with chunky visuals inspired by PS1 games like the original Resident Evil.",
+   "quip": "Finally, a save room with damn fine coffee.",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/twin-peaks-is-getting-an-official-game-and-it-looks-like-a-long-lost-ps1-tie-in"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Modern Baseball's Holy Ghost Turns 10 and Gets a Big Emo Birthday",
+   "blurb": "Modern Baseball are giving their final album, Holy Ghost, a 10th anniversary edition. It's out March 12 on Run For Cover, stuffed with demos and live cuts from the 2016 release show at New Jersey's Vintage Vinyl. It also includes \"Stanger Rises,\" a physical-only bonus track that used to live online only as YouTube rips. That one and a \"Just Another Face\" demo are out now.",
+   "quip": "Ten years already? Go hydrate and stretch before you scream along.",
+   "source": "Stereogum",
+   "url": "https://stereogum.com/2533001/modern-baseball-announce-holy-ghost-10-year-anniversary-edition-with-unreleased-tracks/music/"
+  },
+  {
+   "slot": "main",
+   "category": "popculture",
+   "headline": "A Pikachu a Fan Drew on a 3DS Just Sold for $4 Million",
+   "blurb": "In 2015, fans drew Pok\u00e9mon in the 3DS game Pok\u00e9mon Art Academy for a chance to get their art on a real card. A winner named Xime drew Pikachu in a grass skirt and flower lei, hanging out with Nosepass and Dwebble, and got 100 copies as a prize. One of those cards just sold at Goldin for $4,026,000.",
+   "quip": "Check your old 3DS. There may be a down payment in there next to the Miis.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/pokemon/pikachu-card-drawn-by-fan-on-nintendo-3ds-sells-for-over-4-million-3435169/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Your Time Starts Now: Taskmaster Is Coming to Madison Square Garden",
+   "blurb": "Greg Davies and Alex Horne are bringing Taskmaster Live to Madison Square Garden on June 17, and they'll be the first British comedy show to play the venue. Each night, three famous faces and two audience members compete in live tasks, and somebody goes home with the golden Greg head. The pre-sale starts Tuesday, December 15 at 10 AM, with general tickets on Thursday the 17th.",
+   "quip": "First task: get tickets. Fastest wins.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/taskmaster-live-on-stage-new-york-los-angeles-2027/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "SquirrelGate: Furry Bandits Accused of Stealing a Town's Christmas Lights",
+   "blurb": "The Festival of Lights in Airdrie, Alberta found bulbs missing from its displays, along with 75 full strands, and organizers think squirrels did it. They've spent 1,500 Canadian dollars replacing about a third of the lights. Now there's a fundraiser called the SquirrelGate 2026 Bail Fund, and donors get to vote on the verdict. At last count it was 23 guilty, nine innocent.",
+   "quip": "Somewhere in Alberta there is one extremely festive tree hole.",
+   "source": "cleveland.com via Yahoo",
+   "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/suspects-theft-thousands-christmas-lights-153545005.html"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "The Hottest Ticket at This French Retirement Home Is GTA 6",
+   "blurb": "Jacqueline Bogais is 82, lives in a French retirement home, and plays Grand Theft Auto 6 while her neighbors gather around to watch. She told Reuters she thinks of it like a movie. The activities director says the controller helps with dexterity, and that the residents are completely in love with Jason.",
+   "quip": "Movie night is canceled. Grandma has a heist.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/gta-6-has-taken-over-this-french-retirement-home-2001006754"
+  }
+ ]
+}
