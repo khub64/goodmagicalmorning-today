@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T06:09-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-11T06:00",
+  "current": {
+   "temp": 40,
+   "feels": 34,
+   "code": 3,
+   "wind": 6
+  },
+  "today": {
+   "hi": 50,
+   "lo": 39,
+   "code": 3,
+   "rain": 12,
+   "sunrise": "2026-12-11T07:09",
+   "sunset": "2026-12-11T16:28"
+  },
+  "tomorrow": {
+   "hi": 47,
+   "lo": 34,
+   "code": 3,
+   "rain": 2
+  },
+  "hourly": [
+   {
+    "t": "2026-12-11T00:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 7
+   },
+   {
+    "t": "2026-12-11T01:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-11T02:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 12
+   },
+   {
+    "t": "2026-12-11T03:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-11T04:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-11T05:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-11T06:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-11T07:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 7
+   },
+   {
+    "t": "2026-12-11T08:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 10
+   },
+   {
+    "t": "2026-12-11T09:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 8
+   },
+   {
+    "t": "2026-12-11T10:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 6
+   },
+   {
+    "t": "2026-12-11T11:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-11T12:00",
+    "temp": 49,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-11T13:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-11T14:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-11T15:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-11T16:00",
+    "temp": 49,
+    "code": 1,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-11T17:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-11T18:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-11T19:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-11T20:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-11T21:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-11T22:00",
+    "temp": 42,
+    "code": 2,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-11T23:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-12T00:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-12T01:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-12T02:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-12T03:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-12T04:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-12T05:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T06:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T07:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T08:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T09:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T10:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T11:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T12:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T13:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T14:00",
+    "temp": 47,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T15:00",
+    "temp": 47,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T16:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T17:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T18:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T19:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T20:00",
+    "temp": 37,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T21:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T22:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T23:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Paws Up, Witchers: Lady Gaga Is in The Witcher 4",
+   "blurb": "Lady Gaga walked out at The Game Awards on Thursday night and announced she's in The Witcher 4. She plays Aurelia, the governor of Cintra, who has \"exquisite fashion taste\" and a savage monster hiding underneath. The new trailer also reunites Ciri with Geralt, and the game is due in 2028. Harry Potter's Matthew Lewis is in it too, as a king.",
+   "quip": "Toss a coin to your Mother Monster.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/gaming-news/lady-gaga-witcher-4-role-aurelia-harry-potter-matthew-lewis-release-date-3978572"
+  },
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Woo-Hoo! The Simpsons: Hit & Run Is Finally Getting a Remake",
+   "blurb": "The 2003 classic that let you cause total chaos all over Springfield is coming back. Activision revealed the remake at The Game Awards, with Crash Team Racing Nitro-Fueled studio Beenox at the wheel. It lands in summer 2027 on PS5, Xbox Series X/S, Switch 2 and PC. More details are promised for World Simpsons Day, April 19.",
+   "quip": "Our driving has not improved since 2003. Springfield, we apologize in advance.",
+   "source": "Video Games Chronicle",
+   "url": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "The Internet Is Obsessed With This $6 Million Sims House",
+   "blurb": "A Portland, Oregon home listing went viral Thursday because everyone swears it was built in The Sims. It's a former auto repair shop turned into a one-bedroom, two-bath home, priced around $6 million. Most of it is still a garage, and one photo shows a truck parked right next to a hot tub. One commenter called it \"the final boss of man caves.\"",
+   "quip": "Somebody typed in the money cheat and ran out of ideas at the hot tub.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/6-million-home-listing-goes-viral-as-it-looks-like-it-was-made-in-the-sims-3435968/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "GTA 6 Pulls Off Its Biggest Heist: Game of the Year",
+   "blurb": "Grand Theft Auto 6 won eight trophies at The Game Awards, including Game of the Year, a first for Rockstar. Add two past wins for most anticipated game and it's now the most decorated game in the show's history, with 10. Manni L. Perez won best performance for playing Lucia and got a standing ovation. The one that got away was art direction, which went to Zelda: Ocarina of Time.",
+   "quip": "Eight trophies and a five-star wanted level.",
+   "source": "Variety",
+   "url": "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Faith No More's First Show in 10 Years Is Next Friday",
+   "blurb": "The reunited Faith No More just added a surprise warm-up: December 18 at the Fox Theater in Oakland, close to home. It's their first show since August 2016. Tickets are by request only through Ticketmaster, and you have until Sunday night to get your name in. After that it's a big 2027, with stadium dates alongside System of a Down.",
+   "quip": "What is it? It's it. And it's back.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/faith-no-more-first-show-10-years/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Dunder Mifflin, This Is a Reunion: The Office Cast Got Back Together",
+   "blurb": "NBC threw itself a 100th birthday party Thursday night, and the cast of The Office took the stage for their first reunion in 13 years. Steve Carell, Rainn Wilson, Jenna Fischer, John Krasinski and Mindy Kaling were all there. So was Brian Baumgartner, our favorite chili cookbook author. The three-hour live special aired from the Dolby Theatre in Los Angeles.",
+   "quip": "We hope somebody kept Kevin away from the carpet.",
+   "source": "Bleeding Cool",
+   "url": "https://bleedingcool.com/tv/the-office-cast-reunites-after-13-years-during-nbc100-celebration/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Toothless Is Back in the How to Train Your Dragon 2 Trailer",
+   "blurb": "Universal dropped the first trailer for the live-action How to Train Your Dragon 2. Mason Thames returns as Hiccup, and Dean DeBlois is directing again. Cate Blanchett is back as Valka, Hiccup's long-lost mom, the same role she voiced in the 2014 animated movie.",
+   "quip": "Toothless remains the best cat who is technically a dragon.",
+   "source": "/Film",
+   "url": "https://www.slashfilm.com/2342151/how-to-train-your-dragon-2-trailer/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "New York Will Give You a Free Trash Tattoo",
+   "blurb": "The Sanitation Department is celebrating 31 million pounds of trash moved off the streets and into bins, and it's doing it with ink. A free lottery will pick 31 New Yorkers for a tattoo on December 17 at Allied Tattoo in Bushwick. Your choices are a rat, an apple core, a garbage truck or an Empire Bin. You have to be 18 or older, and entries close Sunday at 11:59 p.m.",
+   "quip": "The rat is the correct answer. The rat is always the correct answer.",
+   "source": "Patch",
+   "url": "https://patch.com/new-york/brooklyn/free-rat-tattoos-mark-nycs-latest-sanitation-milestone"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "He Solved a Rubik's Cube in 13 Seconds While Dribbling a Basketball",
+   "blurb": "UC Berkeley student Ethan Jan dribbled with his right hand and solved a Rubik's cube with his left. It took him 13.02 seconds, a new Guinness World Record. He has broken five other puzzle cube records too, including one upside down and one while juggling.",
+   "quip": "We can't do either of these things separately.",
+   "source": "UPI Odd News",
+   "url": "https://www.upi.com/Odd_News/2026/12/10/guinness-world-records-rubiks-cube-basketball/4921796923369/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Hoo Dunnit? Head-Swooping Owl Suspect Nabbed in Massachusetts",
+   "blurb": "Animal control in Brookline, Massachusetts says it caught the barred owl believed to be behind more than a dozen swoops at people's heads. They can't be 100 percent sure it's the right bird, since owl couples can share a hunting area. The suspect is unhurt, went to Tufts Wildlife Clinic for a checkup, and will eventually be released somewhere with far fewer heads.",
+   "quip": "The owl has requested a lawyer and one medium-sized mouse.",
+   "source": "UPI Odd News",
+   "url": "https://www.upi.com/Odd_News/2026/12/10/brookline-owl-attacks-captured/2481796925774/"
+  }
+ ]
+}
