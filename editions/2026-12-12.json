@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-12T06:00",
+  "current": {
+   "temp": 39,
+   "feels": 30,
+   "code": 0,
+   "wind": 11
+  },
+  "today": {
+   "hi": 49,
+   "lo": 35,
+   "code": 3,
+   "rain": 1,
+   "sunrise": "2026-12-12T07:10",
+   "sunset": "2026-12-12T16:28"
+  },
+  "tomorrow": {
+   "hi": 54,
+   "lo": 34,
+   "code": 3,
+   "rain": 3
+  },
+  "hourly": [
+   {
+    "t": "2026-12-12T00:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-12T01:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T02:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T03:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T04:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T05:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T06:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T07:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T08:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T09:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T10:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T11:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T12:00",
+    "temp": 47,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T13:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T14:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T15:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T16:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T17:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T18:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T19:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T20:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T21:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T22:00",
+    "temp": 37,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-12T23:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-13T00:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-13T01:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-13T02:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-13T03:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-13T04:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-13T05:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-13T06:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-13T07:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-13T08:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-13T09:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-13T10:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-13T11:00",
+    "temp": 50,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-13T12:00",
+    "temp": 52,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-13T13:00",
+    "temp": 53,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-13T14:00",
+    "temp": 54,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-13T15:00",
+    "temp": 54,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-13T16:00",
+    "temp": 51,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-13T17:00",
+    "temp": 48,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-13T18:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-13T19:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-13T20:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-13T21:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-13T22:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-13T23:00",
+    "temp": 48,
+    "code": 3,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Liberty Prime Stomps Into the First Fallout Season 3 Teaser",
+   "blurb": "Prime Video dropped a first look at Fallout season 3 at The Game Awards, and the Brotherhood's giant robot Liberty Prime is officially roaming the wasteland. The teaser checks in on Maximus, Lucy and the Ghoul, who gets told he's no longer the scariest thing out there. Season 3 is set for summer 2027.",
+   "quip": "Somebody get the Ghoul a hug. And maybe a bigger gun.",
+   "source": "GamesRadar",
+   "url": "https://www.gamesradar.com/entertainment/sci-fi-shows/fallout-season-3-sneak-peek-teaser-liberty-prime-summer-2027/"
+  },
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "One-Winged Angel, One Victory Royale: FF7 Remake Hits Fortnite",
+   "blurb": "Epic announced at The Game Awards that Final Fantasy VII Remake is coming to Fortnite in January. The teaser shows Sephiroth, Cloud's Buster Sword and Fishstick riding a Chocobo. Tifa and friends are also heading to Honkai: Star Rail in a separate collab in late 2027.",
+   "quip": "Fishstick on a Chocobo is the crossover we didn't know we needed.",
+   "source": "Anime News Network",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-11/final-fantasy-vii-remake-joins-fortnite-in-january/.244693"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Mastodon Flew a Superfan Out for Show Number 100",
+   "blurb": "Belgian fan Tom Evrard, who the band calls \"Happy Tom,\" had seen Mastodon 99 times. So the band flew him to their Atlanta hometown show, sat him on a throne and played his favorite song, \"The Czar,\" at a private soundcheck just for him. He also got cake and the very first copy of a Marrow Deep vinyl made with real mastodon fossils. The whole day is now a mini-doc on their YouTube.",
+   "quip": "Goals: be someone's Happy Tom.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/mastodon-superfan-100th-show-private-soundcheck/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Resident Evil Fragments Turns the Whole Series Into an Anime Anthology",
+   "blurb": "Capcom revealed Resident Evil Fragments, an animated anthology with untold stories from the mainline games, Resident Evil 0 through 8. Each episode comes from a different animation studio, and Sheva Alomar is back. The first three episodes come with the Anniversary Kit for Resident Evil Requiem.",
+   "quip": "It's Star Wars: Visions, but everyone is way more worried about zombies.",
+   "source": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2026/12/resident-evil-fragments-tells-stories-from-the-first-nine-mainline-games"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "A Blood-Red Switch 2 Is Coming for The Duskbloods",
+   "blurb": "Nintendo revealed a limited edition Switch 2 for FromSoftware's The Duskbloods, with blood-red Joy-Con 2 and game artwork on the console and dock. It launches March 18 alongside the game for $519.99, and pre-orders are live now. The game itself is sold separately.",
+   "quip": "Finally, a console that matches our coffee mug collection of vampire stuff.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/gaming/news/nintendo-switch-2-console-duskbloods-2027/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Silksong Sets Sail and 250,000 Players Hop Aboard",
+   "blurb": "Team Cherry just released Sea of Sorrow, a free update sending Hornet on a nautical adventure with a new crest, new tools, quests and foes. Over 250,000 people were playing on Steam right after it went live. That put Silksong back in Steam's top 10 more than a year after launch.",
+   "quip": "Pirate Hornet is the costume of the year and we will not be taking questions.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Park Slope's Three-Legged Pinto Bean Gets Her Own Picture Book",
+   "blurb": "Pinto Bean is an eight-year-old rescue pit bull who was found hurt by a Georgia roadside and lost a leg, and now she's the star of a children's book called \"Where I Belong.\" It was written by her human's mom and illustrated by her human's brother. Part of the proceeds go to the Pennsylvania shelter that rescued her.",
+   "quip": "Three legs, one book deal, zero bad days. Pinto is winning.",
+   "source": "Brooklyn Paper",
+   "url": "https://www.brooklynpaper.com/pinto-bean-three-legged-park-slope-dog-childrens-book/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Real Penguin Love Drama Is Getting Its Own Anime",
+   "blurb": "Keepers at Tokyo's Sumida Aquarium update a chart every year mapping who's crushing on who among their penguins. Now that relationship chart is inspiring a TV anime, Sumida Penguin Love Report, premiering in April 2027. The keepers are working with the anime staff.",
+   "quip": "Finally, a romance anime where everyone is actually wearing a tuxedo.",
+   "source": "Anime News Network",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Book Returned 43 Years Late by a Self-Described Slow Reader",
+   "blurb": "A copy of \"The Crimson Capsule,\" checked out from Massachusetts' Burlington Public Library in 1983, just came back in the mail. The borrower's note said they'd have returned it sooner, but they're a slow reader. The library had written it off as lost in 2019 and dropped late fees in 2021.",
+   "quip": "No spoilers, we're only on chapter two.",
+   "source": "UPI Odd News",
+   "url": "https://www.upi.com/Odd_News/2026/12/11/burlington-public-library-overdue-book/5591797011111/"
+  }
+ ]
+}
