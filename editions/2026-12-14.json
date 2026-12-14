@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-14T06:00",
+  "current": {
+   "temp": 52,
+   "feels": 50,
+   "code": 3,
+   "wind": 3
+  },
+  "today": {
+   "hi": 62,
+   "lo": 47,
+   "code": 63,
+   "rain": 96,
+   "sunrise": "2026-12-14T07:11",
+   "sunset": "2026-12-14T16:29"
+  },
+  "tomorrow": {
+   "hi": 65,
+   "lo": 52,
+   "code": 63,
+   "rain": 81
+  },
+  "hourly": [
+   {
+    "t": "2026-12-14T00:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-14T01:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-14T02:00",
+    "temp": 48,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-14T03:00",
+    "temp": 49,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-14T04:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-14T05:00",
+    "temp": 52,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-14T06:00",
+    "temp": 52,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-14T07:00",
+    "temp": 54,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-14T08:00",
+    "temp": 54,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-14T09:00",
+    "temp": 58,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-14T10:00",
+    "temp": 60,
+    "code": 3,
+    "rain": 7
+   },
+   {
+    "t": "2026-12-14T11:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 20
+   },
+   {
+    "t": "2026-12-14T12:00",
+    "temp": 61,
+    "code": 3,
+    "rain": 31
+   },
+   {
+    "t": "2026-12-14T13:00",
+    "temp": 60,
+    "code": 3,
+    "rain": 31
+   },
+   {
+    "t": "2026-12-14T14:00",
+    "temp": 60,
+    "code": 51,
+    "rain": 44
+   },
+   {
+    "t": "2026-12-14T15:00",
+    "temp": 59,
+    "code": 51,
+    "rain": 73
+   },
+   {
+    "t": "2026-12-14T16:00",
+    "temp": 57,
+    "code": 55,
+    "rain": 78
+   },
+   {
+    "t": "2026-12-14T17:00",
+    "temp": 56,
+    "code": 53,
+    "rain": 92
+   },
+   {
+    "t": "2026-12-14T18:00",
+    "temp": 58,
+    "code": 51,
+    "rain": 94
+   },
+   {
+    "t": "2026-12-14T19:00",
+    "temp": 58,
+    "code": 63,
+    "rain": 96
+   },
+   {
+    "t": "2026-12-14T20:00",
+    "temp": 58,
+    "code": 63,
+    "rain": 81
+   },
+   {
+    "t": "2026-12-14T21:00",
+    "temp": 58,
+    "code": 63,
+    "rain": 84
+   },
+   {
+    "t": "2026-12-14T22:00",
+    "temp": 60,
+    "code": 51,
+    "rain": 70
+   },
+   {
+    "t": "2026-12-14T23:00",
+    "temp": 60,
+    "code": 3,
+    "rain": 29
+   },
+   {
+    "t": "2026-12-15T00:00",
+    "temp": 62,
+    "code": 51,
+    "rain": 13
+   },
+   {
+    "t": "2026-12-15T01:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 12
+   },
+   {
+    "t": "2026-12-15T02:00",
+    "temp": 63,
+    "code": 3,
+    "rain": 7
+   },
+   {
+    "t": "2026-12-15T03:00",
+    "temp": 63,
+    "code": 3,
+    "rain": 11
+   },
+   {
+    "t": "2026-12-15T04:00",
+    "temp": 63,
+    "code": 3,
+    "rain": 38
+   },
+   {
+    "t": "2026-12-15T05:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 21
+   },
+   {
+    "t": "2026-12-15T06:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 22
+   },
+   {
+    "t": "2026-12-15T07:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 34
+   },
+   {
+    "t": "2026-12-15T08:00",
+    "temp": 62,
+    "code": 63,
+    "rain": 36
+   },
+   {
+    "t": "2026-12-15T09:00",
+    "temp": 61,
+    "code": 61,
+    "rain": 38
+   },
+   {
+    "t": "2026-12-15T10:00",
+    "temp": 61,
+    "code": 61,
+    "rain": 30
+   },
+   {
+    "t": "2026-12-15T11:00",
+    "temp": 63,
+    "code": 3,
+    "rain": 19
+   },
+   {
+    "t": "2026-12-15T12:00",
+    "temp": 65,
+    "code": 3,
+    "rain": 40
+   },
+   {
+    "t": "2026-12-15T13:00",
+    "temp": 63,
+    "code": 3,
+    "rain": 35
+   },
+   {
+    "t": "2026-12-15T14:00",
+    "temp": 63,
+    "code": 51,
+    "rain": 46
+   },
+   {
+    "t": "2026-12-15T15:00",
+    "temp": 62,
+    "code": 53,
+    "rain": 41
+   },
+   {
+    "t": "2026-12-15T16:00",
+    "temp": 61,
+    "code": 3,
+    "rain": 43
+   },
+   {
+    "t": "2026-12-15T17:00",
+    "temp": 59,
+    "code": 63,
+    "rain": 46
+   },
+   {
+    "t": "2026-12-15T18:00",
+    "temp": 58,
+    "code": 51,
+    "rain": 67
+   },
+   {
+    "t": "2026-12-15T19:00",
+    "temp": 56,
+    "code": 63,
+    "rain": 67
+   },
+   {
+    "t": "2026-12-15T20:00",
+    "temp": 57,
+    "code": 3,
+    "rain": 81
+   },
+   {
+    "t": "2026-12-15T21:00",
+    "temp": 56,
+    "code": 61,
+    "rain": 81
+   },
+   {
+    "t": "2026-12-15T22:00",
+    "temp": 56,
+    "code": 63,
+    "rain": 81
+   },
+   {
+    "t": "2026-12-15T23:00",
+    "temp": 54,
+    "code": 3,
+    "rain": 81
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Not a Man, a Mutant: Magneto Squares Up to Doom in New Doomsday Clip",
+   "blurb": "Marvel just dropped a new Avengers: Doomsday clip starring Ian McKellen's Magneto going head to head with Doctor Doom. Magneto hurls a storm of metal shrapnel at Doom, then tries to rip off his famous mask, and almost pulls it off. Doomsday hits theaters December 18.",
+   "quip": "Four days to go. Somebody hide all the metal in the theater.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/movies/news/magneto-vs-doom-fight-scene-released-by-marvel-i-will-be-your-end/"
+  },
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Path of Exile 2 Hits 1.0 and Nearly a Million Players Pile In",
+   "blurb": "Path of Exile 2 has officially left early access, and Grinding Gear Games says 958,000 people played at the same time over launch weekend. Nearly 700,000 of them were on Steam, a new record for the game. The full release is free to play and has all six acts plus 11 classes.",
+   "quip": "A million people clicking on monsters at once. Somewhere a mouse is filing a complaint.",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Adventure Is Out There: A YouTuber Flew a Real Up House",
+   "blurb": "Michelle Khare, the YouTuber behind Challenge Accepted, lifted an actual house into the sky with 609 helium balloons on December 11. Her team spent 18 months secretly building it, and she posted footage of herself standing on the porch hundreds of feet above California. The house floated for just over eight hours before landing safely in the Coachella Valley.",
+   "quip": "No word yet on whether a talking dog was spotted on the ground.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/youtuber-recreates-pixars-up-by-flying-house-with-609-balloons-3436363/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Springsteen, Jagger and Stipe Crash One Tiny NYC Club Night",
+   "blurb": "Andrew Watt and Chad Smith hosted an all-star jam at Irving Plaza on Saturday, and the guest list was ridiculous. Mick Jagger ran through Gimme Shelter and Sympathy for the Devil, Patti Smith, Michael Stipe and Bruce Springsteen teamed up for Because the Night, and The Boss closed with Born to Run.",
+   "quip": "Imagine buying a ticket for a club show and getting half the Rock and Roll Hall of Fame.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/springsteen-mick-jagger-michael-stipe-patti-smith-played-a-tiny-nyc-club-show/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Ecco, Shinobi, Shenmue? Sega Wants You to Pick Its 2027 Comebacks",
+   "blurb": "Sega is letting fans vote on which classic series it brings back into the spotlight next year for its Sega Universe project. There are 36 contenders, including Alex Kidd, Golden Axe, Ristar, Panzer Dragoon, Space Channel 5 and Rez, and the top 10 make the cut. You can vote three times a day until January 5.",
+   "quip": "Three votes a day for Ristar. We have a plan and it is a long one.",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Madoka Magica's Long-Awaited Movie Gets Its English Dub",
+   "blurb": "Aniplex of America released the first English dub trailer for Puella Magi Madoka Magica the Movie: Walpurgisnacht Rising, the first new Madoka film since 2013. The returning cast includes Christine Marie Cabanos as Madoka and Cristina Vee as Homura. It plays in North American theaters January 16 to 19.",
+   "quip": "Kyubey is back, and yes, he still wants you to sign a contract.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/anime/news/madoka-magica-confirms-english-dub-for-new-movie-after-13-year-wait-watch-trailer/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Bond, Doja Bond: Doja Cat Joins 007 First Light",
+   "blurb": "007 First Light has topped 5 million copies sold, and its first big DLC is on the way. The Crown of Aleph expansion sends Bond on his first mission as a 00 agent, and Doja Cat plays Neenee, head of security for Lenny Kravitz's Pirate King, Bawma.",
+   "quip": "Lenny Kravitz and Doja Cat in one Bond game. The soundtrack is doing push-ups.",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/007-first-light-is-officially-a-huge-hit-doja-cat-stars-in-ps5-dlc-mission"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Meet Staten Island's Very Own Mr. Clean",
+   "blurb": "Louis DeFeo, a dad from Annadale, started a volunteer group called America's Clean Team less than six months ago to tidy up Staten Island. He clears clogged catch basins, scrubs graffiti off street furniture and picks up litter at bus stops, train stations and along the shoreline.",
+   "quip": "Not every hero wears a cape. Some wear work gloves and carry a lot of trash bags.",
+   "source": "amNY",
+   "url": "https://www.amny.com/news/louis-defeo-trash-pickup-staten-island/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Catland: A Giant Cat Museum Where 34 Rescue Cats Run the Place",
+   "blurb": "Catland in Asse, Belgium, is a whole museum about cats, with 22 themed rooms, an ancient cat mummy, a feline version of the Sistine Chapel ceiling and a room for Garfield and Hello Kitty. At the end, 34 rescue cats from partner shelters are waiting, plus what it calls the world's largest natural cat tree at 28 feet tall.",
+   "quip": "The only museum where the exhibits might sit on your lap and ignore you.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/massive-museum-dedicated-entirely-to-cats-opens-with-34-rescue-cats-3436381/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Streamer Beat the Same Armored Core Boss Every Day for 799 Days",
+   "blurb": "Streamer Lilie defeated Balteus, the infamous early wall in Armored Core 6, every single day for 799 days straight, swearing to keep going until a new Armored Core arrived. FromSoftware just announced Armored Core Prisoner's Vigil at The Game Awards, so she can finally rest. She even finished with the same mech she started with.",
+   "quip": "Balteus would like to thank everyone for their thoughts and prayers.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/"
+  }
+ ]
+}
