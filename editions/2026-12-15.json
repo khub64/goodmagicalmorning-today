@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-15T06:00",
+  "current": {
+   "temp": 62,
+   "feels": 62,
+   "code": 3,
+   "wind": 6
+  },
+  "today": {
+   "hi": 64,
+   "lo": 56,
+   "code": 63,
+   "rain": 74,
+   "sunrise": "2026-12-15T07:12",
+   "sunset": "2026-12-15T16:29"
+  },
+  "tomorrow": {
+   "hi": 56,
+   "lo": 34,
+   "code": 61,
+   "rain": 74
+  },
+  "hourly": [
+   {
+    "t": "2026-12-15T00:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 24
+   },
+   {
+    "t": "2026-12-15T01:00",
+    "temp": 61,
+    "code": 3,
+    "rain": 8
+   },
+   {
+    "t": "2026-12-15T02:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 6
+   },
+   {
+    "t": "2026-12-15T03:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 10
+   },
+   {
+    "t": "2026-12-15T04:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 22
+   },
+   {
+    "t": "2026-12-15T05:00",
+    "temp": 62,
+    "code": 45,
+    "rain": 20
+   },
+   {
+    "t": "2026-12-15T06:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-15T07:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-15T08:00",
+    "temp": 61,
+    "code": 3,
+    "rain": 10
+   },
+   {
+    "t": "2026-12-15T09:00",
+    "temp": 61,
+    "code": 3,
+    "rain": 13
+   },
+   {
+    "t": "2026-12-15T10:00",
+    "temp": 61,
+    "code": 3,
+    "rain": 27
+   },
+   {
+    "t": "2026-12-15T11:00",
+    "temp": 61,
+    "code": 63,
+    "rain": 55
+   },
+   {
+    "t": "2026-12-15T12:00",
+    "temp": 61,
+    "code": 53,
+    "rain": 69
+   },
+   {
+    "t": "2026-12-15T13:00",
+    "temp": 62,
+    "code": 53,
+    "rain": 49
+   },
+   {
+    "t": "2026-12-15T14:00",
+    "temp": 64,
+    "code": 51,
+    "rain": 37
+   },
+   {
+    "t": "2026-12-15T15:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 24
+   },
+   {
+    "t": "2026-12-15T16:00",
+    "temp": 61,
+    "code": 3,
+    "rain": 25
+   },
+   {
+    "t": "2026-12-15T17:00",
+    "temp": 59,
+    "code": 45,
+    "rain": 16
+   },
+   {
+    "t": "2026-12-15T18:00",
+    "temp": 62,
+    "code": 3,
+    "rain": 24
+   },
+   {
+    "t": "2026-12-15T19:00",
+    "temp": 60,
+    "code": 3,
+    "rain": 47
+   },
+   {
+    "t": "2026-12-15T20:00",
+    "temp": 59,
+    "code": 53,
+    "rain": 61
+   },
+   {
+    "t": "2026-12-15T21:00",
+    "temp": 58,
+    "code": 63,
+    "rain": 74
+   },
+   {
+    "t": "2026-12-15T22:00",
+    "temp": 57,
+    "code": 51,
+    "rain": 74
+   },
+   {
+    "t": "2026-12-15T23:00",
+    "temp": 57,
+    "code": 3,
+    "rain": 48
+   },
+   {
+    "t": "2026-12-16T00:00",
+    "temp": 56,
+    "code": 61,
+    "rain": 62
+   },
+   {
+    "t": "2026-12-16T01:00",
+    "temp": 54,
+    "code": 51,
+    "rain": 74
+   },
+   {
+    "t": "2026-12-16T02:00",
+    "temp": 53,
+    "code": 3,
+    "rain": 35
+   },
+   {
+    "t": "2026-12-16T03:00",
+    "temp": 51,
+    "code": 3,
+    "rain": 41
+   },
+   {
+    "t": "2026-12-16T04:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 18
+   },
+   {
+    "t": "2026-12-16T05:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 27
+   },
+   {
+    "t": "2026-12-16T06:00",
+    "temp": 50,
+    "code": 3,
+    "rain": 12
+   },
+   {
+    "t": "2026-12-16T07:00",
+    "temp": 49,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-16T08:00",
+    "temp": 47,
+    "code": 61,
+    "rain": 8
+   },
+   {
+    "t": "2026-12-16T09:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 21
+   },
+   {
+    "t": "2026-12-16T10:00",
+    "temp": 44,
+    "code": 51,
+    "rain": 15
+   },
+   {
+    "t": "2026-12-16T11:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 9
+   },
+   {
+    "t": "2026-12-16T12:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 14
+   },
+   {
+    "t": "2026-12-16T13:00",
+    "temp": 42,
+    "code": 53,
+    "rain": 8
+   },
+   {
+    "t": "2026-12-16T14:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-16T15:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-16T16:00",
+    "temp": 37,
+    "code": 1,
+    "rain": 8
+   },
+   {
+    "t": "2026-12-16T17:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-16T18:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 10
+   },
+   {
+    "t": "2026-12-16T19:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 10
+   },
+   {
+    "t": "2026-12-16T20:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-16T21:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-16T22:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-16T23:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "My Precious Trailer: The Hunt for Gollum Shows Us Jamie Dornan's Aragorn",
+   "blurb": "Warner Bros. surprise-dropped the first teaser for The Lord of the Rings: The Hunt for Gollum, set between The Hobbit and Fellowship. We get our first look at Jamie Dornan as a younger Aragorn, plus Anya Taylor-Joy as the Elf Seren and Kate Winslet as the hobbit Marigol. Ian McKellen, Elijah Wood, Lee Pace and Andy Serkis are all back too. It hits theaters December 2027.",
+   "quip": "One does not simply wait a whole year. And yet, here we are.",
+   "source": "GamesRadar",
+   "url": "https://www.gamesradar.com/entertainment/lord-of-the-rings-movies/the-hunt-for-gollum-first-trailer/"
+  },
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Larian Will Show 90 Live Minutes of Divinity at PAX East",
+   "blurb": "The Baldur's Gate 3 studio will premiere the first Divinity gameplay on Thursday, April 22 at PAX East in Boston, with 90 minutes of footage, director Swen Vincke live on stage, and a stream online. Vincke says the game will dwarf BG3 on pretty much all fronts and its choices make BG3 look like a linear game. He promises unedited live gameplay where nothing will go wrong. Probably.",
+   "quip": "Roll for initiative on that PAX East badge queue.",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Meet Matchstick, the Shiba Inu Who Writes Chinese Calligraphy",
+   "blurb": "A five-year-old Shiba Inu in Nanjing named Huochai, or Matchstick, is being called the internet's most cultured dog. His owner built a custom brush he holds in his teeth, and after about two years of 10-minute daily practice he can write whole phrases, even the character for woof. The videos are so good some viewers asked if they were AI.",
+   "quip": "Our handwriting has officially been out-classed by a good boy.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/internets-most-cultured-dog-puts-humans-to-shame-with-incredible-handwriting-3436608/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Joan Jett Is Taking Her Rock 'n' Roll Back to Vegas",
+   "blurb": "Joan Jett and the Blackhearts announced a five-night 2027 residency at the House of Blues in Mandalay Bay, on June 11, 12, 16, 18 and 19. Pre-sales start today and tomorrow, with general on-sale Friday, December 18 at 10 a.m. PT. It's her third run at the venue after shows in June 2025 and February 2026.",
+   "quip": "Put another dime in the jukebox, baby. Actually, put it in the slot machine.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/joan-jett-and-the-blackhearts-2027-las-vegas-residency/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "The Walking Dead Is Shambling Into Anime",
+   "blurb": "AMC has ordered a two-season Walking Dead anime set in Tokyo during the zombie outbreak and produced in Japan. AMC's content chief said the franchise's popularity in Japan, especially Norman Reedus, inspired the move. It will be the eighth main series in the franchise.",
+   "quip": "Finally, walkers with dramatic wind-blown hair and a sick opening theme.",
+   "source": "Anime News Network",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/the-walking-dead-franchise-orders-2-season-anime-series/.244790"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Half-Life 2's Making-Of Book Returns, With Episode 3 Secrets",
+   "blurb": "Valve is bringing Half-Life 2: Raising the Bar back to print on June 15 after more than 20 years. The expanded edition covers Episode One and Two for the first time, digs into the unfinished Episode 3, and adds a new foreword from Gabe Newell plus a fresh orange cover. Pre-orders are open at Dark Horse Direct.",
+   "quip": "It's not Half-Life 3, but it is Half-Life 3-adjacent paper. We'll take it.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/fps/half-life-2-history-book-raising-the-bar-is-returning-to-print-in-2027-with-a-new-forward-by-gabe-newell/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Spidey Swings Back: Friendly Neighborhood Spider-Man Season 2 Trailer",
+   "blurb": "Marvel dropped a new trailer for season 2 of Your Friendly Neighborhood Spider-Man, the animated series where Norman Osborn mentors Peter instead of Tony Stark. Season 2 swings onto Disney+ on January 13, 2027. Stan Lee and Steve Ditko fans, this one is for you.",
+   "quip": "Your friendly neighborhood reminder to clear your January 13.",
+   "source": "/Film",
+   "url": "https://www.slashfilm.com/2345051/your-friendly-neighborhood-spider-man-season-2-trailer/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Hundreds of North Face Fans Puffed Up Times Square",
+   "blurb": "On the night of December 12, hundreds of North Face devotees gathered in Times Square in their favorite gear to celebrate the brand's 60th anniversary. Collectors showed off rare pieces, traded and swapped stories. Co-organizer Wallie Luu, a Brooklyn auto mechanic, has been collecting since the 1990s and calls the Nuptse a coat that stands the test of time.",
+   "quip": "The warmest block party in New York history.",
+   "source": "Gothamist",
+   "url": "https://gothamist.com/arts-entertainment/a-meetup-of-north-face-devotees-in-times-square-is-a-blaze-of-colorful-winter-gear"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Squirrel Ambushes Owl, Wins Comedy Wildlife Photo of the Year",
+   "blurb": "Photographer Kevin Lohman won the 2026 Nikon Comedy Wildlife Photography Awards with a shot of a squirrel knocking a 7-month-old great horned owl off its perch. He had been watching two young owls in a local park for weeks and had no idea the squirrel was there until it jumped into frame. Other winners include a water buffalo wearing a flower bonnet.",
+   "quip": "Squirrel 1, Apex Predator 0.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/244772-2/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Big Brain Monkeys Solve a Computer Science Puzzle for Juice",
+   "blurb": "University of Pittsburgh scientists gave rhesus monkeys the knapsack problem: pick icons worth juice without going over a limit, or get nothing. Most of the time they used the greedy algorithm, grabbing the best item first. But in about 30 percent of trials, their picks matched fancier algorithms that compare combinations.",
+   "quip": "Hire them. They'll pack your suitcase better than you do.",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/"
+  }
+ ]
+}
