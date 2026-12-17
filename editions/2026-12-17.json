@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-17T06:00",
+  "current": {
+   "temp": 32,
+   "feels": 26,
+   "code": 0,
+   "wind": 6
+  },
+  "today": {
+   "hi": 42,
+   "lo": 32,
+   "code": 3,
+   "rain": 1,
+   "sunrise": "2026-12-17T07:13",
+   "sunset": "2026-12-17T16:30"
+  },
+  "tomorrow": {
+   "hi": 43,
+   "lo": 32,
+   "code": 3,
+   "rain": 3
+  },
+  "hourly": [
+   {
+    "t": "2026-12-17T00:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T01:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T02:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T03:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T04:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T05:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T06:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T07:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T08:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T09:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T10:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T11:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T12:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T13:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T14:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T15:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T16:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T17:00",
+    "temp": 40,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T18:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T19:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T20:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T21:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T22:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-17T23:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-18T00:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-18T01:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-18T02:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-18T03:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-18T04:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-18T05:00",
+    "temp": 32,
+    "code": 2,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-18T06:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-18T07:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-18T08:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-18T09:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-18T10:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-18T11:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-18T12:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-18T13:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-18T14:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-18T15:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-18T16:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-18T17:00",
+    "temp": 38,
+    "code": 1,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-18T18:00",
+    "temp": 38,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T19:00",
+    "temp": 38,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T20:00",
+    "temp": 37,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T21:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T22:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T23:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Makoto Shinkai Opens a New Window: His Next Film Arrives in 2027",
+   "blurb": "The Your Name and Suzume director's next movie is called Window Between Us, and it hits theaters in 2027. It follows Inaho, voiced by 15-year-old Kurumi Inagaki, who beat around 1,400 hopefuls for the role. The story is set 200 million kilometers from home, in a place where land and sea spread across the sky. Crunchyroll and Sony will bring it to the world outside Japan.",
+   "quip": "Pre-ordering a box of tissues now. Shinkai never lets us leave the theater dry-eyed.",
+   "source": "Variety",
+   "url": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/"
+  },
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Mega Man: Dual Override Blasts Onto Switch April 23",
+   "blurb": "Capcom has locked in a release date for the Blue Bomber's big new adventure: April 23, 2027 on Switch and Switch 2. A new trailer dropped alongside it, and pre-orders are live at $39.99 for the standard edition and $49.99 for the deluxe. Early adopters also get helmetless skins and a set of prototype support chips.",
+   "quip": "Four more months to practice not dying on the very first spike pit.",
+   "source": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Someone Turned Wikipedia Into a Fantasy Library You Can Walk Around",
+   "blurb": "A free website called Wikilib turns Wikipedia into a 3D library straight out of a fantasy RPG. Every book on the shelves is an article you can pull down and read, and each hall has portals to ever more niche sections. It works on desktop and phones. There's even a cat wandering the stacks that you can stop and pet.",
+   "quip": "The Wikipedia rabbit hole finally has actual rabbit-hole architecture.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/new-website-turns-wikipedia-into-library-you-can-walk-around-3437130/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Squadron 42 Finally Has a Launch Date, 15 Years Later",
+   "blurb": "Star Citizen's single-player campaign, first announced on Kickstarter back in 2012, is launching June 30, 2027. It's a Wing Commander-style space adventure where you join the navy aboard a giant capital ship. The cast is stacked: Mark Hamill, Gary Oldman, Gillian Anderson, Henry Cavill, Andy Serkis and more.",
+   "quip": "Kids who backed this in middle school will be playing it with their mortgage approved.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Deryck Whibley Pulled Off the Impossible: An Acoustic Fat Lip",
+   "blurb": "The Sum 41 frontman just dropped a stripped-down, violin-backed version of \"Fat Lip\" from his debut solo album, Diamonds of the Night: Vol. 1. The record reworks 12 Sum 41 songs and lands March 19 on Rise Records. Whibley says he always thought an acoustic \"Fat Lip\" couldn't be done. The new video even calls back to the original.",
+   "quip": "Still don't want to waste our time, still a rock-and-roll band. Just a quieter one now.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/deryck-whibley-sum-41-fat-lip-acoustic/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Bueller? Bueller? The Complete Ferris Soundtrack Finally Shows Up",
+   "blurb": "Ferris Bueller's Day Off never got a proper soundtrack in 1986. For the 40th anniversary, a 37-track deluxe edition arrives April 16, 2027 with every song from the film, including \"Twist and Shout\" and Yello's \"Oh Yeah.\" It also packs Ira Newborn's complete score with seven unreleased cues, on 2xLP and 2xCD.",
+   "quip": "Life moves pretty fast. Record pre-orders move faster.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/ferris-buellers-day-off-complete-soundtrack-40th-anniversary/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Darth Vader as Green Goblin? Vote for Lego's Star Wars x Marvel Set",
+   "blurb": "Lego fans mashed up Star Wars and Marvel, and now you get to pick which designs become real sets. There are 15 entries across character, vehicle and scene categories, from a Star Destroyer-Helicarrier combo to a Spider-bot R2-D2. One scene merges the Daily Bugle with Tatooine. Voting is open on Lego Ideas until January 4.",
+   "quip": "J. Jonah Jameson has been demanding pictures of a menace since 1962. Now he gets a Sith Lord.",
+   "source": "GamesRadar+",
+   "url": "https://www.gamesradar.com/toys-collectibles/you-can-vote-for-the-first-official-lego-star-wars-marvel-crossover-set-and-the-entries-are-wild/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Bay Ridge's Missing Birthday Plaque Comes Home Just in Time",
+   "blurb": "A bronze plaque honoring the day Yellow Hook renamed itself Bay Ridge on Dec. 16, 1853 had vanished from the Bay Ridge library. Former Council Member Justin Brannan spotted it in a social media video and got it returned. Now the original and a $2,347.05 replica are both back for the neighborhood's 173rd birthday.",
+   "quip": "Happy birthday, Bay Ridge. Your present was your own plaque, twice.",
+   "source": "Brooklyn Paper",
+   "url": "https://www.brooklynpaper.com/bay-ridge-173rd-birthday-missing-plaque/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Seattle's Duck Queen Now Has 12,209 Rubber Ducks",
+   "blurb": "Charlotte Lee has held the Guinness World Record for the largest rubber duck collection since 2003, when she had 1,439. In November she applied to beat her own record with 12,209. Her basement is floor-to-ceiling shelves of duckies, and thousands more live in numbered boxes in the attic and garage. She says she's running out of space.",
+   "quip": "At this point the ducks are just letting her live there.",
+   "source": "UPI Odd News",
+   "url": "https://www.upi.com/Odd_News/2026/12/16/guinness-world-records-rubber-ducks/6281797436916/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Moose Fight Paused for Festive Antler Decorating",
+   "blurb": "Andrew Ellis was filming two bull moose brawling in his yard in Meadow Lakes, Alaska, when a lit-up tree decoration got caught between them. The Christmas lights tangled in one moose's antlers, and the fight paused while he shook them off. Then the brawl resumed, and a third moose showed up just to watch.",
+   "quip": "Nothing says holiday spirit like getting tinsel-checked mid-fight.",
+   "source": "UPI Odd News",
+   "url": "https://www.upi.com/Odd_News/2026/12/16/alaska-moose-fight-christmas-lights/2951797442465/"
+  }
+ ]
+}
