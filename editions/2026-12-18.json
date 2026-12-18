@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-18T06:00",
+  "current": {
+   "temp": 32,
+   "feels": 26,
+   "code": 0,
+   "wind": 4
+  },
+  "today": {
+   "hi": 43,
+   "lo": 32,
+   "code": 3,
+   "rain": 4,
+   "sunrise": "2026-12-18T07:14",
+   "sunset": "2026-12-18T16:30"
+  },
+  "tomorrow": {
+   "hi": 39,
+   "lo": 32,
+   "code": 3,
+   "rain": 0
+  },
+  "hourly": [
+   {
+    "t": "2026-12-18T00:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T01:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T02:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T03:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-18T04:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-18T05:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T06:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T07:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T08:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T09:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T10:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T11:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T12:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T13:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T14:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T15:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T16:00",
+    "temp": 41,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T17:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-18T18:00",
+    "temp": 39,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T19:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T20:00",
+    "temp": 37,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T21:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T22:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-18T23:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T00:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T01:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T02:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T03:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T04:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T05:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T06:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T07:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T08:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T09:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T10:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T11:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T12:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T13:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T14:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T15:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T16:00",
+    "temp": 36,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T17:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T18:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T19:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T20:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T21:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T22:00",
+    "temp": 32,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T23:00",
+    "temp": 32,
+    "code": 2,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Accio Good Vibes: First Reactions Say the Harry Potter Show Has the Magic",
+   "blurb": "HBO's new Harry Potter series arrives on Christmas Day, and the first people to see the opening two episodes are thrilled. One early viewer said some magic is back in our muggle lives and called the music magical and nostalgic. At the premiere, fans loudly cheered Paapa Essiedu's first appearance as Snape. Full reviews are still under embargo, so the owls are holding the rest of the mail.",
+   "quip": "Seven days until Hogwarts. Start sorting the family now.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/tv-shows/news/harry-potter-first-reaction-praise-hbo-series-magic-is-back/"
+  },
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Falcom Drops Four Trails Games at Once, Merry JRPG Christmas",
+   "blurb": "Falcom packed its annual shareholders meeting with news: four Trails games are now in development. Trails beyond the Horizon 2 is aiming for fall 2027 in Japan and will wrap up Van's story. On top of that, Trails in the Sky the 3rd, Trails from Zero and Trails to Azure are all getting full 3D remakes, with no release windows yet.",
+   "quip": "Clear your calendar. Actually, clear the next decade.",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Man Finds a Gold Ring on a Walk, Internet Yells 'Destroy It!'",
+   "blurb": "On a walk in Guernsey, 54-year-old Ollie Dorey spotted a glint of gold and found a ring an expert thinks is a posy ring from between 1625 and 1750. BBC Guernsey posted the find on Instagram, and the comments went full Middle-earth. People asked if the finder was named Smeagol and joked that the engraving was some form of Elvish.",
+   "quip": "If he starts calling it his precious, somebody call Gandalf.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/man-finds-ancient-gold-ring-and-everyone-is-comparing-it-to-lord-of-the-rings-3437611/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Jack Black Wants a Heavy Metal Rock Opera With Celine Dion",
+   "blurb": "Jack Black and Celine Dion ended up sitting near each other at Metallica's Sphere show in Las Vegas last month, both headbanging with their metalhead sons. On Jimmy Kimmel Live! this week, Black pitched a full-on heavy metal rock opera on Broadway starring the two of them. Small problem: he says she hasn't returned his emails yet.",
+   "quip": "My Heart Will Go On, But Make It Thrash.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/jack-black-heavy-metal-rock-opera-celine-dion/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Sea Devils Surface: Doctor Who's Spin-Off Hits Disney+ January 6",
+   "blurb": "The Doctor Who spin-off The War Between the Land and the Sea finally has a U.S. home. It debuts on Disney+ on January 6, 2027. Russell Tovey stars as a UNIT staffer stuck mediating between humanity and the Sea Devils, alongside Jemma Redgrave and Gugu Mbatha-Raw.",
+   "quip": "Finally, a war where the only weapon is diplomacy and gills.",
+   "source": "Collider",
+   "url": "https://collider.com/doctor-who-spinoff-war-between-the-land-and-the-sea-disney-plus-release-date/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Rawr in Style: Tekken's King Gets His Own Nike Air Max 1s",
+   "blurb": "Nike and Bandai Namco just launched the Nike X King collection, starring Tekken's jaguar-masked wrestler. One pair of Air Max 1s nods to King's Tekken 3 look with a low-poly swoosh, grey fur and red accents, plus a Tekken 3 box. It drops today, December 18, through the SNKRS app in the US, UK and other regions, with a tracksuit, facemask and tees too.",
+   "quip": "Finally, shoes that can do a Giant Swing.",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "You Are Already Shuffled: Fist of the North Star Artist Draws a Pokemon Card",
+   "blurb": "Tetsuo Hara, co-creator of Fist of the North Star, illustrated a special rare Crasher Wake's Fervor card for the next Pokemon TCG set, Flowing Fists. It's his second Pokemon card after Palafin ex. Flowing Fists arrives Saturday, February 6, 2027, with Mega Lucario Z and Mega Absol Z, and prerelease events start January 23.",
+   "quip": "Crasher Wake has never looked this ready to fight a whole wasteland.",
+   "source": "VGC",
+   "url": "https://www.videogameschronicle.com/news/exclusive-heres-pokemons-next-tcg-card-from-fist-of-the-north-star-co-creator/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "The Giant 2027 Has Landed in Times Square",
+   "blurb": "The seven-foot-tall 2027 numerals arrived in Times Square on Thursday, parked at Broadway Plaza between 46th and 47th streets. They'll stay on display for a few days so everyone can pose with them, then head up to One Times Square to light up at midnight on December 31. They're built with 604 LED bulbs and flash in four colors.",
+   "quip": "The only New Year's Eve plan with no bathroom problem.",
+   "source": "amNY",
+   "url": "https://www.amny.com/entertainment/arts-entertainment/2027-times-square-new-years-eve-numerals-have-arrived/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "New Jersey's Pez King Now Owns 7,009 Dispensers",
+   "blurb": "Brian Trauman of New Jersey has grown his world-record Pez collection to 7,009 different dispensers. He first set the Guinness record back in 2023 with 5,548. He says he wouldn't even mind if someone beat him, as long as people enjoy the Pez.",
+   "quip": "That's a lot of tiny heads tilting back at once.",
+   "source": "UPI Odd News",
+   "url": "https://www.upi.com/Odd_News/2026/12/17/guinness-world-records-pez-dispensers/2921797522161/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "This Cup Noodles Popcorn Bucket Makes You Wait Three Minutes",
+   "blurb": "Universal Studios Japan and Nissin made ramen-flavored popcorn, topped with Cup Noodles bits like egg, shrimp and the famous mystery meat. The collectible bucket plays a hot-water sound, locks its lid for three minutes, then sounds an alarm when snack time is ready. It's at the park from January 28 to March 30, 2027, and yes, there's an override for the impatient.",
+   "quip": "The most patience a theme park has ever asked of anyone, and there's a line for it.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/food/universal-studios-reveals-cup-noodles-popcorn-bucket-that-makes-you-wait-three-minutes-to-eat-3437815/"
+  }
+ ]
+}
