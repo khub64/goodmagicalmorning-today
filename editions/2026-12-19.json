@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-19T06:00",
+  "current": {
+   "temp": 32,
+   "feels": 25,
+   "code": 0,
+   "wind": 5
+  },
+  "today": {
+   "hi": 40,
+   "lo": 31,
+   "code": 3,
+   "rain": 0,
+   "sunrise": "2026-12-19T07:15",
+   "sunset": "2026-12-19T16:30"
+  },
+  "tomorrow": {
+   "hi": 41,
+   "lo": 31,
+   "code": 3,
+   "rain": 5
+  },
+  "hourly": [
+   {
+    "t": "2026-12-19T00:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T01:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T02:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T03:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T04:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T05:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T06:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T07:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T08:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T09:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T10:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T11:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T12:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T13:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T14:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T15:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T16:00",
+    "temp": 38,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T17:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T18:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T19:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T20:00",
+    "temp": 32,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T21:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T22:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-19T23:00",
+    "temp": 32,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T00:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T01:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T02:00",
+    "temp": 31,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T03:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T04:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T05:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T06:00",
+    "temp": 31,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T07:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T08:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T09:00",
+    "temp": 34,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T10:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T11:00",
+    "temp": 37,
+    "code": 1,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T12:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T13:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T14:00",
+    "temp": 41,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T15:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T16:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-20T17:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-20T18:00",
+    "temp": 35,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T19:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T20:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-20T21:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-20T22:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-20T23:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 5
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Hey! Watch! A Zelda Movie Direct Drops Monday",
+   "blurb": "Nintendo is holding a Direct all about the live-action Legend of Zelda movie on December 22 at 9am ET, promising a first look at the world brought to life on screen. We've only seen official shots of Benjamin Evan Ainsworth's Link and Bo Bragason's Zelda so far. Don't expect game news, just movie magic. The film hits theaters April 30, 2027.",
+   "quip": "Monday morning plans: coffee, Direct, yell \"Excuse me, Princess\" at the screen.",
+   "source": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Finish the Fight: A Halo Movie and Warcraft Show Are On the Way",
+   "blurb": "Xbox and Skydance announced the first-ever feature-length Halo movie, plus a Warcraft TV series. The Warcraft show comes from Kilter Films, the Jonathan Nolan and Lisa Joy company behind Amazon's Fallout. Halo is turning 25, and Warcraft has been going for more than three decades.",
+   "quip": "Master Chief finally gets the big screen. Please, nobody take off the helmet.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Meet Donut, Officially the World's Loudest Cat",
+   "blurb": "Guinness World Records confirmed on December 18 that Donut, the cat behind the a_cat_called_donut Instagram with over 1.1 million followers, has the loudest meow ever recorded at just under 83 decibels. That's about as loud as a crowded restaurant. His owner says it wasn't even his loudest meow.",
+   "quip": "Breakfast is late by four seconds? The whole block is going to hear about it.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/influencer-cat-breaks-breaks-world-record-for-loudest-meow-ever-and-he-can-go-louder-3437999/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "53 Years Later, Elton and CMAT Step Into the Number One Spot",
+   "blurb": "Elton John and CMAT's new take on \"Step Into Christmas\" just hit Number One on the UK singles chart, 53 years after the original peaked at Number 24. That breaks Kate Bush's record for the longest wait to the top. It's Elton's 11th UK Number One and CMAT's very first.",
+   "quip": "Patience is a virtue, and apparently also a chart strategy.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Bond Will Return: 007 First Light Is Getting a Sequel",
+   "blurb": "IO Interactive and Amazon confirmed on December 18 that a sequel to 007 First Light is in the works. The Hitman studio's James Bond game has sold 5 million copies in its first year. The original also lands on Switch 2 on March 18, 2027.",
+   "quip": "Shaken, not stirred, and now with a part two.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/007-first-light-2-is-officially-in-development-as-amazon-and-io-interactive-reveal-james-bond-sequel-2001010721"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Jujutsu Kaisen Season 4 Trailer Brings the Light",
+   "blurb": "A new Jujutsu Kaisen Season 4 trailer debuted at Jump Festa, introducing Hana Kurusu, whose body hosts the ancient sorcerer Angel. Her power could be key to freeing Gojo. The season adapts The Culling Game Part 2 and airs in Japan in October 2027.",
+   "quip": "Gojo's been in the Prison Realm so long he's probably redecorated.",
+   "source": "Variety",
+   "url": "https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "The Circle Is Complete: George Lucas Is Now an Action Figure",
+   "blurb": "Hasbro is turning George Lucas into a 3.75-inch Vintage Collection figure for Star Wars' 50th anniversary, complete with a camera, script and director's chair. One version is a Star Wars Celebration exclusive with packaging styled like the original script. A regular version hits stores over the summer.",
+   "quip": "Finally, a figure who can direct all your other figures.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/the-circle-is-now-complete-george-lucas-is-a-star-wars-action-figure-2000854331"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Brooklyn Brewery Soft-Opens Its Brand New Williamsburg Home",
+   "blurb": "Brooklyn Brewery surprised everyone by soft-opening its new home at 1 Wythe Avenue on December 17, ahead of its planned December 31 date. It's the brewery's big move after 30 years on North 11th Street, with the official grand opening set for April.",
+   "quip": "New Year's Eve plans just got a whole lot hoppier.",
+   "source": "Greenpointers",
+   "url": "https://greenpointers.com/2026/12/18/brooklyn-brewery-opens-doors-to-its-new-home-in-williamsburg/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "A Shark Lost to Science Was Hiding on YouTube All Along",
+   "blurb": "The smoothtooth blacktip shark was known from a single 1902 specimen for about a century, and no scientist had ever seen one alive. Then a researcher went hunting on YouTube and found an angler in Oman releasing one. More videos turned up schools of up to 20 sharks in Oman and Kuwait.",
+   "quip": "Like, subscribe, and help rediscover a species.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/for-120-years-no-scientist-had-ever-seen-this-shark-alive-then-one-checked-youtube-2000854217"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Sea Lion Shuts Down a Highway, Then Takes a Couch Nap",
+   "blurb": "A sea lion strolled onto California's Byron Highway on December 17, about 3.5 miles from the nearest water. Officers guided it into a front yard, where it flopped onto a red leather couch. The Marine Mammal Center named it Sandhill and took it in for a checkup, and police said it seemed totally unbothered.",
+   "quip": "Same, Sandhill. Same.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/sea-lion-wanders-onto-california-highway-before-relaxing-on-someones-couch-3438110/"
+  }
+ ]
+}
