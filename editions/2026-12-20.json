@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-20T06:00",
+  "current": {
+   "temp": 29,
+   "feels": 21,
+   "code": 0,
+   "wind": 6
+  },
+  "today": {
+   "hi": 42,
+   "lo": 29,
+   "code": 3,
+   "rain": 9,
+   "sunrise": "2026-12-20T07:15",
+   "sunset": "2026-12-20T16:31"
+  },
+  "tomorrow": {
+   "hi": 49,
+   "lo": 33,
+   "code": 3,
+   "rain": 17
+  },
+  "hourly": [
+   {
+    "t": "2026-12-20T00:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T01:00",
+    "temp": 30,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T02:00",
+    "temp": 30,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T03:00",
+    "temp": 30,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T04:00",
+    "temp": 30,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T05:00",
+    "temp": 30,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T06:00",
+    "temp": 29,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T07:00",
+    "temp": 29,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T08:00",
+    "temp": 29,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T09:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T10:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T11:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T12:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T13:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T14:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-20T15:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T16:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T17:00",
+    "temp": 36,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T18:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-20T19:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-20T20:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-20T21:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-20T22:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 6
+   },
+   {
+    "t": "2026-12-20T23:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 9
+   },
+   {
+    "t": "2026-12-21T00:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 10
+   },
+   {
+    "t": "2026-12-21T01:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 13
+   },
+   {
+    "t": "2026-12-21T02:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 10
+   },
+   {
+    "t": "2026-12-21T03:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 8
+   },
+   {
+    "t": "2026-12-21T04:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 7
+   },
+   {
+    "t": "2026-12-21T05:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 6
+   },
+   {
+    "t": "2026-12-21T06:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-21T07:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-21T08:00",
+    "temp": 40,
+    "code": 1,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-21T09:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 17
+   },
+   {
+    "t": "2026-12-21T10:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-21T11:00",
+    "temp": 47,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-21T12:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T13:00",
+    "temp": 49,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T14:00",
+    "temp": 49,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T15:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T16:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T17:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T18:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T19:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T20:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T21:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T22:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T23:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "music",
+   "headline": "We Care a Lot: Faith No More Play Their First Show in a Decade",
+   "blurb": "Faith No More played Oakland's Fox Theater on December 18, their first show since August 2016. They ripped through 18 songs, from \"Epic\" to \"We Care a Lot,\" and phones were locked in pouches for a phone-free night. More dates are booked for 2027 across South America, Australia, New Zealand and Europe, with Alice in Chains and Mastodon joining the South American run.",
+   "quip": "Phones in pouches, hands in the air. That is the way.",
+   "source": "Loudwire",
+   "url": "https://loudwire.com/faith-no-more-play-first-show-decade-setlist-video/"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Dan Da Dan Season 3 Lands in July, and a Movie Is on the Way",
+   "blurb": "Jump Festa 2027 brought double the weird: Dan Da Dan Season 3 starts airing in July 2027, and a standalone movie adapting the fan-favorite Zuma Arc hits theaters in 2028. Science Saru is animating both. The new season adds the Slit-Mouthed Woman, the scariest urban legend in Kamigoe City, front and center on the key art.",
+   "quip": "Okarun, please. Just one normal week. For us.",
+   "source": "Variety",
+   "url": "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Smartest Country Trivia Has the Whole Planet Quizzing Strangers",
+   "blurb": "A browser game called Smartest Country matches you with a random stranger for five general knowledge questions, and every answer counts toward your country's ranking. Creator Nado's post about it passed 10.9 million views on X, and the site says it was closing in on 3 million plays in under 24 hours. Luxembourg leads right now, and the US sits 21st despite playing the most games.",
+   "quip": "Studying for this harder than we ever studied in school.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/viral-trivia-game-pits-strangers-against-each-other-to-crown-the-worlds-smartest-country-3438226/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Believe It! Kishimoto Is Back With a New Naruto Manga",
+   "blurb": "Original creator Masashi Kishimoto is writing Naruto Shadow Rising, a new manga coming to Weekly Shonen Jump in 2027. It fills a gap in the story before Naruto becomes Hokage, reuniting Team 7 for a mission tied to secrets about the First Hokage. Kishimoto says it's a limited run planned for about six months.",
+   "quip": "Time to dust off the headband and practice running with our arms back.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/anime/news/naruto-officially-returning-in-2027-with-new-manga-from-original-creator-watch-trailer/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Parquet Courts Return With a Sold-Out Queens Club Show",
+   "blurb": "Parquet Courts played their first show in over four years on December 18 at TV Eye, a 250-capacity club in Ridgewood. It sold out in a minute, and fans stood outside holding cardboard signs begging for tickets. New supergroup Silk Fence opened.",
+   "quip": "Cardboard sign game strong. Respect to the hustle.",
+   "source": "Stereogum",
+   "url": "https://stereogum.com/2572852/parquet-courts-play-first-show-in-over-four-years/news/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Vampire Survivors Goes 3D in a Free Surprise Party Game",
+   "blurb": "To celebrate Vampire Survivors turning five, Poncle dropped Vampire Party on Steam, a couch party game inspired by Mario Party and Power Stone. It's the first time the cast appears in 3D, zipping around to blast rivals and grab crystals. It's free until Sunday, which is today, so grab it fast.",
+   "quip": "As always: the garlic is overpowered. Go get the garlic.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/the-vampire-survivors-go-3d-in-free-surprise-party-game-on-steam-2001011131"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Would You Kindly Wishlist? BioShock Remake Tops 1 Million",
+   "blurb": "The ground-up BioShock remake passed 1 million wishlists less than a week after its Game Awards reveal, 2K announced. Certain Affinity is building it for Xbox Series X/S, PS5 and PC, due early in 2028. Owners of BioShock: The Collection also got a free Legacy Collection upgrade with performance boosts and new collectibles.",
+   "quip": "Would you kindly let early 2028 hurry up?",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Fun City Tattoo Celebrates 50 Years on St. Marks Place",
+   "blurb": "East Village staple Fun City Tattoo is marking 50 years of inking New Yorkers, the longest run of any shop in the city. Owner \"Big Steve\" Pedone started at the front desk at 18 and has been there 26 years. The shop has 12 artists, a wall of flash painted right on the building, and no plans to slow down.",
+   "quip": "Fifty years and still the coolest storefront on St. Marks.",
+   "source": "amNY",
+   "url": "https://www.amny.com/business-finance/fun-city-tattoo-celebrates-50-years-east-village/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "One Tiny House for a Stray Cat Turned Into a Whole Kitty Village",
+   "blurb": "A man named Barna built a heated little house with a light and camera for a stray cat named Domino. Then a friend showed up, so he built a two-story condo, and the neighborhood kept growing. Now four or five cats sleep in the houses, including a mom and kittens named Winnie, Bowie and Ziggy.",
+   "quip": "Best landlord in history. Rent is paid in slow blinks.",
+   "source": "Upworthy",
+   "url": "https://www.upworthy.com/man-creates-tiny-cat-house-kitty-village-ex1/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "A Student Built a Working 3D Printer Out of Lego",
+   "blurb": "University student Adam Turaj built a functioning 3D printer using $30 of Lego bricks for the frame, base and moving bed. Lego makes up 92% of the machine, and the whole build came to just over $173 with a Raspberry Pi and extruder parts. The schematics are free on GitHub.",
+   "quip": "Next step: a printer that prints more Lego. Infinite loop unlocked.",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2345277/lego-brick-3d-printer-diy-github-project/"
+  }
+ ]
+}
