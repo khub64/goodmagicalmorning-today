@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T06:11-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-21T06:00",
+  "current": {
+   "temp": 38,
+   "feels": 32,
+   "code": 0,
+   "wind": 6
+  },
+  "today": {
+   "hi": 51,
+   "lo": 35,
+   "code": 3,
+   "rain": 6,
+   "sunrise": "2026-12-21T07:16",
+   "sunset": "2026-12-21T16:31"
+  },
+  "tomorrow": {
+   "hi": 45,
+   "lo": 32,
+   "code": 3,
+   "rain": 2
+  },
+  "hourly": [
+   {
+    "t": "2026-12-21T00:00",
+    "temp": 40,
+    "code": 2,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-21T01:00",
+    "temp": 40,
+    "code": 1,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-21T02:00",
+    "temp": 40,
+    "code": 2,
+    "rain": 6
+   },
+   {
+    "t": "2026-12-21T03:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-21T04:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-21T05:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-21T06:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-21T07:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-21T08:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T09:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T10:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T11:00",
+    "temp": 50,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T12:00",
+    "temp": 50,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T13:00",
+    "temp": 51,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T14:00",
+    "temp": 50,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T15:00",
+    "temp": 50,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T16:00",
+    "temp": 48,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T17:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T18:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T19:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T20:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T21:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T22:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-21T23:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T00:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T01:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T02:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T03:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T04:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T05:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T06:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T07:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T08:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-22T09:00",
+    "temp": 36,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-22T10:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-22T11:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-22T12:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-22T13:00",
+    "temp": 44,
+    "code": 1,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-22T14:00",
+    "temp": 45,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-22T15:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-22T16:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-22T17:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-22T18:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T19:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T20:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T21:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T22:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T23:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Dunesday Delivers: The Biggest Box Office Weekend in US History",
+   "blurb": "Avengers: Doomsday and Dune: Part Three opened side by side and pulled in a combined $443 million in North America, the biggest domestic box office weekend ever. Doomsday made $365 million of that, edging past Spider-Man: Brand New Day for the best domestic opening of all time. Add the rest of the planet and the pair made nearly $1.16 billion. That's a lot of popcorn.",
+   "quip": "Doctor Doom and a giant sandworm just saved the snack bar.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/dunesday-box-office-avengers-doomsday-dune-part-three/"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Plus Ultra, One Last Time: My Hero Academia Gets a New Movie",
+   "blurb": "My Hero Academia is coming back for a fifth movie, announced at Jump Festa in Tokyo. Creator Kohei Horikoshi says director Kenji Nagasaki asked him to make \"one last movie\" together. It's a brand new story about Deku's student days after the final war, as the last embers of One For All burn out. No release date yet, so pace your crying.",
+   "quip": "Deku is going to cry. We are going to cry. All Might will flex.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/anime/news/my-hero-academia-creator-breaks-silence-on-returning-for-one-last-movie/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Megabonk's Mystery Developer Was YouTuber Dani the Whole Time",
+   "blurb": "A commenter once said Dani's games are only popular because he's famous. So the YouTuber made one in secret, under a fake name, with a disguised voice. That game was Megabonk, which sold 1 million copies in two weeks. He finally confessed in a 40-minute video on December 18. The alias was Vedinad, which is Danidev spelled backwards, and some fans had already recreated his room in 3D to prove it.",
+   "quip": "Clark Kent took off the glasses and he was holding a skateboarding skeleton.",
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "King Gizzard Accidentally Made a Smash Hit for GTA 6",
+   "blurb": "Australian psych-rockers King Gizzard & The Lizard Wizard teamed up with Justice, Tame Impala and SZA on \"Flower In A Hurricane,\" the song from GTA 6's launch trailer. It climbed to number 11 on the Billboard Hot 100, a career high for the band, with over 165 million Spotify streams. \"Not sure how that happened!\" says frontman Stu Mackenzie. He'd also love to release their original demo, if Rockstar says yes.",
+   "quip": "Twenty-nine albums in, and all it took was one swamp full of car thieves.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/king-gizzard-lizard-wizard-on-surprise-gta-6-hit-not-sure-how-that-happened-3979471"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "April O'Neil Gets Her Own Comic, in April, Obviously",
+   "blurb": "The Ninja Turtles' favorite reporter is headlining her own limited series for the first time in more than three decades. Teenage Mutant Ninja Turtles: April O'Neil is a five-issue run from writer Stephanie Williams and artist Emma Kubert, and it hits comic shops in April 2027. Her mission: rescue Baxter Stockman, the old boss whose robots once chased her through the sewers. It also kicks off a summer-long Turtles crossover.",
+   "quip": "Saving your worst ex-boss deserves a hazard pay pizza.",
+   "source": "Collider",
+   "url": "https://collider.com/teenage-mutant-ninja-turtles-april-oneil-spin-off-comic-release-date/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "The Soul Still Burns: SoulCalibur Turns 30",
+   "blurb": "Thirty years ago yesterday, Soul Edge landed on the original PlayStation in Japan and started the whole SoulCalibur saga. Bandai Namco is celebrating with an anniversary logo, a thank-you video and the message \"The Legend Will Never Die.\" There's no new game announced, but SoulCalibur II, the one with Link, is playable through Nintendo Switch Online right now.",
+   "quip": "A tale of souls, swords and that one friend who only mashes buttons as Kilik.",
+   "source": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal"
+  },
+  {
+   "slot": "main",
+   "category": "popculture",
+   "headline": "Pop-Tarts Bowl Mascots Can Now Eat Each Other",
+   "blurb": "The Pop-Tarts Bowl is back December 29 in Orlando, with Oklahoma State taking on Clemson. Six edible mascots will take the field, including the first Super Stuffed one, Strawberry Blast, and this year they're allowed to eat each other. The game's MVP takes home a trophy that is also a real, working toaster. Both schools have been posting pastry content all week.",
+   "quip": "We have never cared more about a football game, or less about the football.",
+   "source": "Bleeding Cool",
+   "url": "https://bleedingcool.com/tv/2026-pop-tarts-bowl-fever-has-taken-over-osu-clemson-video/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Give a Coat, Get a Beer at 12 Bushwick Bars",
+   "blurb": "Twelve Bushwick bars and taprooms are running a winter coat drive through New Year's Day, and every coat you drop off gets you a free beer. Pine Box Rock Shop, Cobra Club, KCBC Tap Room and Wonderville are all in on it. The coats go straight to the Ali Forney Center, which houses and supports homeless LGBTQ+ youth in New York City. Your closet gets lighter and somebody gets warmer.",
+   "quip": "Finally, a good use for the puffer you bought in 2014.",
+   "source": "Bushwick Daily",
+   "url": "https://bushwickdaily.com/community/12-bushwick-bars-pour-a-free-beer-for-every-coat-given-to-homeless-lgbtq-youth-through-new-years-day/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Runaway Bull Beats the Cops, Loses to a Rodeo Champ",
+   "blurb": "A 1,000-pound bull escaped an arena and went wandering through a neighborhood in Rochester, Massachusetts. Police tried to lasso it themselves, then admitted that watching five seasons of Yellowstone does not make you a cowboy. Luckily the bull's owner is New England Rodeo champ Derrick Costa, who roped it by one horn. The bull was safely loaded into a trailer.",
+   "quip": "Season six: the bull gets his own spin-off.",
+   "source": "UPI Odd News",
+   "url": "https://www.upi.com/Odd_News/2026/12/17/loose-bull-rochester-massachusetts/1081797519480/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "NASA Found a Reindeer, an Angel and a Christmas Tree in Space",
+   "blurb": "NASA's Chandra X-ray Observatory team just shared its holiday card, and it's made of stars. The new images show star-forming regions that look like a snow angel, a red-nosed reindeer and a blue spruce Christmas tree. The angel's wings are really bubbles of hot gas blown out by a massive young star. The reindeer is officially the Heart Nebula, which also goes by the Running Dog Nebula.",
+   "quip": "Reindeer, heart or running dog: the universe's best ink blot test.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/"
+  }
+ ]
+}
