@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-22T06:00",
+  "current": {
+   "temp": 33,
+   "feels": 26,
+   "code": 0,
+   "wind": 5
+  },
+  "today": {
+   "hi": 47,
+   "lo": 32,
+   "code": 3,
+   "rain": 1,
+   "sunrise": "2026-12-22T07:16",
+   "sunset": "2026-12-22T16:32"
+  },
+  "tomorrow": {
+   "hi": 56,
+   "lo": 36,
+   "code": 3,
+   "rain": 47
+  },
+  "hourly": [
+   {
+    "t": "2026-12-22T00:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T01:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T02:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T03:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T04:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T05:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T06:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T07:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T08:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T09:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T10:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-22T11:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-22T12:00",
+    "temp": 44,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-22T13:00",
+    "temp": 46,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T14:00",
+    "temp": 47,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T15:00",
+    "temp": 45,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T16:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T17:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T18:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T19:00",
+    "temp": 37,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T20:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T21:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T22:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-22T23:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-23T00:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-23T01:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-23T02:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-23T03:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-23T04:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-23T05:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-23T06:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-23T07:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-23T08:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-23T09:00",
+    "temp": 48,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-23T10:00",
+    "temp": 52,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-23T11:00",
+    "temp": 54,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-23T12:00",
+    "temp": 53,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-23T13:00",
+    "temp": 54,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-23T14:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-23T15:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-23T16:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 6
+   },
+   {
+    "t": "2026-12-23T17:00",
+    "temp": 54,
+    "code": 3,
+    "rain": 8
+   },
+   {
+    "t": "2026-12-23T18:00",
+    "temp": 54,
+    "code": 3,
+    "rain": 8
+   },
+   {
+    "t": "2026-12-23T19:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 8
+   },
+   {
+    "t": "2026-12-23T20:00",
+    "temp": 56,
+    "code": 3,
+    "rain": 47
+   },
+   {
+    "t": "2026-12-23T21:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 47
+   },
+   {
+    "t": "2026-12-23T22:00",
+    "temp": 56,
+    "code": 3,
+    "rain": 47
+   },
+   {
+    "t": "2026-12-23T23:00",
+    "temp": 56,
+    "code": 3,
+    "rain": 47
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Princess Donut Is Going to the Movies: Dungeon Crawler Carl Gets a Film",
+   "blurb": "Dungeon Crawler Carl, the bestselling book series about a guy and his ex-girlfriend's talking cat surviving a livestreamed alien dungeon, is getting a movie directed by Taika Waititi, according to Variety. The Peacock TV series from Seth MacFarlane's Fuzzy Door is still happening too. Audiobook narrator Jeff Hays will play Princess Donut in both.",
+   "quip": "Princess Donut would like it noted that she was always the main character.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/prepare-to-learn-who-princess-donut-is-because-dungeon-crawler-carl-is-getting-a-movie-2001011761"
+  },
+  {
+   "slot": "top",
+   "category": "music",
+   "headline": "Gallows Are Back With Frank Carter Screaming Up Front",
+   "blurb": "UK hardcore heroes Gallows have reunited their classic lineup with original singer Frank Carter, who left the band back in 2011. They just dropped two new songs, \"Chaos\" and \"Rot,\" with Carter in full scream mode. The comeback show is March 17 at London's O2 Academy Brixton.",
+   "quip": "Somebody check on the Brixton ceiling, it has three months to prepare.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/gallows-reunite-frank-carter/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Hatsune Miku's Husband Gets a Medal From the Emperor of Japan",
+   "blurb": "Akihiko Kondo, who married Hatsune Miku in 2018, donated 5,000,039 yen (about $31,000) to Sapporo, home of Miku's creators Crypton Future Media, to help fund the Snow Festival and its Snow Miku sculpture. Now he's been honored by the Emperor for it. His post about the medal is closing in on 10 million views.",
+   "quip": "Note the 39 yen at the end. That's not a donation, that's a love letter.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/man-who-married-hatsune-miku-honored-by-emperor-of-japan-after-30k-donation-3438449/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Japan's Game Makers Pick Ocarina of Time Over GTA 6",
+   "blurb": "Famitsu's yearly Game of the Year vote, cast by Japanese developers, producers and voice actors, went to the Legend of Zelda: Ocarina of Time remake. GTA 6 took second place, with Resident Evil Requiem in third. It's only the second Nintendo game to win since the award started in 2018, after Tears of the Kingdom.",
+   "quip": "Turns out you can beat a 747 loop-de-loop with a really good ocarina.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Smashing Pumpkins Ring In 2027 With MCR's Frank Iero",
+   "blurb": "The Smashing Pumpkins will play Dick Clark's New Year's Rockin' Eve live from Chicago's Navy Pier at midnight Central on ABC and Disney+. My Chemical Romance guitarist Frank Iero is filling in for James Iha and Kiki Wong, who are home with family for the holidays. The band takes its Mellon Collie anniversary tour to Europe and the UK in 2027.",
+   "quip": "The emo-to-alt-rock pipeline is officially open for the holidays.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/smashing-pumpkins-dick-clarks-new-years-rockin-eve-mcr/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "It's the Final Countdown: Jumanji Stars Get Flash-Mobbed in Paris",
+   "blurb": "At the Paris premiere of Jumanji: Open World, viral pianist Julien Cohen started playing Europe's \"The Final Countdown\" for Jack Black and The Rock. Then the horns came in, then drums, then an opera singer, a full chorus and an electric guitar. Kevin Hart and Karen Gillan were floored too. Cohen's last flash mob, a \"Bohemian Rhapsody,\" has more than 50 million views.",
+   "quip": "Jack Black looked like a man who just found his next band.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/jack-black-the-rock-final-countdown-flashmob-jumanji-premiere/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Kaiju No. 8's Final Movie Suits Up in a New First Look",
+   "blurb": "Kaiju No. 8's story will wrap up with a movie in Japanese theaters in 2027, and Jump Festa just shared a new visual. It shows Kafka, Mina, Hoshina, Reno, Kikoru and Gen gearing up to take on Kaiju No. 9 and his army. The first two anime seasons also get a weekly rebroadcast starting in April.",
+   "quip": "Perfect time to rewatch, and to practice your monster roar.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/anime/news/kaiju-no-8-reveals-first-look-at-new-movie-return/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Brooklyn Book Bodega Just Gave Away Its One Millionth Free Book",
+   "blurb": "Brooklyn Book Bodega has handed out one million free books to NYC kids since it launched in 2018, and it celebrated at its December Community Day, where families take home as many books as they can carry. The nonprofit, run out of a Book Hub in the Brooklyn Navy Yard, has helped more than 330,000 New Yorkers build home libraries with help from over 10,000 volunteers.",
+   "quip": "A bodega where the best thing on the shelf isn't the chopped cheese.",
+   "source": "Brooklyn Paper",
+   "url": "https://www.brooklynpaper.com/brooklyn-book-bodega-one-million-books/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "A Supercomputer Counted Every Way to Stack 11 Lego Bricks",
+   "blurb": "University of Copenhagen math professor S\u00f8ren Eilers has been counting Lego combinations since 2004. With a supercomputer at Aarhus University, he found there are exactly 8,364,925,094,730,088,313 ways to connect 11 Lego bricks. A regular computer would have needed about seven years. Spread across 3,600 machines, it took one day.",
+   "quip": "And yet you will still step on exactly one of them in the dark.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/supercomputer-solves-20-year-old-lego-problem-with-8-36-quintillion-ways-to-join-11-bricks-3438565/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Prague Turned Kindergarten Drawings Into Real Christmas Lights",
+   "blurb": "Prague's third district is lit up with Christmas decorations copied straight from kindergarteners' drawings. Seven new designs joined last year's five, including a reindeer, snowman, Santa and an angel, each picked from a different local kindergarten. They hang along Seifertova and Hartigova streets in \u017di\u017ekov until January 6.",
+   "quip": "Finally, a city brave enough to light up a snowman with three arms.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/"
+  }
+ ]
+}
