@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-23T06:00",
+  "current": {
+   "temp": 43,
+   "feels": 38,
+   "code": 3,
+   "wind": 6
+  },
+  "today": {
+   "hi": 58,
+   "lo": 35,
+   "code": 51,
+   "rain": 21,
+   "sunrise": "2026-12-23T07:17",
+   "sunset": "2026-12-23T16:32"
+  },
+  "tomorrow": {
+   "hi": 60,
+   "lo": 52,
+   "code": 65,
+   "rain": 100
+  },
+  "hourly": [
+   {
+    "t": "2026-12-23T00:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-23T01:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-23T02:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-23T03:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-23T04:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-23T05:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-23T06:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-23T07:00",
+    "temp": 45,
+    "code": 51,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-23T08:00",
+    "temp": 46,
+    "code": 51,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-23T09:00",
+    "temp": 49,
+    "code": 51,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-23T10:00",
+    "temp": 52,
+    "code": 51,
+    "rain": 9
+   },
+   {
+    "t": "2026-12-23T11:00",
+    "temp": 57,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-23T12:00",
+    "temp": 56,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-23T13:00",
+    "temp": 57,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-23T14:00",
+    "temp": 57,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-23T15:00",
+    "temp": 57,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-23T16:00",
+    "temp": 56,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-23T17:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-23T18:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-23T19:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-23T20:00",
+    "temp": 55,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-23T21:00",
+    "temp": 56,
+    "code": 3,
+    "rain": 7
+   },
+   {
+    "t": "2026-12-23T22:00",
+    "temp": 57,
+    "code": 3,
+    "rain": 11
+   },
+   {
+    "t": "2026-12-23T23:00",
+    "temp": 57,
+    "code": 3,
+    "rain": 21
+   },
+   {
+    "t": "2026-12-24T00:00",
+    "temp": 57,
+    "code": 51,
+    "rain": 38
+   },
+   {
+    "t": "2026-12-24T01:00",
+    "temp": 57,
+    "code": 53,
+    "rain": 72
+   },
+   {
+    "t": "2026-12-24T02:00",
+    "temp": 57,
+    "code": 53,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T03:00",
+    "temp": 58,
+    "code": 55,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T04:00",
+    "temp": 58,
+    "code": 51,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T05:00",
+    "temp": 58,
+    "code": 61,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T06:00",
+    "temp": 57,
+    "code": 61,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T07:00",
+    "temp": 58,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T08:00",
+    "temp": 58,
+    "code": 61,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T09:00",
+    "temp": 58,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T10:00",
+    "temp": 58,
+    "code": 51,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T11:00",
+    "temp": 58,
+    "code": 65,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T12:00",
+    "temp": 58,
+    "code": 65,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T13:00",
+    "temp": 59,
+    "code": 65,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T14:00",
+    "temp": 60,
+    "code": 61,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T15:00",
+    "temp": 60,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T16:00",
+    "temp": 60,
+    "code": 65,
+    "rain": 94
+   },
+   {
+    "t": "2026-12-24T17:00",
+    "temp": 60,
+    "code": 61,
+    "rain": 84
+   },
+   {
+    "t": "2026-12-24T18:00",
+    "temp": 58,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T19:00",
+    "temp": 57,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T20:00",
+    "temp": 56,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T21:00",
+    "temp": 56,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T22:00",
+    "temp": 56,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T23:00",
+    "temp": 54,
+    "code": 63,
+    "rain": 100
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "It's Dangerous to Go Alone, So Bring Friends: Zelda Movie Trailer Is Here",
+   "blurb": "Nintendo's Legend of Zelda movie Direct dropped the first full trailer for the live-action film, our first real look at Benjamin Evan Ainsworth as Link and Bo Bragason as Zelda. It nods to Ocarina of Time, Breath of the Wild and Tears of the Kingdom, and new cast includes Uli Latukefu as Ganondorf, Dichen Lachman as Impa and Simon Helberg as Beedle. The movie hits theaters April 30.",
+   "quip": "Howard from The Big Bang Theory as Beedle was not on our 2026 bingo card, and yet here we are, thrilled.",
+   "source": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Avengers: Doomsday Smashes Through $1 Billion in Record Time",
+   "blurb": "Avengers: Doomsday crossed $1 billion worldwide on Monday, per Deadline, tying Spider-Man: Brand New Day as the second-fastest movie ever to get there. It also beat Brand New Day's domestic opening, $365.3 million to $360 million, and set a new Monday record of $47.1 million. Only Avengers: Endgame got to a billion faster.",
+   "quip": "Doctor Doom's evil plan was apparently just selling a lot of popcorn.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/avengers-doomsday-just-crossed-the-1-billion-mark-2000855304"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Wallace & Gromit Sing 'I'm Still Standing' and the Internet Melts",
+   "blurb": "Aardman is turning 50, and to celebrate, the stop-motion studio made Wallace & Gromit cover Elton John's 1983 hit \"I'm Still Standing,\" with cameos from Feathers McGraw and other Aardman favorites. It closed out the BBC documentary Cracking Job Gromit: Aardman at 50 and has since racked up millions of views across social media. Fans especially loved that it's clearly 100 percent handmade.",
+   "quip": "Feathers McGraw is still standing too, which is frankly concerning for every museum in Britain.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/film/wallace-gromit-aardman-50th-anniversary-viral-elton-john-cover-shaun-sheep-3979752"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Silksong's Next Free Expansion, Steelslayer, Is Coming in 2027",
+   "blurb": "Team Cherry just finished serving up the Sea of Sorrow DLC for Hollow Knight: Silksong, and now it has teased a second expansion called Steelslayer. It promises new boss fights, new tools and new music from composer Christopher Larkin, led by Steel Assassin Sharpe, a Kickstarter backer character. It lands in Pharloom sometime in 2027 and, like Sea of Sorrow, it's free for everyone.",
+   "quip": "Free DLC from Team Cherry? We waited years for Silksong, we can wait for this one standing on our heads.",
+   "source": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "SAULT Sneak Out Another Surprise Album Overnight",
+   "blurb": "UK collective SAULT, led by Inflo and Cleo Sol, did their favorite trick again and dropped a brand new album with zero warning. Untitled (Courage) has 10 tracks of soul, funk, jazz and hip-hop and is their second album of 2026 after January's Chapter 1. Stereogum says to listen for the wild vocal outburst in \"Olive & Popeye.\"",
+   "quip": "SAULT doesn't do rollouts. SAULT does Christmas morning surprises, two days early.",
+   "source": "Stereogum",
+   "url": "https://stereogum.com/2636020/sault-release-latest-surprise-album-untitled-courage/music/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Jon Stewart and Stephen Colbert Join a Royal Tenenbaums Reading",
+   "blurb": "Project ALS is putting on a one-night-only live reading of Wes Anderson's The Royal Tenenbaums on February 6 at the Church of St. Paul and St. Anthony in New York City, raising money for ALS research. The cast includes Matthew Broderick, Stephen Colbert, Jon Stewart, Amanda Seyfried, Richard Kind and Andy Cohen, with roles still to be announced. Griffin Dunne directs.",
+   "quip": "We are calling it now: Colbert as Royal, Stewart in the tracksuit.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/the-royal-tenenbaums-nyc-charity-reading-project-als-jon-stewart-stephen-colbert-amanda-seyfried/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Pragmata's Diana Can Now Dress Up as a Cup Noodle",
+   "blurb": "Capcom's sci-fi shooter Pragmata just got free Nissin Cup Noodle outfits. Diana can go full noodle cup or wear a subtler look with ribbons and the logo, and Hugh straps an emergency Cup Noodle to his spacesuit. Push Square is already calling it the best free DLC of 2026.",
+   "quip": "Just add hot water and three minutes of intergalactic combat.",
+   "source": "Push Square",
+   "url": "https://www.pushsquare.com/news/2026/12/pragmatas-diana-becomes-a-cup-noodle-in-ps5s-best-free-dlc-of-2026"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "New Yorkers Finished a Lost Roy Lichtenstein Mural, One Dot at a Time",
+   "blurb": "The Whitney invited 500 people a day to stick numbered dots onto an unfinished Roy Lichtenstein mural, based on a 1997 study he made for the Bellagio's lobby that was never built. The finished piece now fills 2,500 square feet of LED screens in Moynihan Train Hall's main concourse for one month. It ties in with the Whitney's Lichtenstein retrospective, \"Like New.\"",
+   "quip": "Finally, a reason to be early for your train.",
+   "source": "6sqft",
+   "url": "https://www.6sqft.com/new-yorkers-helped-finish-a-roy-lichtenstein-mural-now-on-view-in-moynihan-train-hall/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Gamer Turns an Actual Valve Into a Steam Gift Card",
+   "blurb": "Redditor Azaramdv wanted their brother to have something to unwrap, so they mounted a real brass valve on a coaster, aged it with a Sharpie and sandpaper, and stuck a Steam gift card QR code on it. It started as a joke and \"quickly escalated.\" The official name: Steam Controller (Manual Edition).",
+   "quip": "Turn it to the left for Half-Life 3. Just kidding. Probably.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Scientists Gave People a Robot Third Thumb and Their Brains Just Rolled With It",
+   "blurb": "University of Cambridge researchers had about 100 volunteers try the Third Thumb, a 3D-printed robotic extra thumb worn opposite the real one. Even with no direct sensory feedback, people could quickly tell objects apart by squishiness using it. After a week of practice, their brains started treating it more like a real finger. The study is in Nature Communications.",
+   "quip": "Two thumbs up is so 2026. Three thumbs up is the future.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/people-wore-a-robotic-extra-thumb-for-a-week-heres-what-it-did-to-their-brains-2000855348"
+  }
+ ]
+}
