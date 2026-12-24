@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-24T06:00",
+  "current": {
+   "temp": 58,
+   "feels": 49,
+   "code": 61,
+   "wind": 27
+  },
+  "today": {
+   "hi": 63,
+   "lo": 54,
+   "code": 65,
+   "rain": 100,
+   "sunrise": "2026-12-24T07:17",
+   "sunset": "2026-12-24T16:33"
+  },
+  "tomorrow": {
+   "hi": 54,
+   "lo": 32,
+   "code": 75,
+   "rain": 100
+  },
+  "hourly": [
+   {
+    "t": "2026-12-24T00:00",
+    "temp": 60,
+    "code": 3,
+    "rain": 18
+   },
+   {
+    "t": "2026-12-24T01:00",
+    "temp": 60,
+    "code": 3,
+    "rain": 36
+   },
+   {
+    "t": "2026-12-24T02:00",
+    "temp": 60,
+    "code": 61,
+    "rain": 88
+   },
+   {
+    "t": "2026-12-24T03:00",
+    "temp": 59,
+    "code": 61,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T04:00",
+    "temp": 59,
+    "code": 61,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T05:00",
+    "temp": 59,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T06:00",
+    "temp": 58,
+    "code": 61,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T07:00",
+    "temp": 58,
+    "code": 61,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T08:00",
+    "temp": 58,
+    "code": 61,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T09:00",
+    "temp": 59,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T10:00",
+    "temp": 60,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T11:00",
+    "temp": 59,
+    "code": 65,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T12:00",
+    "temp": 59,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-24T13:00",
+    "temp": 62,
+    "code": 53,
+    "rain": 81
+   },
+   {
+    "t": "2026-12-24T14:00",
+    "temp": 62,
+    "code": 51,
+    "rain": 79
+   },
+   {
+    "t": "2026-12-24T15:00",
+    "temp": 63,
+    "code": 63,
+    "rain": 86
+   },
+   {
+    "t": "2026-12-24T16:00",
+    "temp": 62,
+    "code": 63,
+    "rain": 90
+   },
+   {
+    "t": "2026-12-24T17:00",
+    "temp": 62,
+    "code": 61,
+    "rain": 66
+   },
+   {
+    "t": "2026-12-24T18:00",
+    "temp": 62,
+    "code": 53,
+    "rain": 36
+   },
+   {
+    "t": "2026-12-24T19:00",
+    "temp": 60,
+    "code": 3,
+    "rain": 54
+   },
+   {
+    "t": "2026-12-24T20:00",
+    "temp": 61,
+    "code": 63,
+    "rain": 73
+   },
+   {
+    "t": "2026-12-24T21:00",
+    "temp": 60,
+    "code": 61,
+    "rain": 76
+   },
+   {
+    "t": "2026-12-24T22:00",
+    "temp": 59,
+    "code": 63,
+    "rain": 91
+   },
+   {
+    "t": "2026-12-24T23:00",
+    "temp": 58,
+    "code": 51,
+    "rain": 87
+   },
+   {
+    "t": "2026-12-25T00:00",
+    "temp": 54,
+    "code": 61,
+    "rain": 86
+   },
+   {
+    "t": "2026-12-25T01:00",
+    "temp": 51,
+    "code": 53,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-25T02:00",
+    "temp": 50,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-25T03:00",
+    "temp": 48,
+    "code": 55,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-25T04:00",
+    "temp": 48,
+    "code": 55,
+    "rain": 87
+   },
+   {
+    "t": "2026-12-25T05:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 86
+   },
+   {
+    "t": "2026-12-25T06:00",
+    "temp": 40,
+    "code": 73,
+    "rain": 84
+   },
+   {
+    "t": "2026-12-25T07:00",
+    "temp": 36,
+    "code": 73,
+    "rain": 82
+   },
+   {
+    "t": "2026-12-25T08:00",
+    "temp": 35,
+    "code": 75,
+    "rain": 58
+   },
+   {
+    "t": "2026-12-25T09:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 35
+   },
+   {
+    "t": "2026-12-25T10:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 9
+   },
+   {
+    "t": "2026-12-25T11:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T12:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T13:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T14:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T15:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T16:00",
+    "temp": 34,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-25T17:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T18:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T19:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T20:00",
+    "temp": 32,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T21:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T22:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T23:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "tech",
+   "headline": "Mechazilla Catches Both Halves of Starship for the First Time",
+   "blurb": "On Starship's 16th test flight, the launch tower's chopstick arms caught the Super Heavy booster on Monday, December 21. Then on Tuesday the ship itself came home after nearly a day in orbit, making it the first time SpaceX recovered both stages of the same flight. Along the way it dropped off 24 Starlink satellites. A giant robot tower playing catch with a skyscraper is officially a normal Tuesday now.",
+   "quip": "Santa's sleigh team is taking notes on that landing.",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Do Not Answer! 3 Body Problem Season 2 Trailer Is Here",
+   "blurb": "Netflix dropped a long, lore-packed trailer for season two of 3 Body Problem, which premieres January 14. The big reveal: a time jump of hundreds of years, so the alien invasion is nearly here. Jess Hong, Benedict Wong, Jovan Adepo, Marlo Kelly and Liam Cunningham are back for six episodes, with a third and final season still to come.",
+   "quip": "Three weeks to finally reread The Dark Forest. Or at least the Wikipedia page.",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Pe-Cola? Coca-Cola Sent Pekora a Locked Christmas Mystery Box",
+   "blurb": "Coca-Cola Japan teased a special gift for four mystery people, and fans spotted hololive star Usada Pekora's bunny ears in the silhouette right away, spawning a wave of Pe-Cola puns. Pekora and Ponpoko both got giant locked suitcases they can only open live on Christmas Eve, with Peanuts-kun along for the ride. The fourth silhouette is still a mystery.",
+   "quip": "Whatever's inside, please let it be chicken. Hot chicken, this time.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/youtube/coca-colas-mystery-collab-with-vtubers-pekora-ponpoko-and-peanuts-kun-drops-on-christmas-eve-3439020/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Virtual Insanity No More: Jamiroquai's First Album in 10 Years Is Coming",
+   "blurb": "Jamiroquai is prepping its first album since 2017's Automaton, and Thundercat confirmed he plays on two tracks. Jay Kay calls it a happier record, back to the old school with even more groove, and hopes it lands by March 2027. It's already up for pre-order on vinyl, CD and cassette.",
+   "quip": "Somebody dust off the giant furry hat. It's time.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/thundercat-to-feature-jamiroquai-first-new-album-in-10-years-3979865"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Ghibli Park Is Building a Nausicaa Zone With a Giant Ohmu Shell",
+   "blurb": "Ghibli Park revealed concept art for its next indoor area, themed around Nausicaa of the Valley of the Wind. It will hold a recreated Ohmu shell, the Sea of Corruption and an excavated God Warrior, plus a cafe under a big canopy roof. Construction starts in fiscal 2028, with an opening in fiscal 2030 or later. Long wait, but worth it.",
+   "quip": "Bring a gas mask and an appetite. That's the whole itinerary.",
+   "source": "Anime News Network",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-24/ghibli-park-to-expand-with-nausicaa-of-the-valley-of-the-wind-area/.245200"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "The Sith Lords Might Get a Remake Too: Saber Eyes KOTOR 2",
+   "blurb": "Saber Interactive is already thinking past its Knights of the Old Republic remake. CEO Matt Karch told Game File that remaking KOTOR 2 would be a very logical next move and that it's more likely than not to happen. The first remake got its big re-reveal at The Game Awards this month.",
+   "quip": "HK-47 would like to remind everyone that he is still available for remakes, meatbags.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/gaming/news/knights-of-the-old-republic-remake-studio-wants-to-make-kotor-2-next/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Hi-De-Hi-De-Ho! Minnie the Moocher Goes Public Domain in 2027",
+   "blurb": "On January 1, songs published in 1931 enter the U.S. public domain, including \"As Time Goes By,\" \"Minnie the Moocher,\" \"Mood Indigo\" and \"All of Me.\" Some recordings from 1926 also go free, like Louis Armstrong and His Hot Five's \"Heebie Jeebies,\" one of the earliest recorded scat songs. Anyone can now cover, remix or sample them.",
+   "quip": "Here's looking at you, every pop-punk band that needs a new cover song.",
+   "source": "Stereogum",
+   "url": "https://stereogum.com/2640288/as-time-goes-by-minnie-the-moocher-more-famous-songs-enter-the-public-domain-in-2027/news/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Showtime! The Apollo Shows Off Its $80 Million Glow-Up",
+   "blurb": "The Apollo Theater gave Harlem a first look inside its $80 million renovation, the biggest in its 90-year history, with a free open house on December 19. The lobby doubled in size, there's a new cafe and better seats, and the murals of stars like Cab Calloway are now an interactive installation. The grand reopening is set for 2027.",
+   "quip": "Amateur Night is going to sound even better from the new seats.",
+   "source": "6sqft",
+   "url": "https://www.6sqft.com/the-apollo-gives-sneak-peek-of-80m-restoration-ahead-of-grand-reopening/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "The Magic Potty Has Raised Over 12,000 Pounds of Food",
+   "blurb": "In 2017, a dad and daughter in Lee's Summit, Missouri, strung their spare Christmas lights on an abandoned porta-potty. It became a selfie spot, then a food drive for kids. Ten years later, the Magic Potty glows with up to 40,000 lights and has collected an estimated 12,468 pounds of donations.",
+   "quip": "Proof that the holiday spirit can flush away anything.",
+   "source": "Upworthy",
+   "url": "https://www.upworthy.com/dad-and-daughters-christmas-magic-potty-has-collected-12468-pounds-of-food-for-families/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "102-Year-Old Mimmie Has Stitched About 129 Christmas Ornaments",
+   "blurb": "Every December, Toni Tuttle of Naples, Florida, mails a hand-stitched ornament to each of her nine great-grandchildren. The 102-year-old, known as Mimmie, has made about 129 of them over 22 years for kids now spread across four states. Before that, she stitched a stocking for each of her seven grandchildren.",
+   "quip": "Forget the North Pole. The real workshop is in Naples.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/"
+  }
+ ]
+}
