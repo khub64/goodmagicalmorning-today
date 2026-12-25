@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-25T06:00",
+  "current": {
+   "temp": 42,
+   "feels": 35,
+   "code": 55,
+   "wind": 11
+  },
+  "today": {
+   "hi": 58,
+   "lo": 32,
+   "code": 63,
+   "rain": 98,
+   "sunrise": "2026-12-25T07:17",
+   "sunset": "2026-12-25T16:33"
+  },
+  "tomorrow": {
+   "hi": 42,
+   "lo": 32,
+   "code": 3,
+   "rain": 2
+  },
+  "hourly": [
+   {
+    "t": "2026-12-25T00:00",
+    "temp": 58,
+    "code": 63,
+    "rain": 93
+   },
+   {
+    "t": "2026-12-25T01:00",
+    "temp": 53,
+    "code": 61,
+    "rain": 97
+   },
+   {
+    "t": "2026-12-25T02:00",
+    "temp": 51,
+    "code": 53,
+    "rain": 98
+   },
+   {
+    "t": "2026-12-25T03:00",
+    "temp": 49,
+    "code": 61,
+    "rain": 95
+   },
+   {
+    "t": "2026-12-25T04:00",
+    "temp": 47,
+    "code": 53,
+    "rain": 96
+   },
+   {
+    "t": "2026-12-25T05:00",
+    "temp": 44,
+    "code": 61,
+    "rain": 96
+   },
+   {
+    "t": "2026-12-25T06:00",
+    "temp": 42,
+    "code": 53,
+    "rain": 85
+   },
+   {
+    "t": "2026-12-25T07:00",
+    "temp": 40,
+    "code": 53,
+    "rain": 81
+   },
+   {
+    "t": "2026-12-25T08:00",
+    "temp": 39,
+    "code": 51,
+    "rain": 43
+   },
+   {
+    "t": "2026-12-25T09:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 14
+   },
+   {
+    "t": "2026-12-25T10:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-25T11:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-25T12:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-25T13:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T14:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T15:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T16:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T17:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T18:00",
+    "temp": 33,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T19:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T20:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T21:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T22:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-25T23:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T00:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T01:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T02:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T03:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T04:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T05:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T06:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T07:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T08:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T09:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T10:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-26T11:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-26T12:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-26T13:00",
+    "temp": 42,
+    "code": 2,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-26T14:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-26T15:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-26T16:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-26T17:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-26T18:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T19:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T20:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T21:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T22:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T23:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Merry Christmas, Harry! The New Potter Series Is Here",
+   "blurb": "The first two episodes of HBO's Harry Potter landed on HBO Max early this morning, about two hours in total, with new episodes on Sundays. The show adds fresh scenes, including more of Harry, Ron and Hermione before Hogwarts and extra shopping in Diagon Alley. More than 3.2 million subscribers have already picked a house in the app, and Gryffindor leads with 37.5%.",
+   "quip": "Hufflepuff is in last place and is being very nice about it.",
+   "source": "Variety",
+   "url": "https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/"
+  },
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "Crimson Desert Is Riding to Switch 2, With a New MMO Behind It",
+   "blurb": "Pearl Abyss says the Switch 2 version of its giant open-world RPG is still on track for the first half of 2027. The tricky part is squeezing it down, since the Steam version is about 142GB. The studio's CEO also talked about plans for a new \"Desert Series MMO\" in the same interview.",
+   "quip": "142GB on a Switch 2. Somebody sit on the suitcase while we zip it.",
+   "source": "Game*Spark",
+   "url": "https://en.gamespark.jp/article/2026/12/25/3730.html"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Pizza Squirrel Takes a Whole Slice Up a Tree, Goes Viral",
+   "blurb": "Andrew Walker spotted a squirrel on a branch in Hamilton, Ontario, nibbling on an entire slice of pizza. His video took off on social media, and even Tourism Toronto shared it. Nobody knows if the squirrel stole the slice or if someone handed it over.",
+   "quip": "Pizza Rat finally has a Canadian cousin, and he got the treehouse.",
+   "source": "UPI via Yahoo",
+   "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/watch-squirrel-spotted-eating-slice-131257919.html"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Rosal\u00eda Put Her Whole Lux Tour Under the Tree",
+   "blurb": "Rosal\u00eda's new 96-minute concert film is out today on Prime Video and Amazon Music. It captures the last night of her Lux world tour in Miami, after 57 arena shows in 17 countries. She directed it with her sister Pili, and there's ballet and opera in the mix. She joked it could help break the silence at an awkward family Christmas.",
+   "quip": "Finally, something the whole family can stare at instead of talking.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/rosalia-releases-lux-world-tour-concert-film-for-christmas-heres-how-to-watch-3979904"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Yokohama's Christmas Lights Caught All 1,025 Pok\u00e9mon",
+   "blurb": "Kotaku toured the gaming light displays around Tokyo, and they go hard. Yokohama's Red Brick Warehouse has every single Pok\u00e9mon on glowing cubes, plus a tree that randomly assigns you one for your group photo. Nearby, Square Enix put up a multi-story Dragon Quest and Final Fantasy tree guarded by a chocobo and a slime. Shibuya has a Pac-Man tree covered in tiny ghosts.",
+   "quip": "Imagine traveling all that way and the tree gives you Garbodor.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/tokyos-many-gaming-christmas-lights-are-cool-but-exist-for-a-reason-2001012919"
+  },
+  {
+   "slot": "main",
+   "category": "popculture",
+   "headline": "Every Fandom Has Its Own Yule Log Now",
+   "blurb": "No fireplace? No problem. Disney+ has Muppets and Simpsons yule logs, Netflix has KPop Demon Hunters and Stranger Things, and HBO Max has Calcifer and a Westeros dragon egg. For the classic, New York's WPIX airs its 1970 log from 9 a.m. to 1 p.m. today, then the 1966 original from 4 to 5 p.m. That first one was a 17-second film of the fireplace at Gracie Mansion, on a loop.",
+   "quip": "Seventeen seconds of footage, sixty years of screen time. Best agent in Hollywood.",
+   "source": "Deadline",
+   "url": "https://deadline.com/2026/12/yule-logs-film-tv-themed-1237258413/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Lemmy Is Now a Fortune-Telling Machine on the Sunset Strip",
+   "blurb": "The Rainbow Bar & Grill in Los Angeles was Lemmy Kilmister's home away from home. Now it has a custom Zoltar machine made to look like the Mot\u00f6rhead legend, dishing out rock 'n' roll fortunes. The owner says Lemmy loved the movie Big, so it's a tribute to that too, unveiled in time for his birthday.",
+   "quip": "Your fortune: it's going to be loud. Lucky card: the Ace of Spades.",
+   "source": "Loudwire",
+   "url": "https://loudwire.com/rainbow-bar-grill-lemmy-kilmister-zoltar-machine/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Coney Island's Polar Bears Plunge Again on New Year's Day",
+   "blurb": "The Coney Island Polar Bear Club is hosting its 124th annual New Year's Day Plunge on January 1. It's free to join, with a suggested $30 donation, and you can register online. Last year's dip raised over $90,000 for local nonprofits. Costumes are very much part of the tradition.",
+   "quip": "Nothing says \"new year, new me\" like losing all feeling in your toes.",
+   "source": "Brooklyn Paper",
+   "url": "https://www.brooklynpaper.com/coney-island-polar-bear-plunge-2027/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Idaho Man Stuffs Nearly 7 Pounds of Mistletoe in His Beard",
+   "blurb": "Joel Strasser fit 6.96 pounds of mistletoe into his beard at a charity event in Caldwell, Idaho, and Guinness made it official. This is not his first beard rodeo. He has also set records with 710 Christmas baubles, 200 candy canes and 613 birthday candles.",
+   "quip": "Standing next to him legally counts as a kiss from everyone in the room.",
+   "source": "Asianet Newsable",
+   "url": "https://newsable.asianetnews.com/world/idaho-man-joel-strasser-mistletoe-beard-guinness-world-record-watch-articleshow-73br7yb"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "She Almost Threw This Rock in the Sea. It Was a Mammoth Tooth.",
+   "blurb": "A 12-year-old in Suffolk, England, picked up a cool-looking rock on a beach walk with her mom and nearly tossed it into the water. Researchers at the University of East Anglia took a look: it's a mammoth tooth, about 700,000 years old. They called the find \"amazing.\" She plans to keep it on a shelf and show her friends.",
+   "quip": "The Tooth Fairy is going to need a much bigger budget.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/girl-uncovers-700000-year-old-mammoth-tooth-and-wanted-to-throw-it-away-3439180/"
+  }
+ ]
+}
