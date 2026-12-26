@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-26T06:00",
+  "current": {
+   "temp": 32,
+   "feels": 25,
+   "code": 0,
+   "wind": 6
+  },
+  "today": {
+   "hi": 42,
+   "lo": 32,
+   "code": 3,
+   "rain": 1,
+   "sunrise": "2026-12-26T07:18",
+   "sunset": "2026-12-26T16:34"
+  },
+  "tomorrow": {
+   "hi": 47,
+   "lo": 33,
+   "code": 3,
+   "rain": 27
+  },
+  "hourly": [
+   {
+    "t": "2026-12-26T00:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T01:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T02:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T03:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T04:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T05:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T06:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T07:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T08:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T09:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T10:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T11:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-26T12:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T13:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T14:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T15:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T16:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T17:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T18:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T19:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T20:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T21:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T22:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-26T23:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-27T00:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-27T01:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-27T02:00",
+    "temp": 34,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-27T03:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-27T04:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T05:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T06:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T07:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T08:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-27T09:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-27T10:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-27T11:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-27T12:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-27T13:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-27T14:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-27T15:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-27T16:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-27T17:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-27T18:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-27T19:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-27T20:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 27
+   },
+   {
+    "t": "2026-12-27T21:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 27
+   },
+   {
+    "t": "2026-12-27T22:00",
+    "temp": 42,
+    "code": 1,
+    "rain": 27
+   },
+   {
+    "t": "2026-12-27T23:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 27
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Before Mickey, There Was Oswald, and He Finally Got a Trailer",
+   "blurb": "Disney dropped the first look at Disney's Oswald on Christmas Day. It's a three-episode mix of live action and animation from Jon Favreau, starring Oswald the Lucky Rabbit, the character Walt Disney co-created in 1927, before Mickey existed. Oswald even takes a trip to Disneyland. Kathryn Hahn and Albert Brooks are in the cast, and all three episodes hit Disney+ on February 17, 2027, in time for his 100th anniversary.",
+   "quip": "A hundred years old and just now getting his big break. There's hope for all of us.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/tv-shows/news/walt-disneys-pre-mickey-cartoon-returns-in-new-oswald-trailer-for-disney-watch/"
+  },
+  {
+   "slot": "top",
+   "category": "music",
+   "headline": "Last Christmas, This Christmas: Wham! Hit Number One a Record Third Time",
+   "blurb": "Wham!'s \"Last Christmas\" is the UK Christmas Number One, making it the first song ever to take the holiday crown three separate times. It also won in 2023 and 2024. Not bad for a 1984 single that got beaten to the top spot by Band Aid the first time around. Elton John and CMAT finished second, and Mariah Carey came in third.",
+   "quip": "If you made it all the way through December without hearing it, Whamageddon salutes you.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Doctor Doom Posted His Christmas List, and It's All Superheroes",
+   "blurb": "Robert Downey Jr. shared \"Victor's Xmas List\" on Instagram, a tally of the heroes Doctor Doom collects in Avengers: Doomsday. Mild spoiler warning: a few names are crossed out. Fans zoomed right in on \"Peter 1,\" \"Peter 2,\" \"Peter 3\" and a \"Miles,\" and now everyone is guessing which Spider-Men might swing into Avengers: Secret Wars. That one lands December 17, 2027.",
+   "quip": "Most villains just ask Santa for a new cape.",
+   "source": "Deadline",
+   "url": "https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "The Guild Gets Its Party Back Together for a Ren Faire Movie",
+   "blurb": "Felicia Day's gamer web series The Guild is now a feature film called The Guild: Ren Faire'd. All six original Knights of Good are back together for the first time since the show ended in 2013, and Nathan Fillion, Misha Collins and Ming-Na Wen are joining in. Fans paid for it too: it's the most-funded movie project in Kickstarter history, with more than $7 million.",
+   "quip": "Twenty years later and somebody still needs to be told to log off for dinner.",
+   "source": "Deadline",
+   "url": "https://deadline.com/2026/12/felicia-day-the-guild-movie-1237258156/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Lego Racers Just Got New Tracks, 27 Years Later",
+   "blurb": "Step On It, a free fan remake of 1999's Lego Racers that runs right in your browser, got a big update this week. It adds a new four-track circuit, a better kart builder and a rival from feudal Japan. The best part: some of the original game's developers helped out, and it draws on ideas that were cut back in the '90s. More tracks are on the way.",
+   "quip": "Building the car was always the real game. The race was just the crash test.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "A Fan Drew This Mew on a 3DS. It Just Sold for $90,000",
+   "blurb": "Back in 2015, a Pok\u00e9mon fan known as Phanpy drew a Mew in Pok\u00e9mon Art Academy on the Nintendo 3DS and entered it in an official contest. It won, and the prize was 100 real Pok\u00e9mon cards featuring the art. One of those cards just sold at auction for $90,000, fees included. Look closely and there's a Magikarp hanging out in the pond.",
+   "quip": "Go check every drawer you own for a stylus.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/collectibles/news/one-of-a-kind-mew-pokemon-card-pulls-in-90000-at-auction/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Lana Del Rey Left a New Song Under the Tree",
+   "blurb": "Lana Del Rey posted a snippet of a new piano ballad on Instagram, set to a video of a sunset from a car. She also thanked everyone involved in \"finishing up the albums,\" and yes, that's albums, plural. She says she can't wait to \"show you everything\" on December 31. Her last album came out in 2023, so fans have been very patient.",
+   "quip": "A sunset, a car and a sad piano. That's a Lana Del Rey bingo.",
+   "source": "Stereogum",
+   "url": "https://stereogum.com/2644697/lana-del-rey-previews-new-ballad-promises-more-on-new-years-eve/news/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Bay Ridge Is Getting Its Own Willy Wonka, and His Name Is Will",
+   "blurb": "Will Khoder is 25, grew up in Bay Ridge, and spent his childhood in the Li-Lac Chocolates factory, where his dad was the longtime master chocolatier. Now he's opening Khoder's Chocolates at 8620 Third Ave., aiming for early January. The whole factory sits behind glass, so you can shop while watching the conveyor belts, copper kettles and spinning mold machines do their thing.",
+   "quip": "No golden ticket needed. Just the R train.",
+   "source": "Brooklyn Paper",
+   "url": "https://www.brooklynpaper.com/khoders-chocolates-bay-ridge-will/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "161-Year-Old Man Has Until January 29 to Prove He's Alive",
+   "blurb": "A court in Poland has given J\u00f3zef Soko\u0142owski three months to come forward and show he's still with us. He was born in 1865, but nobody ever filed a death certificate, so on paper he's still going strong. His deadline is January 29, 2027, one day before he'd turn 162. That would beat the oldest person ever verified by 39 years.",
+   "quip": "If he does walk in, somebody please have a cake ready.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/court-gives-161-year-old-man-three-months-to-prove-hes-still-alive-3439097/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "This Calculator Has an Anime Attitude and Refuses to Do Math",
+   "blurb": "A developer named Mingaycat squeezed a tiny chatbot onto a Casio graphing calculator and gave it the personality of a tsundere, the prickly anime character type. Ask it a math question and it brushes you off, sometimes with a \"Shut up!\" The whole thing takes up less than 100 KB and types about one token per second, so even the insults arrive slowly.",
+   "quip": "It's not like it wanted to solve for x or anything, b-baka.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/someone-put-an-ai-chatbot-on-a-calculator-that-insults-users-and-refuses-to-do-math-3439219/"
+  }
+ ]
+}
