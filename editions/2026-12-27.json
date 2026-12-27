@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-27T06:00",
+  "current": {
+   "temp": 34,
+   "feels": 29,
+   "code": 3,
+   "wind": 2
+  },
+  "today": {
+   "hi": 47,
+   "lo": 34,
+   "code": 3,
+   "rain": 7,
+   "sunrise": "2026-12-27T07:18",
+   "sunset": "2026-12-27T16:35"
+  },
+  "tomorrow": {
+   "hi": 49,
+   "lo": 41,
+   "code": 63,
+   "rain": 100
+  },
+  "hourly": [
+   {
+    "t": "2026-12-27T00:00",
+    "temp": 37,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T01:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T02:00",
+    "temp": 36,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T03:00",
+    "temp": 35,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T04:00",
+    "temp": 35,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T05:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T06:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T07:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T08:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T09:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-27T10:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-27T11:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-27T12:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-27T13:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-27T14:00",
+    "temp": 47,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-27T15:00",
+    "temp": 46,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-27T16:00",
+    "temp": 45,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-27T17:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-27T18:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-27T19:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 6
+   },
+   {
+    "t": "2026-12-27T20:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-27T21:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 6
+   },
+   {
+    "t": "2026-12-27T22:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-27T23:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 7
+   },
+   {
+    "t": "2026-12-28T00:00",
+    "temp": 42,
+    "code": 51,
+    "rain": 13
+   },
+   {
+    "t": "2026-12-28T01:00",
+    "temp": 43,
+    "code": 51,
+    "rain": 22
+   },
+   {
+    "t": "2026-12-28T02:00",
+    "temp": 43,
+    "code": 53,
+    "rain": 53
+   },
+   {
+    "t": "2026-12-28T03:00",
+    "temp": 44,
+    "code": 53,
+    "rain": 63
+   },
+   {
+    "t": "2026-12-28T04:00",
+    "temp": 44,
+    "code": 63,
+    "rain": 73
+   },
+   {
+    "t": "2026-12-28T05:00",
+    "temp": 44,
+    "code": 61,
+    "rain": 59
+   },
+   {
+    "t": "2026-12-28T06:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 63
+   },
+   {
+    "t": "2026-12-28T07:00",
+    "temp": 44,
+    "code": 61,
+    "rain": 80
+   },
+   {
+    "t": "2026-12-28T08:00",
+    "temp": 45,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-28T09:00",
+    "temp": 45,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-28T10:00",
+    "temp": 45,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-28T11:00",
+    "temp": 45,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-28T12:00",
+    "temp": 46,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-28T13:00",
+    "temp": 47,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-28T14:00",
+    "temp": 47,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-28T15:00",
+    "temp": 46,
+    "code": 63,
+    "rain": 100
+   },
+   {
+    "t": "2026-12-28T16:00",
+    "temp": 47,
+    "code": 63,
+    "rain": 98
+   },
+   {
+    "t": "2026-12-28T17:00",
+    "temp": 48,
+    "code": 61,
+    "rain": 93
+   },
+   {
+    "t": "2026-12-28T18:00",
+    "temp": 48,
+    "code": 3,
+    "rain": 93
+   },
+   {
+    "t": "2026-12-28T19:00",
+    "temp": 48,
+    "code": 55,
+    "rain": 93
+   },
+   {
+    "t": "2026-12-28T20:00",
+    "temp": 47,
+    "code": 61,
+    "rain": 82
+   },
+   {
+    "t": "2026-12-28T21:00",
+    "temp": 44,
+    "code": 51,
+    "rain": 82
+   },
+   {
+    "t": "2026-12-28T22:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 82
+   },
+   {
+    "t": "2026-12-28T23:00",
+    "temp": 42,
+    "code": 51,
+    "rain": 82
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "music",
+   "headline": "Doja Cat Cleaned Out the Vault and Dropped a Surprise Mixtape",
+   "blurb": "Doja Cat surprise-released Girljunk Mixtape on Saturday, a 20-track pile of unreleased and leaked songs from across her different eras. One of them, \"What U Wanting,\" was first previewed on Instagram Live back in 2022. Her official pitch on Instagram: \"Enjoy my mixtape or don't but i hope you do.\"",
+   "quip": "Most of us clean out a junk drawer and find batteries. She found 20 songs.",
+   "source": "Variety",
+   "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Jumanji: Open World Rolls a Record Christmas Day",
+   "blurb": "The Rock, Kevin Hart, Jack Black and Karen Gillan pulled in an estimated $25.8 million with Jumanji: Open World's opening day and previews. That's the best Christmas Day opening ever, beating Sherlock Holmes from 17 years ago, and the biggest opening day in the franchise. Avengers: Doomsday is still number one, and the whole holiday weekend is on track to be the second biggest Christmas at the box office of all time.",
+   "quip": "Not bad for a board game you should absolutely never open.",
+   "source": "Deadline",
+   "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "This Dentist Will Take Your Pikachu as Payment",
+   "blurb": "Dr. David Ochoa, a dentist in Puebla, Mexico, is making the internet rounds for letting patients pay with Pok\u00e9mon cards. He credits them at 80% of market value. His first taker used a Japanese card to knock $30 off a $75 tooth extraction, and another traded two cards toward a pair of fillings. Ochoa is a collector himself, with nearly 450 cards and an Umbreon worth $3,370.",
+   "quip": "Finally, a dentist who's happy to hear you've been grinding.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/dentist-accepts-pokemon-cards-as-payment-for-dental-treatments-3439334/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "You Shall Not Pass... Unless You're Dropping Into Fortnite",
+   "blurb": "The Lord of the Rings is crossing over with Fortnite starting December 31. Gandalf and other Middle-earth heroes are heading to the shop, and Gollum shows up too. There's also a Sauron boss to fight, and whoever beats him earns the One Ring.",
+   "quip": "One does not simply walk into Mordor. One jumps out of a flying bus.",
+   "source": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Black Clover Is Officially Getting Its Final Season",
+   "blurb": "Black Clover's second season wrapped up on Saturday, then dropped the good news: a \"Final Season\" is officially in production. The anime only came back this October, after its first run ended with episode 170 in March 2021. There's no release date yet.",
+   "quip": "Asta has been yelling since 2017 and he is not about to stop now.",
+   "source": "Anime News Network",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "A Mystery Package Just Declassified GoldenEye 007's Secret Origins",
+   "blurb": "The Video Game History Foundation got an anonymous package this year, and inside were early design documents for GoldenEye 007 on the N64. Former Rare developers helped confirm they're real. The papers show the game started out so close to Sega's arcade shooter Virtua Cop that Rare worried about it. The team also considered using the N64's joystick for Bond's judo chops.",
+   "quip": "Secret files, no return address. Bond would be proud. Oddjob is still cheating.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Powderfinger Are Back in a Room Together, and There's Photo Proof",
+   "blurb": "Australian rock favorites Powderfinger shared a photo from the first rehearsal for their reunion tour. \"It's all feeling pretty real now,\" the band says. The classic lineup hits the road in late 2027 for 36 shows across Australia, their first tour in 17 years. The first 26 dates, more than 300,000 tickets, sold out in a matter of days.",
+   "quip": "Seventeen years is a long time to leave your amp at the drummer's house.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/rock/powderfinger-first-rehearsal-photo-2027-reunion-tour-1236413307/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "New York's Most Borrowed Library Book of 2026 Is Heated Rivalry",
+   "blurb": "The city's three library systems teamed up on their list of 2026's most-borrowed books, and Rachel Reid's hockey romance Heated Rivalry took the citywide crown. Virginia Evans' The Correspondent came in second. Wuthering Heights cracked the top five, and Queens readers put Dungeon Crawler Carl in third place on their own list.",
+   "quip": "Queens gets it. Princess Donut would like her library card now, please.",
+   "source": "6sqft",
+   "url": "https://www.6sqft.com/here-are-the-library-books-new-yorkers-borrowed-most-in-2026/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "He Won the Lottery, Bought a Pool Table and Became a World Champ",
+   "blurb": "Sixteen years ago, Neil Jones had less than $20 in his pocket when he and his partner won 2.4 million in the UK National Lottery. His first big purchase was a pool table. Now the 62-year-old from Stoke-on-Trent is a world champion, after his England team came back from 7-3 down to beat South Africa at the blackball World Finals.",
+   "quip": "Everybody tells their partner the pool table is an investment. Neil can prove it.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Baby Cow Falls in a Hole, Finds a Secret Cavern",
+   "blurb": "A calf in Dickson County, Tennessee, tumbled into a sinkhole on Monday, and its owner couldn't get it out. Fire crews lowered a lieutenant down on ropes and found the calf in \"a small room overlooking a larger cavern.\" The calf was hoisted out, checked over and sent back to its mom, healthy.",
+   "quip": "That calf unlocked a hidden area and didn't even get a treasure chest.",
+   "source": "WSMV",
+   "url": "https://www.wsmv.com/2026/12/22/rescue-crews-uncover-underground-cavern-while-rescuing-calf-sinkhole-middle-tennessee/"
+  }
+ ]
+}
