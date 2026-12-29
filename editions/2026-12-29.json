@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-29T06:00",
+  "current": {
+   "temp": 39,
+   "feels": 31,
+   "code": 1,
+   "wind": 10
+  },
+  "today": {
+   "hi": 44,
+   "lo": 36,
+   "code": 51,
+   "rain": 34,
+   "sunrise": "2026-12-29T07:19",
+   "sunset": "2026-12-29T16:36"
+  },
+  "tomorrow": {
+   "hi": 40,
+   "lo": 34,
+   "code": 51,
+   "rain": 47
+  },
+  "hourly": [
+   {
+    "t": "2026-12-29T00:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 34
+   },
+   {
+    "t": "2026-12-29T01:00",
+    "temp": 39,
+    "code": 51,
+    "rain": 28
+   },
+   {
+    "t": "2026-12-29T02:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 15
+   },
+   {
+    "t": "2026-12-29T03:00",
+    "temp": 41,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-29T04:00",
+    "temp": 42,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-29T05:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-29T06:00",
+    "temp": 39,
+    "code": 1,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-29T07:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-29T08:00",
+    "temp": 38,
+    "code": 1,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-29T09:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-29T10:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-29T11:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-29T12:00",
+    "temp": 43,
+    "code": 1,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-29T13:00",
+    "temp": 44,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-29T14:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-29T15:00",
+    "temp": 43,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-29T16:00",
+    "temp": 42,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-29T17:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-29T18:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-29T19:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-29T20:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2026-12-29T21:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2026-12-29T22:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2026-12-29T23:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 10
+   },
+   {
+    "t": "2026-12-30T00:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 16
+   },
+   {
+    "t": "2026-12-30T01:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 22
+   },
+   {
+    "t": "2026-12-30T02:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 35
+   },
+   {
+    "t": "2026-12-30T03:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 46
+   },
+   {
+    "t": "2026-12-30T04:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 47
+   },
+   {
+    "t": "2026-12-30T05:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 45
+   },
+   {
+    "t": "2026-12-30T06:00",
+    "temp": 36,
+    "code": 51,
+    "rain": 38
+   },
+   {
+    "t": "2026-12-30T07:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 6
+   },
+   {
+    "t": "2026-12-30T08:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-30T09:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2026-12-30T10:00",
+    "temp": 37,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-30T11:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-30T12:00",
+    "temp": 38,
+    "code": 2,
+    "rain": 1
+   },
+   {
+    "t": "2026-12-30T13:00",
+    "temp": 39,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-30T14:00",
+    "temp": 40,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-30T15:00",
+    "temp": 39,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-30T16:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-30T17:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-30T18:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-30T19:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-30T20:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-30T21:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-30T22:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-30T23:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Yer a Record Breaker, Harry: 46.8 Million Watched the Premiere",
+   "blurb": "HBO's Harry Potter series pulled in 46.8 million viewers worldwide in its first three days. That's the biggest premiere in HBO history, flying right past House of the Dragon's 28.8 million. Episode two held on to 43.1 million of them. The original movies also just had their best week ever on HBO Max.",
+   "quip": "Ten points to everyone who stayed on the couch.",
+   "source": "/Film",
+   "url": "https://www.slashfilm.com/2358280/harry-potter-tv-series-hbo-viewership-records/"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Scarlett Johansson Got Into The Batman: Part II by Just Asking Batman",
+   "blurb": "Scarlett Johansson told Vanity Fair she had been trying to find a project with Robert Pattinson for a long time. When she knew he was doing Batman, she asked if there was anything for her. He said there was a great role, so she reached out to director Matt Reeves. Who is she playing? She says she's \"under the veil of secrecy.\"",
+   "quip": "No Bat-Signal required. Just text the guy.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/movies/news/scarlett-johansson-reveals-she-personally-asked-robert-pattinson-for-a-role-in-the-batman-part-ii/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Godzilla Has Entered Vice City, and He Brought Three Colors of Atomic Breath",
+   "blurb": "A modder called jrm311 made Godzilla playable in GTA 6, and the videos are glorious chaos. He rises out of the water, stomps down the beach and tail-whips his way through the cops. He even squashes a tank. There's a MechaGodzilla look too, because of course there is.",
+   "quip": "Six stars? That's just his Yelp rating.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/a-modder-made-godzilla-a-playable-characer-in-gta-6/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Vinyl Is Coming for the CD's Lunch Money",
+   "blurb": "The UK is on track to buy around 8.3 million vinyl records this year, up as much as 10 percent. That would be 19 straight years of growth, matching the run from 1956 to 1975. CDs passed vinyl back in 1989, and records could take the lead again as early as next year. More than 500 independent record shops are now open across the country.",
+   "quip": "Revenge is a dish best served at 33 1/3.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/uk-vinyl-sales-rise-10-per-cent-2026-could-overtake-cds-next-year-3979966"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Final Fantasy Tactics Has a Surprise Cooking for 2027",
+   "blurb": "Final Fantasy Tactics: The Ivalice Chronicles isn't done yet. Director Kazutoyo Maehiro told Japanese outlet 4Gamer that 2027 is the year the team unveils the new content it has been preparing. He didn't say what it is, only to look forward to it. The game's last big patch, in June, added New Game Plus.",
+   "quip": "It's a tactics game, so naturally they're making us wait our turn.",
+   "source": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Cyclops Loves Trigun, and Trigun Loves Him Right Back",
+   "blurb": "Avengers: Doomsday star James Marsden was asked for his favorite anime. He picked Trigun Stampede, Jujutsu Kaisen and Attack on Titan, and gave his daughter credit for getting him into it. Trigun creator Yasuhiro Nightow was so surprised, he posted that \"beams shot out of my eyes.\" Composer Tatsuya Kato, a huge X-Men fan himself, thanked Marsden and his daughter too.",
+   "quip": "Shooting beams at your heroes is how Cyclops says hello.",
+   "source": "Anime News Network",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-28/trigun-creator-and-anime-staff-applaud-avengers-doomsday-stars-for-being-trigun-fans/.245205"
+  },
+  {
+   "slot": "main",
+   "category": "tech",
+   "headline": "This Guy Designed a Computer Chip That Only Wants to Play Doom",
+   "blurb": "People have spent decades squeezing Doom onto every gadget alive. YouTuber Tony Builds Things flipped it around and designed a virtual processor just for Doom. Version one crawled along at three frames per second. After a lot of tweaking, including a special circuit for drawing walls, it hit his goal of 35.",
+   "quip": "Fun fact: he also won a Golden Buzzer on America's Got Talent. Save some hobbies for the rest of us, Tony.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/youtuber-designs-cpu-for-the-sole-purpose-of-running-doom-really-well-2000857305"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Fa La La La Chipper: Mulchfest Is Back",
+   "blurb": "NYC Parks wants your Christmas tree. Mulchfest runs through January 10, with 24 drop-off sites in Brooklyn alone, and your tree becomes mulch for the city's parks. Last year New Yorkers recycled 46,302 of them. Come back for Chipping Weekend on January 9 and 10, from 10 to 2 at select sites, to watch the chipper go and take home a free bag of mulch.",
+   "quip": "The best-smelling festival in New York, and it isn't close.",
+   "source": "Brooklyn Paper",
+   "url": "https://www.brooklynpaper.com/mulchfest-recycle-christmas-tree-free-mulch/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Miss Elvis Has Left the Building, and the State",
+   "blurb": "Miss Elvis, an eight-month-old cat from Higginsville, Missouri, climbed into a moving truck and rode all the way to Chicago. Driver Anthony Zeri heard meowing downtown and found her in the back. He took her home, fed her, then used his own car to make the 16-hour-plus round trip and get her back for Christmas. She spent the ride on his shoulder.",
+   "quip": "Zeri thinks she wants to be a truck driver. She already has the name for it.",
+   "source": "Sunny Skyz",
+   "url": "https://www.sunnyskyz.com/good-news/6386/Cat-Hitches-Ride-to-Chicago-in-Moving-Truck-Driver-Makes-16-Hour-Trip-to-Bring-Her-Home"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Scientists Invented a Battery You Eat Like Spaghetti",
+   "blurb": "Meet the B-noodle, a tiny pasta-shaped battery made to be swallowed. It's two inches long, and once it's down there it snaps onto a medical device in your gut with magnets. It powers the device for about 24 hours, then lets go and heads for the exit. It hasn't been tested in people yet, but someday it could mean no surgery just to swap a battery.",
+   "quip": "Finally, a real reason to say you're carb loading.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/scientists-created-noodle-shaped-batteries-yes-you-can-eat-them-2000857330"
+  }
+ ]
+}
