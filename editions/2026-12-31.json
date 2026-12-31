@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2026-12-31T06:00",
+  "current": {
+   "temp": 31,
+   "feels": 25,
+   "code": 3,
+   "wind": 4
+  },
+  "today": {
+   "hi": 43,
+   "lo": 31,
+   "code": 3,
+   "rain": 0,
+   "sunrise": "2026-12-31T07:19",
+   "sunset": "2026-12-31T16:38"
+  },
+  "tomorrow": {
+   "hi": 43,
+   "lo": 32,
+   "code": 3,
+   "rain": 1
+  },
+  "hourly": [
+   {
+    "t": "2026-12-31T00:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T01:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T02:00",
+    "temp": 31,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T03:00",
+    "temp": 32,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T04:00",
+    "temp": 31,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T05:00",
+    "temp": 31,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T06:00",
+    "temp": 31,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T07:00",
+    "temp": 31,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T08:00",
+    "temp": 31,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T09:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T10:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T11:00",
+    "temp": 39,
+    "code": 2,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T12:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T13:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T14:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T15:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T16:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T17:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T18:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T19:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T20:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T21:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T22:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2026-12-31T23:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T00:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T01:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T02:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T03:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T04:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T05:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T06:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T07:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T08:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T09:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-01T10:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-01T11:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-01T12:00",
+    "temp": 42,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-01T13:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-01T14:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-01T15:00",
+    "temp": 43,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-01T16:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-01T17:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-01T18:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-01T19:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T20:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T21:00",
+    "temp": 34,
+    "code": 1,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T22:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T23:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "music",
+   "headline": "Talkin' 'Bout a New Album: The Who Are Back in the Studio",
+   "blurb": "Pete Townshend just announced that The Who have signed with Vertigo Records and started work on a new album, due in spring 2027. It will be their 13th studio album and their first since 2019. Recording kicked off this week at Pete's home studio, starting with an acoustic guitar song called \"Counting Bodies.\" For now, the drums are being played by a metronome.",
+   "quip": "Farewell tour in 2025, new album in 2027. Best goodbye ever.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/the-who-new-album/"
+  },
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Cracking News, Gromit! Nick Park Is Now a Knight",
+   "blurb": "Wallace & Gromit creator Nick Park has been knighted in King Charles' New Year Honours list. The four-time Oscar winner called it \"totally unexpected\" and joked that Wallace would be \"chuffed as a butty.\" Aardman founders Peter Lord and David Sproxton got their knighthoods earlier this year, so the clay table is officially a round table.",
+   "quip": "Gromit has no comment, but the eyebrows say everything.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/goldie-wallace-gromit-nick-park-recognised-new-year-honours-2027-3980084"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "Doom Demands a Banana Split, and the Internet Is Serving It",
+   "blurb": "A clip from a 2012 episode of the Ultimate Spider-Man cartoon has taken over TikTok and Instagram Reels. In it, Doctor Doom is webbed up at a dessert table with Spidey and Nick Fury, and announces, \"Doom demands a banana split.\" It first went viral in August, then came roaring back when Avengers: Doomsday hit theaters. Fans are dubbing it over movie scenes, toys and clay figures, and somebody rebuilt the whole thing in Lego.",
+   "quip": "Honestly, the most relatable supervillain motive we've ever heard.",
+   "source": "Know Your Meme",
+   "url": "https://knowyourmeme.com/editorials/guides/what-is-the-doom-demands-a-banana-split-meme-the-context-of-the-viral-avengers-doomsday-memes-explained"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Ghost of Y\u014dtei's Co-Op Mode Goes Solo on PS Plus",
+   "blurb": "Ghost of Y\u014dtei Legends is now its own standalone game, and it's in January's PS Plus lineup. You can grab it starting January 5, no base game needed, and team up with pals for story missions, survival mode and a raid. Also in the bundle: Party Animals, Kena: Bridge of Spirits and Tails of Iron 2. December's games, including Tony Hawk's Pro Skater 3+4, are up for grabs until January 4.",
+   "quip": "New Year's resolution: spend more time with friends. On a raid. It counts.",
+   "source": "Kotaku",
+   "url": "https://kotaku.com/ps-plus-free-monthly-games-for-january-2027-include-a-standalone-version-of-ghost-of-yoteis-excellent-multiplayer-mode-2001014938"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Avengers: Doomsday Gets a \"Doom Mode\" for New Year's Day",
+   "blurb": "Starting Friday, January 1, 4DX theaters are running a new version of Avengers: Doomsday called Doom Mode. The effects get cranked up every time Doctor Doom appears on screen. 4DX already comes with moving chairs, wind, strobe lights and water, and Doom is in this movie quite a bit. Hold on to your popcorn.",
+   "quip": "Yes, that's two Doom stories today. Doom demanded it.",
+   "source": "ComicBook.com",
+   "url": "https://comicbook.com/movies/news/new-version-of-avengers-doomsday-announced-for-new-years-day-release-and-its-weird/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "SZA Finally Dropped the \"Low\" Video, Four Years Later",
+   "blurb": "SZA and Travis Scott's \"Low\" video is here, more than four years after the song came out on SOS. Fans first saw a peek of it on tour back in February 2023. The finished thing has race cars, a dance routine on a sinking navy ship and SZA in a field with a flamethrower. She called it \"end of the year, end of an era,\" and hinted there's more on the hard drive.",
+   "quip": "That's how you clear out your to-do list before midnight.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/sza-shares-long-awaited-low-video-with-travis-scott-as-she-closes-sos-era-3980045"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Suzuki Is Turning a Monster Hunter Beast Into an SUV",
+   "blurb": "Suzuki asked Monster Hunter fans to match one of its vehicles with a monster, and the winner is getting built. It's the XBEE, a compact hybrid SUV pronounced \"Crossbee,\" done up as the electric wolf-like wyvern Zinogre. Zinogre also beat 228 other monsters in Capcom's 2024 popularity poll. The design hasn't been shown yet, and there are no plans to sell it.",
+   "quip": "An electric monster on a hybrid. Somebody in that meeting got a raise.",
+   "source": "Essential Japan",
+   "url": "https://essential-japan.com/news/monster-hunters-most-popular-monster-is-getting-its-own-official-suzuki-suv/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Walk Off New Year's Eve on the Queens Waterfront for Free",
+   "blurb": "Gantry Plaza State Park in Long Island City is hosting a free First Day Hike on Friday, January 1, from noon to 1:30 p.m. It's a guided one-mile walk along the East River from Anable Basin to Newtown Creek, led by State Parks staff and the Hunters Point Parks Conservancy. You'll get the history and ecology of the waterfront along the way. One mile, starting at noon, is our kind of hike.",
+   "quip": "Technically you'll have hiked every single day of 2027.",
+   "source": "New York State Parks",
+   "url": "https://parks.ny.gov/visit/events/first-day-hike-76"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "In This Japanese Arcade, the Claw Machine Is Your Grocery Store",
+   "blurb": "An arcade in Okegawa, Japan has filled around 100 of its 300 claw machines with groceries, from vegetables and beef to full sets of ingredients for stew or hot pot. Some machines even have freezers inside. One customer won eggplants, carrots, potatoes and onions for 100 yen, about 65 cents. Visitors are up around 50 percent, including first-time players in their 70s and 80s.",
+   "quip": "\"Sorry, dinner's late, the eggplant keeps slipping.\"",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/japanese-arcades-let-people-win-food-from-claw-machines-and-players-say-its-cheaper-than-the-supermarket-3440365/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "11 Lego Bricks, 8.36 Quintillion Ways to Snap Them Together",
+   "blurb": "Mathematician S\u00f8ren Eilers worked out exactly how many ways you can combine eleven 2-by-4 Lego bricks: 8,364,925,094,730,088,313. It took a supercomputer 65,000 CPU hours, squeezed into about a day. Shortly after, two of his former students cracked twelve bricks, which comes to 863 quintillion. Two bricks, for the record, is 24.",
+   "quip": "And every one of those combinations hurts to step on.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/how-many-ways-can-you-combine-11-lego-bricks-the-answer-will-break-your-calculator-2000858854"
+  }
+ ]
+}
