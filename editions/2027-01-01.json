@@ -1,0 +1,411 @@
+{
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2027-01-01T06:00",
+  "current": {
+   "temp": 30,
+   "feels": 23,
+   "code": 0,
+   "wind": 4
+  },
+  "today": {
+   "hi": 41,
+   "lo": 27,
+   "code": 1,
+   "rain": 3,
+   "sunrise": "2027-01-01T07:19",
+   "sunset": "2027-01-01T16:38"
+  },
+  "tomorrow": {
+   "hi": 40,
+   "lo": 31,
+   "code": 71,
+   "rain": 58
+  },
+  "hourly": [
+   {
+    "t": "2027-01-01T00:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T01:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T02:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T03:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T04:00",
+    "temp": 30,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T05:00",
+    "temp": 30,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T06:00",
+    "temp": 30,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T07:00",
+    "temp": 28,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T08:00",
+    "temp": 29,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T09:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T10:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T11:00",
+    "temp": 38,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T12:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T13:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T14:00",
+    "temp": 41,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T15:00",
+    "temp": 40,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T16:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T17:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T18:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T19:00",
+    "temp": 33,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T20:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-01T21:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-01T22:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 3
+   },
+   {
+    "t": "2027-01-01T23:00",
+    "temp": 32,
+    "code": 1,
+    "rain": 3
+   },
+   {
+    "t": "2027-01-02T00:00",
+    "temp": 32,
+    "code": 2,
+    "rain": 3
+   },
+   {
+    "t": "2027-01-02T01:00",
+    "temp": 32,
+    "code": 2,
+    "rain": 4
+   },
+   {
+    "t": "2027-01-02T02:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2027-01-02T03:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 7
+   },
+   {
+    "t": "2027-01-02T04:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 7
+   },
+   {
+    "t": "2027-01-02T05:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 16
+   },
+   {
+    "t": "2027-01-02T06:00",
+    "temp": 36,
+    "code": 3,
+    "rain": 43
+   },
+   {
+    "t": "2027-01-02T07:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 58
+   },
+   {
+    "t": "2027-01-02T08:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 34
+   },
+   {
+    "t": "2027-01-02T09:00",
+    "temp": 35,
+    "code": 71,
+    "rain": 25
+   },
+   {
+    "t": "2027-01-02T10:00",
+    "temp": 35,
+    "code": 71,
+    "rain": 27
+   },
+   {
+    "t": "2027-01-02T11:00",
+    "temp": 36,
+    "code": 71,
+    "rain": 16
+   },
+   {
+    "t": "2027-01-02T12:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 11
+   },
+   {
+    "t": "2027-01-02T13:00",
+    "temp": 39,
+    "code": 3,
+    "rain": 7
+   },
+   {
+    "t": "2027-01-02T14:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 4
+   },
+   {
+    "t": "2027-01-02T15:00",
+    "temp": 40,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2027-01-02T16:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2027-01-02T17:00",
+    "temp": 34,
+    "code": 2,
+    "rain": 2
+   },
+   {
+    "t": "2027-01-02T18:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 2
+   },
+   {
+    "t": "2027-01-02T19:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-02T20:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-02T21:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-02T22:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-02T23:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "fandom",
+   "headline": "Thrawn Crashed New Year's Eve With a New Ahsoka Trailer",
+   "blurb": "Disney+ counted down to 2027 by dropping the official Ahsoka Season 2 trailer. Grand Admiral Thrawn is attacking the New Republic with zombie stormtroopers, while Ezra, Hera and Zeb get the old Rebels gang back together. Ahsoka and Sabine are still stuck in another galaxy, which is a heck of a commute. The season premieres January 20 with two episodes.",
+   "quip": "New Year's resolution: stop letting the blue guy get an army.",
+   "source": "Bleeding Cool",
+   "url": "https://bleedingcool.com/tv/star-wars-ahsoka-celebrates-new-years-eve-with-season-2-trailer/"
+  },
+  {
+   "slot": "top",
+   "category": "music",
+   "headline": "Lana Del Rey Is Dropping Two Albums on the Same Day",
+   "blurb": "Lana Del Rey spent New Year's Eve announcing not one but two new albums. Stove has 16 tracks, You've Got a Friend has 11, and both land April 16. They're her first albums in four years. Pre-orders open January 14, the same day the You've Got a Friend title track comes out. Stove even ends with her cover of \"Take Me Home, Country Roads.\"",
+   "quip": "Stove has had three names and several release dates. It is finally done preheating.",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "TikTok Will Now Pick the Theme Song for Your Whole 2027",
+   "blurb": "People are asking TikTok for their \"2027 intro song\" and treating whatever comes up as a prophecy for the year. It's all down to your algorithm, so results vary wildly. One person got \"Legendary Lovers.\" Another got \"Ordinary.\" The Tab compares it to reading tarot: interpret the song however you like.",
+   "quip": "If you get Rick Astley, that's not a prophecy. That's just justice.",
+   "source": "The Tab",
+   "url": "https://thetab.com/2026/12/30/how-to-find-your-2027-intro-song-on-tiktok-which-will-reveal-how-your-year-will-play-out"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Donnie Darko's Director Wants the Whole Gang Back for a Sequel",
+   "blurb": "Richard Kelly told Collider his goal is \"reuniting the entire cast\" of Donnie Darko, and he has big plans mapped out for Donnie to return. His sequel scripts jump 28 years ahead, so the original actors could play their characters at their real ages. Nobody is confirmed yet, but Kelly says Jake Gyllenhaal knows all about it. For now, his sequel novel, The Philosophy of Time Travel, is out.",
+   "quip": "Somewhere, a very tall rabbit is checking his calendar.",
+   "source": "Collider",
+   "url": "https://collider.com/donnie-darko-sequel-original-cast-time-jump-richard-kelly/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Mother 3 Turns 20, and Its Composer Is Throwing a Concert",
+   "blurb": "Shogo Sakai, the composer of Mother 3, will perform music from all three Mother and EarthBound games in a livestreamed concert on February 27. It celebrates Mother 3's 20th anniversary. More details are coming, but Nintendo Life says it sounds like fans worldwide will be able to watch. The game itself has still never officially left Japan.",
+   "quip": "First a Mother 3 watch, now a concert. They'll give us anything but the game.",
+   "source": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "This Girl Is on Hosting Duty: Alicia Keys Returns to the Grammys",
+   "blurb": "Alicia Keys announced just after midnight on New Year's Rockin' Eve that she's hosting the Grammys for a third time. The show airs February 7 on ABC, its first time back on the network in decades. She's also releasing Lovers Rose, her first album with husband Swizz Beatz, on February 5, and singing \"America the Beautiful\" at the Super Bowl on February 14.",
+   "quip": "That's an album, the Grammys and the Super Bowl in ten days. We need a nap after brunch.",
+   "source": "Variety",
+   "url": "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254/"
+  },
+  {
+   "slot": "main",
+   "category": "games",
+   "headline": "Treecko Takes Over Pok\u00e9mon GO Tomorrow Afternoon",
+   "blurb": "Pok\u00e9mon GO's first Community Day Classic of 2027 is tomorrow, January 2, from 2 to 5 PM local time. Treecko, the little Grass gecko that grows up into Sceptile, will be popping up all over, with a chance at a Shiny. You also get triple XP for catching Pok\u00e9mon, and Incense lasts three hours.",
+   "quip": "Walking it off on January 2 counts as a resolution. We checked with Professor Oak.",
+   "source": "Collider",
+   "url": "https://collider.com/pokemon-go-treecko-community-day-classic-january-2027/"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Rogue Artists Are Filling the Subway's Missing Tiles With Pigeons",
+   "blurb": "Artists Kevin Coduto and Eujue Lee have each been patching holes in New York's subway walls with their own tiny mosaics. At Canal Street, Coduto filled a gap with pigeons clutching a knockoff handbag, watch and headphones, a nod to the street vendors upstairs. Lee put a chia plant \"E\" at Delancey-Essex. The MTA takes down unauthorized art, so most don't last long. Both were inspired by an artist doing the same thing in Seoul.",
+   "quip": "Pigeons with bootleg Beats is the most accurate subway map we've ever seen.",
+   "source": "Gothamist",
+   "url": "https://gothamist.com/news/meet-the-rogue-artists-replacing-missing-nyc-subway-tiles-with-mosaic-art"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Des Moines Hockey Team Honors Ozzy With a Bat-Biting Bobblehead",
+   "blurb": "In January 1982, Ozzy Osbourne famously bit a bat on stage in Des Moines, thinking it was a rubber toy. Forty-five years later, the city's hockey team, the Iowa Wild, is hosting Ozzy Osbourne Night on January 16. The first 1,500 fans get a bat-biting Ozzy bobblehead. After the game, a tribute act plays a concert complete with a reenactment of the big bite.",
+   "quip": "Please, for everyone's sake, double-check that it's rubber this time.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2026/12/iowa-wild-hockey-team-ozzy-osbourne-night/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Stone Rain Dan Owns 159,156 Copies of One Magic Card",
+   "blurb": "Dan Barnard of Green Bay, Wisconsin, now holds a Guinness World Record for the largest collection of a single Magic: The Gathering card. He has 159,156 copies of Stone Rain, a common red card that destroys a land. Volunteers counted them at a local game store with a Guinness judge watching. He's added more than 20,000 in the last two years.",
+   "quip": "You only need four in a deck, Dan. Four.",
+   "source": "ICv2",
+   "url": "https://icv2.com/articles/news/view/64045/magic-the-gathering-collector-sets-guinness-world-record-159-156-copies-single-card"
+  }
+ ]
+}
