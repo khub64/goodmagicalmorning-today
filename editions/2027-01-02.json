@@ -1,0 +1,411 @@
+{
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T06:10-05:00",
+ "weather": {
+  "place": "Brooklyn, NY",
+  "tz": "America/New_York",
+  "fetchedAt": "2027-01-02T06:00",
+  "current": {
+   "temp": 34,
+   "feels": 29,
+   "code": 3,
+   "wind": 4
+  },
+  "today": {
+   "hi": 39,
+   "lo": 30,
+   "code": 3,
+   "rain": 24,
+   "sunrise": "2027-01-02T07:19",
+   "sunset": "2027-01-02T16:39"
+  },
+  "tomorrow": {
+   "hi": 36,
+   "lo": 29,
+   "code": 0,
+   "rain": 1
+  },
+  "hourly": [
+   {
+    "t": "2027-01-02T00:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 3
+   },
+   {
+    "t": "2027-01-02T01:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 9
+   },
+   {
+    "t": "2027-01-02T02:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 10
+   },
+   {
+    "t": "2027-01-02T03:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 12
+   },
+   {
+    "t": "2027-01-02T04:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 21
+   },
+   {
+    "t": "2027-01-02T05:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 20
+   },
+   {
+    "t": "2027-01-02T06:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 24
+   },
+   {
+    "t": "2027-01-02T07:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 23
+   },
+   {
+    "t": "2027-01-02T08:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 22
+   },
+   {
+    "t": "2027-01-02T09:00",
+    "temp": 33,
+    "code": 3,
+    "rain": 23
+   },
+   {
+    "t": "2027-01-02T10:00",
+    "temp": 34,
+    "code": 3,
+    "rain": 11
+   },
+   {
+    "t": "2027-01-02T11:00",
+    "temp": 35,
+    "code": 3,
+    "rain": 6
+   },
+   {
+    "t": "2027-01-02T12:00",
+    "temp": 37,
+    "code": 3,
+    "rain": 5
+   },
+   {
+    "t": "2027-01-02T13:00",
+    "temp": 38,
+    "code": 3,
+    "rain": 2
+   },
+   {
+    "t": "2027-01-02T14:00",
+    "temp": 39,
+    "code": 2,
+    "rain": 2
+   },
+   {
+    "t": "2027-01-02T15:00",
+    "temp": 39,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-02T16:00",
+    "temp": 37,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-02T17:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-02T18:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-02T19:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-02T20:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-02T21:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-02T22:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-02T23:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-03T00:00",
+    "temp": 30,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-03T01:00",
+    "temp": 30,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-03T02:00",
+    "temp": 30,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-03T03:00",
+    "temp": 30,
+    "code": 0,
+    "rain": 1
+   },
+   {
+    "t": "2027-01-03T04:00",
+    "temp": 30,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T05:00",
+    "temp": 29,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T06:00",
+    "temp": 29,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T07:00",
+    "temp": 29,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T08:00",
+    "temp": 29,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T09:00",
+    "temp": 30,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T10:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T11:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T12:00",
+    "temp": 34,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T13:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T14:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T15:00",
+    "temp": 36,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T16:00",
+    "temp": 35,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T17:00",
+    "temp": 32,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T18:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T19:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T20:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T21:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T22:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   },
+   {
+    "t": "2027-01-03T23:00",
+    "temp": 31,
+    "code": 0,
+    "rain": 0
+   }
+  ]
+ },
+ "stories": [
+  {
+   "slot": "top",
+   "category": "games",
+   "headline": "By the Nine! Skyblivion Finally Has a Release Date",
+   "blurb": "The fan-made mod rebuilding Oblivion inside Skyrim's engine lands March 20, 2027. The team has been at it since 2012, and the date is the anniversary of the original Oblivion's launch in 2006. The project lead says every flower, shrub and mudcrab was placed by hand. There's also over 30 minutes of new footage to gawk at.",
+   "quip": "Fifteen years of work and somebody's whole job was mudcrab placement. Hero.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/"
+  },
+  {
+   "slot": "top",
+   "category": "music",
+   "headline": "Chappell Roan and Sabrina Carpenter Both Have New Music Coming",
+   "blurb": "Pop girl New Year's Eve was busy. Chappell Roan told fans in a newsletter that her second album is \"like 80% written,\" and that the past six months of writing have been \"SO fun.\" The same night, Sabrina Carpenter posted a photo from the recording studio captioned \"i'll be seeing you.\" No release dates yet, but our group chat is already on its feet.",
+   "quip": "80% written is also how we describe our New Year's resolutions.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2027/01/chappell-roan-sabrina-carpenter-new-music-2027/"
+  },
+  {
+   "slot": "trending",
+   "category": "trending",
+   "headline": "That's Not P\u00e9pito! An Impostor Used the Internet's Favorite Cat Flap",
+   "blurb": "P\u00e9pito is a black cat in France whose cat flap camera tells more than a million followers whenever he goes out or comes home. On New Year's Day it announced \"P\u00e9pito is back home,\" but the photo showed a tabby-and-white stranger strolling in. A Community Note on X cleared things up: \"THIS IS NOT PEPITO! Who is this!!!!!\" The mystery guest left 59 seconds later.",
+   "quip": "In and out in under a minute. That's not a burglar, that's a snack run.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/pepitos-24-7-cat-cam-catches-mystery-cat-breaking-into-his-owners-home-3441338/"
+  },
+  {
+   "slot": "main",
+   "category": "music",
+   "headline": "Smashing Pumpkins Rang In 2027 With a My Chemical Romance Guitarist",
+   "blurb": "The Smashing Pumpkins played New Year's Rockin' Eve from their hometown of Chicago, with My Chemical Romance's Frank Iero filling in on guitar. James Iha and Kiki Wong were home with family for the holidays. The three-song set was \"Bullet With Butterfly Wings,\" \"1979\" and \"Black Stars,\" their song from the latest Hunger Games movie. Two generations of black eyeliner, one stage.",
+   "quip": "Despite all our rage, we were still asleep by 12:15.",
+   "source": "Consequence",
+   "url": "https://consequence.net/2027/01/smashing-pumpkins-frank-iero-new-years-rockin-eve/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Star Trek: The Next Generation Turns 40 This Year. Engage!",
+   "blurb": "Star Trek kicked off the new year with a fresh logo for The Next Generation's 40th anniversary. It came with a video that morphs the crew from their season one looks into their later ones, so yes, Riker grows the beard. Worf even shows up holding Data's cat, Spot. The show first ran from 1987 to 1994.",
+   "quip": "Celebrate properly: tea, Earl Grey, hot.",
+   "source": "Bleeding Cool",
+   "url": "https://bleedingcool.com/tv/star-trek-the-next-generation-gets-new-logo-for-its-40th-anniversary/"
+  },
+  {
+   "slot": "main",
+   "category": "popculture",
+   "headline": "Mark Rober Made Jimmy Kimmel a Fart Sommelier, for Science",
+   "blurb": "YouTube's favorite ex-NASA engineer is now principal of his own school on Netflix. Schooled! premiered January 1, with more episodes on January 8, and kids compete for a $550,000 college fund and an internship at his company CrunchLabs. In episode three they mix up the nastiest smells they can, and Jimmy Kimmel sticks his head in a box to judge them. The halls also have trampolines and soda in the drinking fountains.",
+   "quip": "Notes of egg, a hint of gym sock, a long finish.",
+   "source": "Variety",
+   "url": "https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744/"
+  },
+  {
+   "slot": "main",
+   "category": "fandom",
+   "headline": "Pack the Cup Noodles: Laid-Back Camp Returns April 1",
+   "blurb": "The coziest anime about camping has a date for season four. Laid-Back Camp is back on Japanese TV on April 1, with a new main visual to prove it. Season three director Shin Tosaka returns, and so does composer Akiyuki Tateyama. The date is April Fools' Day, but the tent is real.",
+   "quip": "All the joy of camping, none of the sleeping on a rock.",
+   "source": "Anime News Network",
+   "url": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379"
+  },
+  {
+   "slot": "local",
+   "category": "local",
+   "headline": "Two Shelter Cats Named Lovey and Dovey Just Moved Into Gracie Mansion",
+   "blurb": "New York City has First Felines. On New Year's Day, Mayor Zohran Mamdani introduced Lovey and Dovey, two cats he and his wife, Rama Duwaji, adopted from the city's Animal Care Centers. He had wanted a cat for a while but is allergic, so he spent the past year getting treatment for it. From a city shelter to an official residence is quite the apartment upgrade.",
+   "quip": "No broker fee, river views, unlimited sunbeams. Every New Yorker is jealous.",
+   "source": "amNewYork",
+   "url": "https://www.amny.com/news/mamdani-duwaji-cats-gracie-mansion-adopt/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "A Tiny Sailboat Named Mr. Boat-Jangles Crossed the Atlantic by Itself",
+   "blurb": "Middle schoolers in Newport, North Carolina built a mini sailboat and had a fishing boat drop it about 40 miles offshore. After 197 days at sea, it washed up on a beach in Cornwall, England. A London family found it, read the contact info on the deck and took it home. It's a message in a bottle, but with a much better name.",
+   "quip": "197 days alone at sea and still no lost luggage.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/"
+  },
+  {
+   "slot": "offbeat",
+   "category": "offbeat",
+   "headline": "Manchester's \"Breathtaking\" Waterfall Is Basically a Puddle With Good PR",
+   "blurb": "Levenshulme Waterfall has dozens of glowing Google Maps reviews, including \"a paradise of peace and tranquillity.\" It's really a trickle over a small stone ledge in a Manchester park. Huw Richards, 22, says he and his friends added it to the map five or six years ago because it seemed huge when they were kids. Now wooden signs point the way, and he swears he didn't put them up. Google says it's looking into the reviews.",
+   "quip": "Don't go chasing waterfalls. TLC tried to tell us.",
+   "source": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/google-investigates-after-fake-five-star-reviews-turn-a-puddle-into-a-global-tourist-attraction-3441335/"
+  }
+ ]
+}
